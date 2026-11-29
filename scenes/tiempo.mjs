@@ -684,28 +684,6 @@ S.despertador_2 = sc((k, h, P) => ({
 }));
 
 // ---------- ya / todavía / anoche ----------
-S.ya_1 = sc((k, h, P) => ({
-  bg: k.bg.street(),
-  subj: h.busStop(130, 236) + h.bus(270, 236, .9, P.gold) + h.cloud(186, 214, .45, P.grayL) + h.cloud(170, 200, .3, P.grayL)
-    + k.person({ x: 70, y: 236, s: .95, legs: "run", arms: ["back", "point"], top: P.teal, bottom: P.dark, hair: "short", hc: P.hair.black, mood: "sad" }),
-}));
-S.ya_2 = sc((k, h, P) => ({
-  bg: k.bg.living({ window: false }) + h.win(206, 36, 70, 60, "day") + h.rug(150, 240, 220),
-  subj: k.person({ x: 56, y: 236, s: .95, arms: ["out", "out"], top: P.red, bottom: P.blue, hair: "long", hc: P.hair.brown, mood: "laugh" })
-    + k.person({ x: 150, y: 236, s: .62, age: "kid", legs: "walk", arms: ["out", "out"], top: P.white, bottom: P.blueL, hair: "kid", hc: P.hair.blond, mood: "laugh" })
-    + k.person({ x: 244, y: 236, s: .95, arms: ["front", "front"], top: P.teal, bottom: P.dark, hair: "short", hc: P.hair.brown, beard: true, mood: "wow" }) + h.sparkle([[122, 150], [180, 150]]),
-}));
-S.todavia_1 = sc((k, h, P) => ({
-  bg: k.bg.room({ wall: P.wallGreen, window: false }) + h.win(26, 30, 80, 64, "noon"),
-  subj: h.wallClock(150, 58, 26, 11, 0) + sleeper(k, h, P, 40, "sleep", P.hair.black) + h.zzz(84, 112, .8)
-    + k.person({ x: 256, y: 236, s: .88, arms: ["hip", "hip"], top: P.red2, bottom: P.navy, hair: "bun", hc: P.hair.brown, mood: "angry" }),
-}));
-S.todavia_2 = sc((k, h, P) => ({
-  bg: k.bg.street(),
-  subj: h.storefront(70, 236, 170, 160, { name: "TIENDA", col: P.wall3, awn: P.teal }) + k.R(184, 140, 40, 18, P.red2, 3) + k.text(204, 153, "CERRADO", 8, P.white)
-    + k.person({ x: 50, y: 236, s: .9, arms: ["down", "hip"], top: P.gold, bottom: P.dark, hair: "curly", hc: P.hair.black, mood: "tired", skin: P.skin[3] }) + k.person({ x: 120, y: 236, s: .9, face: "back", top: P.purple, bottom: P.dark, hair: "long", hc: P.hair.brown })
-    + h.wallClock(266, 70, 18, 8, 55, { rim: P.dark }) + k.L("M266,236 V90", P.dark, 4),
-}));
 S.anoche_1 = sc((k, h, P) => ({
   bg: k.bg.night() + k.flat(`<path d="M0,236 h300 v64 h-300Z" fill="${P.brownD}"/>`) + k.R(0, 196, 300, 8, P.grayD, 2) + k.D([30, 60, 90, 120, 150, 180, 210, 240, 270].map(x => `<rect x="${x - 1}" y="204" width="2" height="32" fill="${P.grayD}"/>`).join("")),
   subj: k.D(`<path d="M0,40 Q150,90 300,40" fill="none" stroke="${P.gray}" stroke-width="1.5"/>`) + [30, 70, 110, 150, 190, 230, 270].map(x => k.C(x, 40 + 50 * (1 - ((x - 150) / 150) ** 2) * .5, 5, P.gold)).join("")
