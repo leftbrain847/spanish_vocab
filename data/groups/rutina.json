@@ -1,0 +1,935 @@
+{
+ "words": [
+  {
+   "id": "levantarse",
+   "w": "levantarse",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to get up",
+   "s": [
+    {
+     "es": "Me levanto a las siete.",
+     "en": "I get up at seven.",
+     "key": "levanto"
+    },
+    {
+     "es": "Mi abuelo se levanta muy temprano.",
+     "en": "My grandfather gets up very early.",
+     "key": "levanta"
+    }
+   ]
+  },
+  {
+   "id": "despertarse",
+   "w": "despertarse",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to wake up",
+   "s": [
+    {
+     "es": "El niño se despierta con el sol.",
+     "en": "The boy wakes up with the sun.",
+     "key": "despierta"
+    },
+    {
+     "es": "Ana se despierta muy tarde.",
+     "en": "Ana wakes up very late.",
+     "key": "despierta"
+    }
+   ]
+  },
+  {
+   "id": "ducharse",
+   "w": "ducharse",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to shower",
+   "s": [
+    {
+     "es": "Me ducho por la mañana.",
+     "en": "I shower in the morning.",
+     "key": "ducho"
+    },
+    {
+     "es": "Pedro se ducha después del fútbol.",
+     "en": "Pedro showers after football.",
+     "key": "ducha"
+    }
+   ]
+  },
+  {
+   "id": "lavarse",
+   "w": "lavarse",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to wash (oneself)",
+   "s": [
+    {
+     "es": "Me lavo las manos antes de comer.",
+     "en": "I wash my hands before eating.",
+     "key": "lavo"
+    },
+    {
+     "es": "La niña se lava la cara.",
+     "en": "The girl washes her face.",
+     "key": "lava"
+    }
+   ]
+  },
+  {
+   "id": "vestirse",
+   "w": "vestirse",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to get dressed",
+   "s": [
+    {
+     "es": "Me visto en mi habitación.",
+     "en": "I get dressed in my room.",
+     "key": "visto"
+    },
+    {
+     "es": "Mi hijo se viste solo.",
+     "en": "My son gets dressed by himself.",
+     "key": "viste"
+    }
+   ]
+  },
+  {
+   "id": "desayunar",
+   "w": "desayunar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to have breakfast",
+   "s": [
+    {
+     "es": "Desayuno pan con café.",
+     "en": "I have bread with coffee for breakfast.",
+     "key": "Desayuno"
+    },
+    {
+     "es": "Los niños desayunan cereales con leche.",
+     "en": "The children have cereal with milk for breakfast.",
+     "key": "desayunan"
+    }
+   ]
+  },
+  {
+   "id": "ir",
+   "w": "ir",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to go",
+   "s": [
+    {
+     "es": "Voy al trabajo en autobús.",
+     "en": "I go to work by bus.",
+     "key": "Voy"
+    },
+    {
+     "es": "Los niños van a la escuela.",
+     "en": "The children go to school.",
+     "key": "van"
+    }
+   ]
+  },
+  {
+   "id": "volver",
+   "w": "volver",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to come back, to return",
+   "s": [
+    {
+     "es": "Vuelvo a casa a las seis.",
+     "en": "I come back home at six.",
+     "key": "Vuelvo"
+    },
+    {
+     "es": "El perro vuelve con la pelota.",
+     "en": "The dog comes back with the ball.",
+     "key": "vuelve"
+    }
+   ]
+  },
+  {
+   "id": "acostarse",
+   "w": "acostarse",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to go to bed",
+   "s": [
+    {
+     "es": "Me acuesto a las once.",
+     "en": "I go to bed at eleven.",
+     "key": "acuesto"
+    },
+    {
+     "es": "Los niños se acuestan temprano.",
+     "en": "The children go to bed early.",
+     "key": "acuestan"
+    }
+   ]
+  },
+  {
+   "id": "hacer",
+   "w": "hacer",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to do, to make",
+   "s": [
+    {
+     "es": "Hago la cama por la mañana.",
+     "en": "I make the bed in the morning.",
+     "key": "Hago"
+    },
+    {
+     "es": "Mi madre hace un pastel.",
+     "en": "My mother makes a cake.",
+     "key": "hace"
+    }
+   ]
+  },
+  {
+   "id": "tener",
+   "w": "tener",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to have",
+   "s": [
+    {
+     "es": "Tengo un perro grande.",
+     "en": "I have a big dog.",
+     "key": "Tengo"
+    },
+    {
+     "es": "La niña tiene una bicicleta roja.",
+     "en": "The girl has a red bike.",
+     "key": "tiene"
+    }
+   ]
+  },
+  {
+   "id": "ser",
+   "w": "ser",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to be (what or who something is)",
+   "s": [
+    {
+     "es": "Mi padre es médico.",
+     "en": "My father is a doctor.",
+     "key": "es"
+    },
+    {
+     "es": "Esta casa es muy pequeña.",
+     "en": "This house is very small.",
+     "key": "es"
+    }
+   ]
+  },
+  {
+   "id": "estar",
+   "w": "estar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to be (where, how)",
+   "s": [
+    {
+     "es": "Mamá está en la cocina.",
+     "en": "Mum is in the kitchen.",
+     "key": "está"
+    },
+    {
+     "es": "Estoy muy cansado hoy.",
+     "en": "I am very tired today.",
+     "key": "Estoy"
+    }
+   ]
+  },
+  {
+   "id": "haber",
+   "w": "haber",
+   "pos": "verb",
+   "level": "A1",
+   "en": "there is, there are",
+   "s": [
+    {
+     "es": "Hay dos tazas en la mesa.",
+     "en": "There are two cups on the table.",
+     "key": "Hay"
+    },
+    {
+     "es": "Hay mucha gente en el autobús.",
+     "en": "There are a lot of people on the bus.",
+     "key": "Hay"
+    }
+   ]
+  },
+  {
+   "id": "poder",
+   "w": "poder",
+   "pos": "verb",
+   "level": "A1",
+   "en": "can, to be able to",
+   "s": [
+    {
+     "es": "Mi abuela puede tocar la guitarra.",
+     "en": "My grandmother can play the guitar.",
+     "key": "puede"
+    },
+    {
+     "es": "No puedo dormir esta noche.",
+     "en": "I can't sleep tonight.",
+     "key": "puedo"
+    }
+   ]
+  },
+  {
+   "id": "querer",
+   "w": "querer",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to want",
+   "s": [
+    {
+     "es": "Quiero un vaso de agua.",
+     "en": "I want a glass of water.",
+     "key": "Quiero"
+    },
+    {
+     "es": "El niño quiere un helado.",
+     "en": "The boy wants an ice cream.",
+     "key": "quiere"
+    }
+   ]
+  },
+  {
+   "id": "necesitar",
+   "w": "necesitar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to need",
+   "s": [
+    {
+     "es": "Necesito una toalla limpia.",
+     "en": "I need a clean towel.",
+     "key": "Necesito"
+    },
+    {
+     "es": "La planta necesita agua.",
+     "en": "The plant needs water.",
+     "key": "necesita"
+    }
+   ]
+  },
+  {
+   "id": "usar",
+   "w": "usar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to use",
+   "s": [
+    {
+     "es": "Uso el ordenador en el trabajo.",
+     "en": "I use the computer at work.",
+     "key": "Uso"
+    },
+    {
+     "es": "Mi abuelo usa gafas para leer.",
+     "en": "My grandfather uses glasses to read.",
+     "key": "usa"
+    }
+   ]
+  },
+  {
+   "id": "poner",
+   "w": "poner",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to put",
+   "s": [
+    {
+     "es": "Pongo los platos en la mesa.",
+     "en": "I put the plates on the table.",
+     "key": "Pongo"
+    },
+    {
+     "es": "Pongo la leche en la nevera.",
+     "en": "I put the milk in the fridge.",
+     "key": "Pongo"
+    }
+   ]
+  },
+  {
+   "id": "tomar",
+   "w": "tomar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to take, to have (a drink)",
+   "s": [
+    {
+     "es": "Tomo un café por la mañana.",
+     "en": "I have a coffee in the morning.",
+     "key": "Tomo"
+    },
+    {
+     "es": "Tomamos el autobús a las ocho.",
+     "en": "We take the bus at eight.",
+     "key": "Tomamos"
+    }
+   ]
+  },
+  {
+   "id": "dar",
+   "w": "dar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to give",
+   "s": [
+    {
+     "es": "Le doy un regalo a mi madre.",
+     "en": "I give my mother a present.",
+     "key": "doy"
+    },
+    {
+     "es": "El niño da comida al perro.",
+     "en": "The boy gives food to the dog.",
+     "key": "da"
+    }
+   ]
+  },
+  {
+   "id": "mirar",
+   "w": "mirar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to look at, to watch",
+   "s": [
+    {
+     "es": "Miro por la ventana.",
+     "en": "I look out of the window.",
+     "key": "Miro"
+    },
+    {
+     "es": "El gato mira el pez.",
+     "en": "The cat looks at the fish.",
+     "key": "mira"
+    }
+   ]
+  },
+  {
+   "id": "escuchar",
+   "w": "escuchar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to listen to",
+   "s": [
+    {
+     "es": "Escucho música en el autobús.",
+     "en": "I listen to music on the bus.",
+     "key": "Escucho"
+    },
+    {
+     "es": "Los estudiantes escuchan a la profesora.",
+     "en": "The students listen to the teacher.",
+     "key": "escuchan"
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "w": "leer",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to read",
+   "s": [
+    {
+     "es": "Leo un libro en la cama.",
+     "en": "I read a book in bed.",
+     "key": "Leo"
+    },
+    {
+     "es": "Mi padre lee el periódico.",
+     "en": "My father reads the newspaper.",
+     "key": "lee"
+    }
+   ]
+  },
+  {
+   "id": "escribir",
+   "w": "escribir",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to write",
+   "s": [
+    {
+     "es": "Escribo una carta a mi abuela.",
+     "en": "I write a letter to my grandmother.",
+     "key": "Escribo"
+    },
+    {
+     "es": "La profesora escribe en la pizarra.",
+     "en": "The teacher writes on the board.",
+     "key": "escribe"
+    }
+   ]
+  },
+  {
+   "id": "jugar",
+   "w": "jugar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to play",
+   "s": [
+    {
+     "es": "Los niños juegan al fútbol.",
+     "en": "The children play football.",
+     "key": "juegan"
+    },
+    {
+     "es": "Juego con mi gato.",
+     "en": "I play with my cat.",
+     "key": "Juego"
+    }
+   ]
+  },
+  {
+   "id": "afeitarse",
+   "w": "afeitarse",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to shave",
+   "s": [
+    {
+     "es": "Mi padre se afeita en el baño.",
+     "en": "My father shaves in the bathroom.",
+     "key": "afeita"
+    },
+    {
+     "es": "Mi hermano se afeita con una máquina.",
+     "en": "My brother shaves with an electric razor.",
+     "key": "afeita"
+    }
+   ]
+  },
+  {
+   "id": "peinarse",
+   "w": "peinarse",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to comb one's hair",
+   "s": [
+    {
+     "es": "La niña se peina delante del espejo.",
+     "en": "The girl combs her hair in front of the mirror.",
+     "key": "peina"
+    },
+    {
+     "es": "Me peino antes de salir.",
+     "en": "I comb my hair before going out.",
+     "key": "peino"
+    }
+   ]
+  },
+  {
+   "id": "secarse",
+   "w": "secarse",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to dry (oneself)",
+   "s": [
+    {
+     "es": "Me seco el pelo.",
+     "en": "I dry my hair.",
+     "key": "seco"
+    },
+    {
+     "es": "El perro se seca al sol.",
+     "en": "The dog dries off in the sun.",
+     "key": "seca"
+    }
+   ]
+  },
+  {
+   "id": "almorzar",
+   "w": "almorzar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to have lunch",
+   "s": [
+    {
+     "es": "Almuerzo a la una en la oficina.",
+     "en": "I have lunch at one in the office.",
+     "key": "Almuerzo"
+    },
+    {
+     "es": "Almorzamos en el parque.",
+     "en": "We have lunch in the park.",
+     "key": "Almorzamos"
+    }
+   ]
+  },
+  {
+   "id": "cenar",
+   "w": "cenar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to have dinner",
+   "s": [
+    {
+     "es": "Hoy cenamos en familia.",
+     "en": "Today we have dinner as a family.",
+     "key": "cenamos"
+    },
+    {
+     "es": "Esta noche cenamos en un restaurante.",
+     "en": "Tonight we have dinner at a restaurant.",
+     "key": "cenamos"
+    }
+   ]
+  },
+  {
+   "id": "empezar",
+   "w": "empezar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to start, to begin",
+   "s": [
+    {
+     "es": "La clase empieza a las nueve.",
+     "en": "The class starts at nine.",
+     "key": "empieza"
+    },
+    {
+     "es": "La carrera empieza ahora.",
+     "en": "The race starts now.",
+     "key": "empieza"
+    }
+   ]
+  },
+  {
+   "id": "terminar",
+   "w": "terminar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to finish",
+   "s": [
+    {
+     "es": "Termino el trabajo a las cinco.",
+     "en": "I finish work at five.",
+     "key": "Termino"
+    },
+    {
+     "es": "El niño termina la sopa.",
+     "en": "The boy finishes the soup.",
+     "key": "termina"
+    }
+   ]
+  },
+  {
+   "id": "cepillarse_los_dientes",
+   "w": "cepillarse los dientes",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "to brush one's teeth",
+   "s": [
+    {
+     "es": "Me cepillo los dientes después de comer.",
+     "en": "I brush my teeth after eating.",
+     "key": "cepillo los dientes"
+    },
+    {
+     "es": "El niño se cepilla los dientes antes de dormir.",
+     "en": "The boy brushes his teeth before sleeping.",
+     "key": "cepilla los dientes"
+    }
+   ]
+  },
+  {
+   "id": "todos_los_dias",
+   "w": "todos los días",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "every day",
+   "s": [
+    {
+     "es": "Corro en el parque todos los días.",
+     "en": "I run in the park every day.",
+     "key": "todos los días"
+    },
+    {
+     "es": "Riego las plantas todos los días.",
+     "en": "I water the plants every day.",
+     "key": "todos los días"
+    }
+   ]
+  },
+  {
+   "id": "despertador",
+   "w": "el despertador",
+   "pos": "noun",
+   "level": "A2",
+   "en": "alarm clock",
+   "s": [
+    {
+     "es": "El despertador suena a las seis.",
+     "en": "The alarm clock rings at six.",
+     "key": "despertador"
+    },
+    {
+     "es": "El despertador no despierta a Juan.",
+     "en": "The alarm clock doesn't wake Juan up.",
+     "key": "despertador"
+    }
+   ]
+  },
+  {
+   "id": "ducha",
+   "w": "la ducha",
+   "pos": "noun",
+   "level": "A1",
+   "en": "shower",
+   "s": [
+    {
+     "es": "Mi baño tiene una ducha grande.",
+     "en": "My bathroom has a big shower.",
+     "key": "ducha"
+    },
+    {
+     "es": "Hay una ducha en la playa.",
+     "en": "There is a shower on the beach.",
+     "key": "ducha"
+    }
+   ]
+  },
+  {
+   "id": "jabon",
+   "w": "el jabón",
+   "pos": "noun",
+   "level": "A1",
+   "en": "soap",
+   "s": [
+    {
+     "es": "El jabón está en el lavabo.",
+     "en": "The soap is on the sink.",
+     "key": "jabón"
+    },
+    {
+     "es": "Lavo al perro con jabón.",
+     "en": "I wash the dog with soap.",
+     "key": "jabón"
+    }
+   ]
+  },
+  {
+   "id": "toalla",
+   "w": "la toalla",
+   "pos": "noun",
+   "level": "A1",
+   "en": "towel",
+   "s": [
+    {
+     "es": "Me seco las manos con la toalla.",
+     "en": "I dry my hands with the towel.",
+     "key": "toalla"
+    },
+    {
+     "es": "Llevo una toalla a la playa.",
+     "en": "I take a towel to the beach.",
+     "key": "toalla"
+    }
+   ]
+  },
+  {
+   "id": "cepillo_de_dientes",
+   "w": "el cepillo de dientes",
+   "pos": "noun",
+   "level": "A2",
+   "en": "toothbrush",
+   "s": [
+    {
+     "es": "Mi cepillo de dientes es verde.",
+     "en": "My toothbrush is green.",
+     "key": "cepillo de dientes"
+    },
+    {
+     "es": "Llevo el cepillo de dientes en la maleta.",
+     "en": "I carry my toothbrush in the suitcase.",
+     "key": "cepillo de dientes"
+    }
+   ]
+  },
+  {
+   "id": "despierto",
+   "w": "despierto",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "awake",
+   "s": [
+    {
+     "es": "El bebé está despierto.",
+     "en": "The baby is awake.",
+     "key": "despierto"
+    },
+    {
+     "es": "El gato está despierto, el perro no.",
+     "en": "The cat is awake, the dog isn't.",
+     "key": "despierto"
+    }
+   ]
+  },
+  {
+   "id": "dormido",
+   "w": "dormido",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "asleep",
+   "s": [
+    {
+     "es": "El abuelo está dormido en el sofá.",
+     "en": "Grandpa is asleep on the sofa.",
+     "key": "dormido"
+    },
+    {
+     "es": "La niña está dormida en clase.",
+     "en": "The girl is asleep in class.",
+     "key": "dormida"
+    }
+   ]
+  },
+  {
+   "id": "mojado",
+   "w": "mojado",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "wet",
+   "s": [
+    {
+     "es": "Mi pelo está mojado.",
+     "en": "My hair is wet.",
+     "key": "mojado"
+    },
+    {
+     "es": "El perro está mojado.",
+     "en": "The dog is wet.",
+     "key": "mojado"
+    }
+   ]
+  },
+  {
+   "id": "normalmente",
+   "w": "normalmente",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "usually, normally",
+   "s": [
+    {
+     "es": "Normalmente voy al trabajo en bici.",
+     "en": "I usually go to work by bike.",
+     "key": "Normalmente"
+    },
+    {
+     "es": "Normalmente ceno a las nueve.",
+     "en": "I usually have dinner at nine.",
+     "key": "Normalmente"
+    }
+   ]
+  },
+  {
+   "id": "ya",
+   "w": "ya",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "already, now",
+   "s": [
+    {
+     "es": "El autobús ya está aquí.",
+     "en": "The bus is already here.",
+     "key": "ya"
+    },
+    {
+     "es": "La comida ya está lista.",
+     "en": "The food is ready now.",
+     "key": "ya"
+    }
+   ]
+  },
+  {
+   "id": "mientras",
+   "w": "mientras",
+   "pos": "conjunction",
+   "level": "A2",
+   "en": "while",
+   "s": [
+    {
+     "es": "Canto mientras me ducho.",
+     "en": "I sing while I shower.",
+     "key": "mientras"
+    },
+    {
+     "es": "Escucho la radio mientras cocino.",
+     "en": "I listen to the radio while I cook.",
+     "key": "mientras"
+    }
+   ]
+  },
+  {
+   "id": "se",
+   "w": "se",
+   "pos": "pronoun",
+   "level": "A1",
+   "en": "himself, herself, themselves (reflexive)",
+   "s": [
+    {
+     "es": "Ella se mira en el espejo.",
+     "en": "She looks at herself in the mirror.",
+     "key": "se"
+    },
+    {
+     "es": "Él se pone el sombrero.",
+     "en": "He puts on his hat.",
+     "key": "se"
+    }
+   ]
+  },
+  {
+   "id": "vamos",
+   "w": "¡vamos!",
+   "pos": "interjection",
+   "level": "A1",
+   "en": "come on! let's go!",
+   "s": [
+    {
+     "es": "¡Vamos, es muy tarde!",
+     "en": "Come on, it's very late!",
+     "key": "Vamos"
+    },
+    {
+     "es": "¡Vamos todos al parque!",
+     "en": "Let's all go to the park!",
+     "key": "Vamos"
+    }
+   ]
+  },
+  {
+   "id": "a_que_hora",
+   "w": "¿a qué hora?",
+   "pos": "question",
+   "level": "A1",
+   "en": "at what time?",
+   "s": [
+    {
+     "es": "¿A qué hora empieza la clase?",
+     "en": "What time does the class start?",
+     "key": "A qué hora"
+    },
+    {
+     "es": "¿A qué hora sale el tren?",
+     "en": "What time does the train leave?",
+     "key": "A qué hora"
+    }
+   ]
+  }
+ ]
+}
