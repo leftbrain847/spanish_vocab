@@ -1,0 +1,802 @@
+{
+ "words": [
+  {
+   "id": "cero",
+   "w": "cero",
+   "pos": "number",
+   "level": "A1",
+   "en": "zero",
+   "s": [
+    {
+     "es": "El partido va cero a cero.",
+     "en": "The match is zero to zero.",
+     "key": "cero"
+    },
+    {
+     "es": "Hoy hace cero grados.",
+     "en": "It is zero degrees today.",
+     "key": "cero"
+    }
+   ]
+  },
+  {
+   "id": "uno",
+   "w": "uno",
+   "pos": "number",
+   "level": "A1",
+   "en": "one",
+   "s": [
+    {
+     "es": "Hay un pájaro en el árbol.",
+     "en": "There is one bird in the tree.",
+     "key": "un"
+    },
+    {
+     "es": "El bebé tiene un año.",
+     "en": "The baby is one year old.",
+     "key": "un"
+    }
+   ]
+  },
+  {
+   "id": "dos",
+   "w": "dos",
+   "pos": "number",
+   "level": "A1",
+   "en": "two",
+   "s": [
+    {
+     "es": "Tengo dos gatos en casa.",
+     "en": "I have two cats at home.",
+     "key": "dos"
+    },
+    {
+     "es": "Hay dos tazas en la mesa.",
+     "en": "There are two cups on the table.",
+     "key": "dos"
+    }
+   ]
+  },
+  {
+   "id": "tres",
+   "w": "tres",
+   "pos": "number",
+   "level": "A1",
+   "en": "three",
+   "s": [
+    {
+     "es": "Hay tres manzanas en la mesa.",
+     "en": "There are three apples on the table.",
+     "key": "tres"
+    },
+    {
+     "es": "Tres niños juegan en el parque.",
+     "en": "Three children play in the park.",
+     "key": "Tres"
+    }
+   ]
+  },
+  {
+   "id": "cuatro",
+   "w": "cuatro",
+   "pos": "number",
+   "level": "A1",
+   "en": "four",
+   "s": [
+    {
+     "es": "Hay cuatro libros en la estantería.",
+     "en": "There are four books on the shelf.",
+     "key": "cuatro"
+    },
+    {
+     "es": "Cuatro pájaros vuelan en el cielo.",
+     "en": "Four birds fly in the sky.",
+     "key": "Cuatro"
+    }
+   ]
+  },
+  {
+   "id": "cinco",
+   "w": "cinco",
+   "pos": "number",
+   "level": "A1",
+   "en": "five",
+   "s": [
+    {
+     "es": "Tengo cinco dedos en la mano.",
+     "en": "I have five fingers on my hand.",
+     "key": "cinco"
+    },
+    {
+     "es": "Hay cinco peces en el agua.",
+     "en": "There are five fish in the water.",
+     "key": "cinco"
+    }
+   ]
+  },
+  {
+   "id": "seis",
+   "w": "seis",
+   "pos": "number",
+   "level": "A1",
+   "en": "six",
+   "s": [
+    {
+     "es": "La gata tiene seis gatitos.",
+     "en": "The cat has six kittens.",
+     "key": "seis"
+    },
+    {
+     "es": "Hay seis flores en el jardín.",
+     "en": "There are six flowers in the garden.",
+     "key": "seis"
+    }
+   ]
+  },
+  {
+   "id": "siete",
+   "w": "siete",
+   "pos": "number",
+   "level": "A1",
+   "en": "seven",
+   "s": [
+    {
+     "es": "La semana tiene siete días.",
+     "en": "The week has seven days.",
+     "key": "siete"
+    },
+    {
+     "es": "Hay siete velas en el pastel.",
+     "en": "There are seven candles on the cake.",
+     "key": "siete"
+    }
+   ]
+  },
+  {
+   "id": "ocho",
+   "w": "ocho",
+   "pos": "number",
+   "level": "A1",
+   "en": "eight",
+   "s": [
+    {
+     "es": "La araña tiene ocho patas.",
+     "en": "The spider has eight legs.",
+     "key": "ocho"
+    },
+    {
+     "es": "Me levanto a las ocho.",
+     "en": "I get up at eight.",
+     "key": "ocho"
+    }
+   ]
+  },
+  {
+   "id": "nueve",
+   "w": "nueve",
+   "pos": "number",
+   "level": "A1",
+   "en": "nine",
+   "s": [
+    {
+     "es": "Hay nueve globos en la fiesta.",
+     "en": "There are nine balloons at the party.",
+     "key": "nueve"
+    },
+    {
+     "es": "Vivo en el número nueve.",
+     "en": "I live at number nine.",
+     "key": "nueve"
+    }
+   ]
+  },
+  {
+   "id": "diez",
+   "w": "diez",
+   "pos": "number",
+   "level": "A1",
+   "en": "ten",
+   "s": [
+    {
+     "es": "Veo diez estrellas en el cielo.",
+     "en": "I see ten stars in the sky.",
+     "key": "diez"
+    },
+    {
+     "es": "Este libro cuesta diez euros.",
+     "en": "This book costs ten euros.",
+     "key": "diez"
+    }
+   ]
+  },
+  {
+   "id": "once",
+   "w": "once",
+   "pos": "number",
+   "level": "A1",
+   "en": "eleven",
+   "s": [
+    {
+     "es": "Mi hermano tiene once años.",
+     "en": "My brother is eleven years old.",
+     "key": "once"
+    },
+    {
+     "es": "El autobús once llega ahora.",
+     "en": "The number eleven bus arrives now.",
+     "key": "once"
+    }
+   ]
+  },
+  {
+   "id": "doce",
+   "w": "doce",
+   "pos": "number",
+   "level": "A1",
+   "en": "twelve",
+   "s": [
+    {
+     "es": "Comemos a las doce.",
+     "en": "We eat at twelve.",
+     "key": "doce"
+    },
+    {
+     "es": "El año tiene doce meses.",
+     "en": "The year has twelve months.",
+     "key": "doce"
+    }
+   ]
+  },
+  {
+   "id": "quince",
+   "w": "quince",
+   "pos": "number",
+   "level": "A1",
+   "en": "fifteen",
+   "s": [
+    {
+     "es": "Mi prima cumple quince años.",
+     "en": "My cousin turns fifteen.",
+     "key": "quince"
+    },
+    {
+     "es": "Llevo el número quince.",
+     "en": "I wear number fifteen.",
+     "key": "quince"
+    }
+   ]
+  },
+  {
+   "id": "veinte",
+   "w": "veinte",
+   "pos": "number",
+   "level": "A1",
+   "en": "twenty",
+   "s": [
+    {
+     "es": "Tengo veinte euros en la mano.",
+     "en": "I have twenty euros in my hand.",
+     "key": "veinte"
+    },
+    {
+     "es": "El edificio tiene veinte ventanas.",
+     "en": "The building has twenty windows.",
+     "key": "veinte"
+    }
+   ]
+  },
+  {
+   "id": "treinta",
+   "w": "treinta",
+   "pos": "number",
+   "level": "A1",
+   "en": "thirty",
+   "s": [
+    {
+     "es": "Mi madre tiene treinta años.",
+     "en": "My mother is thirty years old.",
+     "key": "treinta"
+    },
+    {
+     "es": "Hace treinta grados en la playa.",
+     "en": "It is thirty degrees at the beach.",
+     "key": "treinta"
+    }
+   ]
+  },
+  {
+   "id": "cincuenta",
+   "w": "cincuenta",
+   "pos": "number",
+   "level": "A1",
+   "en": "fifty",
+   "s": [
+    {
+     "es": "La camisa cuesta cincuenta euros.",
+     "en": "The shirt costs fifty euros.",
+     "key": "cincuenta"
+    },
+    {
+     "es": "Aquí el coche va a cincuenta.",
+     "en": "Here the car goes at fifty.",
+     "key": "cincuenta"
+    }
+   ]
+  },
+  {
+   "id": "cien",
+   "w": "cien",
+   "pos": "number",
+   "level": "A1",
+   "en": "one hundred",
+   "s": [
+    {
+     "es": "Mi bisabuela tiene cien años.",
+     "en": "My great-grandmother is a hundred years old.",
+     "key": "cien"
+    },
+    {
+     "es": "Estoy en la página cien.",
+     "en": "I am on page one hundred.",
+     "key": "cien"
+    }
+   ]
+  },
+  {
+   "id": "mil",
+   "w": "mil",
+   "pos": "number",
+   "level": "A1",
+   "en": "one thousand",
+   "s": [
+    {
+     "es": "El ordenador cuesta mil euros.",
+     "en": "The computer costs a thousand euros.",
+     "key": "mil"
+    },
+    {
+     "es": "La montaña tiene mil metros.",
+     "en": "The mountain is a thousand metres high.",
+     "key": "mil"
+    }
+   ]
+  },
+  {
+   "id": "primero",
+   "w": "primero",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "first",
+   "s": [
+    {
+     "es": "Luis llega primero a la meta.",
+     "en": "Luis reaches the finish line first.",
+     "key": "primero"
+    },
+    {
+     "es": "La niña es la primera de la fila.",
+     "en": "The girl is the first in the line.",
+     "key": "primera"
+    }
+   ]
+  },
+  {
+   "id": "segundo",
+   "w": "segundo",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "second",
+   "s": [
+    {
+     "es": "Marta queda segunda en la carrera.",
+     "en": "Marta comes second in the race.",
+     "key": "segunda"
+    },
+    {
+     "es": "Vivo en el segundo piso.",
+     "en": "I live on the second floor.",
+     "key": "segundo"
+    }
+   ]
+  },
+  {
+   "id": "tercero",
+   "w": "tercero",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "third",
+   "s": [
+    {
+     "es": "El tercer libro es rojo.",
+     "en": "The third book is red.",
+     "key": "tercer"
+    },
+    {
+     "es": "El gato está en el tercer escalón.",
+     "en": "The cat is on the third step.",
+     "key": "tercer"
+    }
+   ]
+  },
+  {
+   "id": "ultimo",
+   "w": "último",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "last",
+   "s": [
+    {
+     "es": "Es la última galleta.",
+     "en": "It is the last cookie.",
+     "key": "última"
+    },
+    {
+     "es": "El patito pequeño va el último.",
+     "en": "The little duckling goes last.",
+     "key": "último"
+    }
+   ]
+  },
+  {
+   "id": "mucho",
+   "w": "mucho",
+   "pos": "determiner",
+   "level": "A1",
+   "en": "a lot of, many",
+   "s": [
+    {
+     "es": "Tengo muchos libros en casa.",
+     "en": "I have a lot of books at home.",
+     "key": "muchos"
+    },
+    {
+     "es": "Hay muchas flores en el jardín.",
+     "en": "There are many flowers in the garden.",
+     "key": "muchas"
+    }
+   ]
+  },
+  {
+   "id": "poco",
+   "w": "poco",
+   "pos": "determiner",
+   "level": "A1",
+   "en": "little, few",
+   "s": [
+    {
+     "es": "Hay poca agua en el vaso.",
+     "en": "There is little water in the glass.",
+     "key": "poca"
+    },
+    {
+     "es": "Hay pocos coches en la calle.",
+     "en": "There are few cars in the street.",
+     "key": "pocos"
+    }
+   ]
+  },
+  {
+   "id": "mas",
+   "w": "más",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "more",
+   "s": [
+    {
+     "es": "Quiero más sopa, por favor.",
+     "en": "I want more soup, please.",
+     "key": "más"
+    },
+    {
+     "es": "Ana tiene más manzanas que Luis.",
+     "en": "Ana has more apples than Luis.",
+     "key": "más"
+    }
+   ]
+  },
+  {
+   "id": "menos",
+   "w": "menos",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "less, fewer; minus",
+   "s": [
+    {
+     "es": "Este plato tiene menos arroz.",
+     "en": "This plate has less rice.",
+     "key": "menos"
+    },
+    {
+     "es": "Cinco menos dos son tres.",
+     "en": "Five minus two is three.",
+     "key": "menos"
+    }
+   ]
+  },
+  {
+   "id": "todo",
+   "w": "todo",
+   "pos": "determiner",
+   "level": "A1",
+   "en": "all, every",
+   "s": [
+    {
+     "es": "Todos los gatos duermen.",
+     "en": "All the cats are sleeping.",
+     "key": "Todos"
+    },
+    {
+     "es": "Todas las luces están encendidas.",
+     "en": "All the lights are on.",
+     "key": "Todas"
+    }
+   ]
+  },
+  {
+   "id": "nada",
+   "w": "nada",
+   "pos": "pronoun",
+   "level": "A1",
+   "en": "nothing",
+   "s": [
+    {
+     "es": "No hay nada en la nevera.",
+     "en": "There is nothing in the fridge.",
+     "key": "nada"
+    },
+    {
+     "es": "El niño no come nada.",
+     "en": "The boy eats nothing.",
+     "key": "nada"
+    }
+   ]
+  },
+  {
+   "id": "algo",
+   "w": "algo",
+   "pos": "pronoun",
+   "level": "A1",
+   "en": "something",
+   "s": [
+    {
+     "es": "Hay algo en la caja.",
+     "en": "There is something in the box.",
+     "key": "algo"
+    },
+    {
+     "es": "Hay algo debajo de la cama.",
+     "en": "There is something under the bed.",
+     "key": "algo"
+    }
+   ]
+  },
+  {
+   "id": "cada",
+   "w": "cada",
+   "pos": "determiner",
+   "level": "A1",
+   "en": "each, every",
+   "s": [
+    {
+     "es": "Cada niño tiene un globo.",
+     "en": "Each child has a balloon.",
+     "key": "Cada"
+    },
+    {
+     "es": "Cada gato tiene su plato.",
+     "en": "Each cat has its bowl.",
+     "key": "Cada"
+    }
+   ]
+  },
+  {
+   "id": "otro",
+   "w": "otro",
+   "pos": "determiner",
+   "level": "A1",
+   "en": "another, other",
+   "s": [
+    {
+     "es": "Quiero otra galleta, mamá.",
+     "en": "I want another cookie, Mum.",
+     "key": "otra"
+    },
+    {
+     "es": "El otro zapato está debajo de la silla.",
+     "en": "The other shoe is under the chair.",
+     "key": "otro"
+    }
+   ]
+  },
+  {
+   "id": "varios",
+   "w": "varios",
+   "pos": "determiner",
+   "level": "A2",
+   "en": "several",
+   "s": [
+    {
+     "es": "Hay varios libros en la mesa.",
+     "en": "There are several books on the table.",
+     "key": "varios"
+    },
+    {
+     "es": "Varios niños juegan al fútbol.",
+     "en": "Several children play football.",
+     "key": "Varios"
+    }
+   ]
+  },
+  {
+   "id": "ninguno",
+   "w": "ninguno",
+   "pos": "determiner",
+   "level": "A2",
+   "en": "no, none, not any",
+   "s": [
+    {
+     "es": "No hay ningún coche en la calle.",
+     "en": "There is no car in the street.",
+     "key": "ningún"
+    },
+    {
+     "es": "Ninguno de los vasos tiene agua.",
+     "en": "None of the glasses has water.",
+     "key": "Ninguno"
+    }
+   ]
+  },
+  {
+   "id": "casi",
+   "w": "casi",
+   "pos": "adverb",
+   "level": "A2",
+   "en": "almost",
+   "s": [
+    {
+     "es": "El vaso está casi lleno.",
+     "en": "The glass is almost full.",
+     "key": "casi"
+    },
+    {
+     "es": "Casi termino el puzle.",
+     "en": "I have almost finished the puzzle.",
+     "key": "Casi"
+    }
+   ]
+  },
+  {
+   "id": "la_mitad",
+   "w": "la mitad",
+   "pos": "noun",
+   "level": "A1",
+   "en": "half",
+   "s": [
+    {
+     "es": "Como la mitad de la manzana.",
+     "en": "I eat half of the apple.",
+     "key": "la mitad"
+    },
+    {
+     "es": "La mitad de la pizza es para ti.",
+     "en": "Half of the pizza is for you.",
+     "key": "La mitad"
+    }
+   ]
+  },
+  {
+   "id": "el_par",
+   "w": "el par",
+   "pos": "noun",
+   "level": "A1",
+   "en": "pair",
+   "s": [
+    {
+     "es": "Compro un par de zapatos.",
+     "en": "I buy a pair of shoes.",
+     "key": "par"
+    },
+    {
+     "es": "Tengo un par de calcetines rojos.",
+     "en": "I have a pair of red socks.",
+     "key": "par"
+    }
+   ]
+  },
+  {
+   "id": "el_numero",
+   "w": "el número",
+   "pos": "noun",
+   "level": "A1",
+   "en": "number",
+   "s": [
+    {
+     "es": "El niño escribe un número.",
+     "en": "The boy writes a number.",
+     "key": "número"
+    },
+    {
+     "es": "Este es mi número de teléfono.",
+     "en": "This is my phone number.",
+     "key": "número"
+    }
+   ]
+  },
+  {
+   "id": "el_kilo",
+   "w": "el kilo",
+   "pos": "noun",
+   "level": "A2",
+   "en": "kilo",
+   "s": [
+    {
+     "es": "Compro un kilo de tomates.",
+     "en": "I buy a kilo of tomatoes.",
+     "key": "kilo"
+    },
+    {
+     "es": "Mi gato pesa cinco kilos.",
+     "en": "My cat weighs five kilos.",
+     "key": "kilos"
+    }
+   ]
+  },
+  {
+   "id": "contar",
+   "w": "contar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to count",
+   "s": [
+    {
+     "es": "El niño cuenta con los dedos.",
+     "en": "The boy counts on his fingers.",
+     "key": "cuenta"
+    },
+    {
+     "es": "Mi abuelo cuenta las monedas.",
+     "en": "My grandfather counts the coins.",
+     "key": "cuenta"
+    }
+   ]
+  },
+  {
+   "id": "sumar",
+   "w": "sumar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to add (up)",
+   "s": [
+    {
+     "es": "La niña suma en la pizarra.",
+     "en": "The girl adds on the board.",
+     "key": "suma"
+    },
+    {
+     "es": "Dos más tres suman cinco.",
+     "en": "Two plus three make five.",
+     "key": "suman"
+    }
+   ]
+  },
+  {
+   "id": "repartir",
+   "w": "repartir",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to hand out, to share out",
+   "s": [
+    {
+     "es": "Mamá reparte la pizza.",
+     "en": "Mum shares out the pizza.",
+     "key": "reparte"
+    },
+    {
+     "es": "El profesor reparte los libros.",
+     "en": "The teacher hands out the books.",
+     "key": "reparte"
+    }
+   ]
+  }
+ ]
+}
