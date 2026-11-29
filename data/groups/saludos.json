@@ -1,0 +1,110 @@
+{ "words": [
+  { "id": "hola", "w": "hola", "pos": "interjection", "level": "A1", "en": "hello, hi",
+    "s": [
+      { "es": "¡Hola! Soy tu nuevo vecino.", "en": "Hi! I'm your new neighbour.", "key": "Hola" },
+      { "es": "La niña dice hola al perro.", "en": "The girl says hello to the dog.", "key": "hola" } ] },
+  { "id": "adios", "w": "adiós", "pos": "interjection", "level": "A1", "en": "goodbye",
+    "s": [
+      { "es": "¡Adiós! El barco sale ya.", "en": "Goodbye! The boat is leaving now.", "key": "Adiós" },
+      { "es": "Mi amigo dice adiós desde el coche.", "en": "My friend says goodbye from the car.", "key": "adiós" } ] },
+  { "id": "gracias", "w": "gracias", "pos": "interjection", "level": "A1", "en": "thank you, thanks",
+    "s": [
+      { "es": "Gracias por el regalo, abuela.", "en": "Thank you for the present, Grandma.", "key": "Gracias" },
+      { "es": "El cliente dice gracias al camarero.", "en": "The customer says thank you to the waiter.", "key": "gracias" } ] },
+  { "id": "por_favor", "w": "por favor", "pos": "phrase", "level": "A1", "en": "please",
+    "s": [
+      { "es": "Un café, por favor.", "en": "A coffee, please.", "key": "por favor" },
+      { "es": "Pásame la sal, por favor.", "en": "Pass me the salt, please.", "key": "por favor" } ] },
+  { "id": "si", "w": "sí", "pos": "adverb", "level": "A1", "en": "yes",
+    "s": [
+      { "es": "Sí, quiero un poco de pastel.", "en": "Yes, I want a bit of cake.", "key": "Sí" },
+      { "es": "Mi amiga dice que sí con la cabeza.", "en": "My friend nods yes.", "key": "sí" } ] },
+  { "id": "no", "w": "no", "pos": "adverb", "level": "A1", "en": "no, not",
+    "s": [
+      { "es": "No, gracias, no quiero café.", "en": "No, thanks, I don't want coffee.", "key": "No" },
+      { "es": "El niño dice que no con la cabeza.", "en": "The boy shakes his head no.", "key": "no" } ] },
+  { "id": "perdon", "w": "perdón", "pos": "interjection", "level": "A1", "en": "sorry, excuse me",
+    "s": [
+      { "es": "¡Perdón! No te vi.", "en": "Sorry! I didn't see you.", "key": "Perdón" },
+      { "es": "Perdón, ¿qué hora es?", "en": "Excuse me, what time is it?", "key": "Perdón" } ] },
+  { "id": "de_nada", "w": "de nada", "pos": "phrase", "level": "A1", "en": "you're welcome",
+    "s": [
+      { "es": "—Gracias por la ayuda. —¡De nada!", "en": "\"Thanks for the help.\" \"You're welcome!\"", "key": "De nada" },
+      { "es": "—Gracias por el libro. —De nada.", "en": "\"Thanks for the book.\" \"You're welcome.\"", "key": "De nada" } ] },
+  { "id": "buenos_dias", "w": "buenos días", "pos": "phrase", "level": "A1", "en": "good morning",
+    "s": [
+      { "es": "Buenos días, mamá. ¿Hay café?", "en": "Good morning, Mum. Is there coffee?", "key": "Buenos días" },
+      { "es": "El panadero dice buenos días.", "en": "The baker says good morning.", "key": "buenos días" } ] },
+  { "id": "buenas_tardes", "w": "buenas tardes", "pos": "phrase", "level": "A1", "en": "good afternoon, good evening",
+    "s": [
+      { "es": "Buenas tardes, señora García.", "en": "Good afternoon, Mrs García.", "key": "Buenas tardes" },
+      { "es": "Los niños dicen buenas tardes al profesor.", "en": "The children say good afternoon to the teacher.", "key": "buenas tardes" } ] },
+  { "id": "buenas_noches", "w": "buenas noches", "pos": "phrase", "level": "A1", "en": "good night, good evening",
+    "s": [
+      { "es": "Buenas noches, hijo. Que duermas bien.", "en": "Good night, son. Sleep well.", "key": "Buenas noches" },
+      { "es": "Mi abuelo dice buenas noches y apaga la luz.", "en": "My grandpa says good night and turns off the light.", "key": "buenas noches" } ] },
+  { "id": "que_tal", "w": "¿qué tal?", "pos": "question", "level": "A1", "en": "how are you?, how is it going?",
+    "s": [
+      { "es": "Hola, Pedro, ¿qué tal?", "en": "Hi, Pedro, how's it going?", "key": "¿qué tal?" },
+      { "es": "¿Qué tal el examen? —¡Muy bien!", "en": "How was the exam? \"Very good!\"", "key": "¿Qué tal" } ] },
+  { "id": "bienvenido", "w": "bienvenido", "pos": "adjective", "level": "A1", "en": "welcome",
+    "s": [
+      { "es": "¡Bienvenido a casa, papá!", "en": "Welcome home, Dad!", "key": "Bienvenido" },
+      { "es": "Bienvenido a la clase, Tomás.", "en": "Welcome to the class, Tomás.", "key": "Bienvenido" } ] },
+  { "id": "lo_siento", "w": "lo siento", "pos": "phrase", "level": "A1", "en": "I'm sorry",
+    "s": [
+      { "es": "Lo siento, rompí tu taza.", "en": "I'm sorry, I broke your mug.", "key": "Lo siento" },
+      { "es": "Lo siento, llego tarde.", "en": "I'm sorry, I'm late.", "key": "Lo siento" } ] },
+  { "id": "vale", "w": "vale", "pos": "interjection", "level": "A1", "en": "OK, all right",
+    "s": [
+      { "es": "—¿Jugamos al fútbol? —¡Vale!", "en": "\"Shall we play football?\" \"OK!\"", "key": "Vale" },
+      { "es": "Vale, yo lavo los platos.", "en": "OK, I'll wash the dishes.", "key": "Vale" } ] },
+  { "id": "claro", "w": "claro", "pos": "interjection", "level": "A1", "en": "of course, sure",
+    "s": [
+      { "es": "¡Claro! Te ayudo con la maleta.", "en": "Of course! I'll help you with the suitcase.", "key": "Claro" },
+      { "es": "Claro, puedes sentarte aquí.", "en": "Sure, you can sit here.", "key": "Claro" } ] },
+  { "id": "ojala", "w": "ojalá", "pos": "interjection", "level": "A2", "en": "I hope, let's hope",
+    "s": [
+      { "es": "Ojalá no llueva mañana.", "en": "I hope it doesn't rain tomorrow.", "key": "Ojalá" },
+      { "es": "Ojalá tenga un perro pronto.", "en": "I hope I get a dog soon.", "key": "Ojalá" } ] },
+  { "id": "felicidades", "w": "felicidades", "pos": "interjection", "level": "A1", "en": "congratulations, happy birthday",
+    "s": [
+      { "es": "¡Felicidades, Lucía! Hoy cumples ocho años.", "en": "Happy birthday, Lucía! You're eight today.", "key": "Felicidades" },
+      { "es": "¡Felicidades por la boda, chicos!", "en": "Congratulations on the wedding, you two!", "key": "Felicidades" } ] },
+  { "id": "hasta_luego", "w": "hasta luego", "pos": "phrase", "level": "A1", "en": "see you later, bye",
+    "s": [
+      { "es": "Hasta luego, voy a comprar pan.", "en": "See you later, I'm going to buy bread.", "key": "Hasta luego" },
+      { "es": "Hasta luego, nos vemos a las cinco.", "en": "See you later, we'll meet at five.", "key": "Hasta luego" } ] },
+  { "id": "hasta_manana", "w": "hasta mañana", "pos": "phrase", "level": "A1", "en": "see you tomorrow",
+    "s": [
+      { "es": "Hasta mañana, profesora.", "en": "See you tomorrow, Miss.", "key": "Hasta mañana" },
+      { "es": "Hasta mañana, me voy a casa.", "en": "See you tomorrow, I'm going home.", "key": "Hasta mañana" } ] },
+  { "id": "mucho_gusto", "w": "mucho gusto", "pos": "phrase", "level": "A1", "en": "nice to meet you",
+    "s": [
+      { "es": "Mucho gusto, me llamo Carlos.", "en": "Nice to meet you, my name is Carlos.", "key": "Mucho gusto" },
+      { "es": "—Esta es mi hermana. —Mucho gusto.", "en": "\"This is my sister.\" \"Nice to meet you.\"", "key": "Mucho gusto" } ] },
+  { "id": "con_permiso", "w": "con permiso", "pos": "phrase", "level": "A2", "en": "excuse me (to get past or come in)",
+    "s": [
+      { "es": "Con permiso, ¿puedo pasar?", "en": "Excuse me, can I get past?", "key": "Con permiso" },
+      { "es": "Con permiso, ¿puedo entrar?", "en": "Excuse me, may I come in?", "key": "Con permiso" } ] },
+  { "id": "bien", "w": "bien", "pos": "adverb", "level": "A1", "en": "well, fine",
+    "s": [
+      { "es": "—¿Cómo estás? —Estoy bien, gracias.", "en": "\"How are you?\" \"I'm fine, thanks.\"", "key": "bien" },
+      { "es": "Mi hermana canta muy bien.", "en": "My sister sings very well.", "key": "bien" } ] },
+  { "id": "amable", "w": "amable", "pos": "adjective", "level": "A1", "en": "kind, friendly",
+    "s": [
+      { "es": "Mi vecina es amable: me da galletas.", "en": "My neighbour is kind: she gives me biscuits.", "key": "amable" },
+      { "es": "Un chico amable ayuda a una señora.", "en": "A kind boy helps a lady.", "key": "amable" } ] },
+  { "id": "saludar", "w": "saludar", "pos": "verb", "level": "A1", "en": "to greet, to say hello",
+    "s": [
+      { "es": "El niño saluda a su abuela.", "en": "The boy greets his grandmother.", "key": "saluda" },
+      { "es": "Los jugadores saludan al público.", "en": "The players wave to the crowd.", "key": "saludan" } ] },
+  { "id": "despedirse", "w": "despedirse", "pos": "verb", "level": "A2", "en": "to say goodbye",
+    "s": [
+      { "es": "Los amigos se despiden con un abrazo.", "en": "The friends say goodbye with a hug.", "key": "se despiden" },
+      { "es": "Me despido de mi perro por la mañana.", "en": "I say goodbye to my dog in the morning.", "key": "Me despido" } ] },
+  { "id": "el_beso", "w": "el beso", "pos": "noun", "level": "A1", "en": "kiss",
+    "s": [
+      { "es": "Mi madre me da un beso.", "en": "My mother gives me a kiss.", "key": "beso" },
+      { "es": "La abuela manda un beso desde la ventana.", "en": "Grandma blows a kiss from the window.", "key": "beso" } ] }
+] }

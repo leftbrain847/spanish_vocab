@@ -76,6 +76,8 @@ button{font:inherit;color:inherit}
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const DAY = 864e5;
+// A frozen day snapshot carries its data and pictures inline (window.INLINE); the live site loads files.
+const IMG = (p) => (window.INLINE && window.INLINE.img[p]) || p;
 let DATA, CFG, WORDS = {};
 // state, kept in this browser only
 const store = { load() { try { return JSON.parse(localStorage.getItem("sv1") || "{}"); } catch { return {}; } }, save(s) { try { localStorage.setItem("sv1", JSON.stringify(s)); } catch {} } };
@@ -85,7 +87,7 @@ const toast = (t) => { const el = $("toast"); el.textContent = t; el.style.displ
 
 // audio: one element, so iOS lets later plays through after the first tap
 const audio = new Audio(); let unlocked = false;
-const play = (wid, n) => { audio.src = `audio/${CFG.voices[S.voice].id}/${wid}_${n}.mp3`; audio.play().catch(() => {}); };
+const play = (wid, n) => { if (window.INLINE) return toast("Audio is on the live site"); audio.src = `audio/${CFG.voices[S.voice].id}/${wid}_${n}.mp3`; audio.play().catch(() => {}); };
 audio.addEventListener("error", () => toast("Audio coming soon for this word"));
 
 const mark = (es, key) => { const i = es.indexOf(key); return i < 0 ? esc(es) : esc(es.slice(0, i)) + "<mark>" + esc(key) + "</mark>" + esc(es.slice(i + key.length)); };
@@ -101,7 +103,7 @@ function home() {
   $("reviewBox").innerHTML = d.length ? `<div class="review"><span><b>Repaso</b><br><small>${d.length} sticker${d.length > 1 ? "s" : ""} to check today</small></span><button class="btn primary" id="startReview">Repasar</button></div>` : "";
   if (d.length) $("startReview").onclick = () => openFeed("review");
   $("groups").innerHTML = DATA.groups.filter((g) => g.words.length).map((g) => { const n = g.words.filter((w) => S.got[w.id]).length;
-    return `<button class="gcard" data-g="${esc(g.id)}"><img src="svg/${esc(g.words[0].id)}_1.svg" alt="" loading="lazy"><div><b>${esc(g.title)}</b><small>${esc(g.en)} · ${esc(g.level)} · ${g.words.length} palabras</small><div class="meter"><i style="width:${Math.round(100 * n / g.words.length)}%"></i></div></div></button>`; }).join("");
+    return `<button class="gcard" data-g="${esc(g.id)}"><img src="${IMG(`svg/${esc(g.words[0].id)}_1.svg`)}" alt="" loading="lazy"><div><b>${esc(g.title)}</b><small>${esc(g.en)} · ${esc(g.level)} · ${g.words.length} palabras</small><div class="meter"><i style="width:${Math.round(100 * n / g.words.length)}%"></i></div></div></button>`; }).join("");
   show("home");
 }
 
@@ -110,7 +112,7 @@ function slide(w, i) {
   const has = S.got[w.id] && mode === "learn";
   return `<section class="slide" data-i="${i}">
   <div class="chip"><b>${esc(w.w)}</b> · ${esc(CFG.pos[w.pos] || w.pos)} · ${esc(w.level)}</div>
-  <div class="art${has ? " got" : ""}" id="art${i}">${has ? `<img src="sticker/${esc(w.id)}.svg" alt="${esc(w.w)} sticker">` : `<img src="svg/${esc(w.id)}_1.svg" alt="">`}
+  <div class="art${has ? " got" : ""}" id="art${i}">${has ? `<img src="${IMG(`sticker/${esc(w.id)}.svg`)}" alt="${esc(w.w)} sticker">` : `<img src="${IMG(`svg/${esc(w.id)}_1.svg`)}" alt="">`}
     <div class="dots"><button data-n="1" aria-pressed="true" aria-label="Frase 1">1</button><button data-n="2" aria-pressed="false" aria-label="Frase 2">2</button></div></div>
   <div class="es" id="es${i}">${mark(w.s[0].es, w.s[0].key)}</div><div class="en" id="en${i}"></div>
   <div class="row"><button class="btn" data-act="play">▶ Escuchar</button><button class="btn" data-act="hint" aria-label="Translation">?</button>
@@ -130,7 +132,7 @@ function setSentence(i, n) {
   const w = list[i], sl = document.querySelector(`.slide[data-i="${i}"]`); sl.dataset.n = n;
   sl.querySelectorAll(".dots button").forEach((b) => b.setAttribute("aria-pressed", +b.dataset.n === n));
   const art = $("art" + i), img = art.querySelector("img");
-  img.src = S.got[w.id] && mode === "learn" && n === 1 ? `sticker/${w.id}.svg` : `svg/${w.id}_${n}.svg`;
+  img.src = IMG(S.got[w.id] && mode === "learn" && n === 1 ? `sticker/${w.id}.svg` : `svg/${w.id}_${n}.svg`);
   $("es" + i).innerHTML = mark(w.s[n - 1].es, w.s[n - 1].key); $("en" + i).textContent = "";
 }
 $("feed").addEventListener("click", (e) => {
@@ -141,7 +143,7 @@ $("feed").addEventListener("click", (e) => {
   if (a === "play") play(w.id, n);
   if (a === "hint") { const en = $("en" + i); en.textContent = en.textContent ? "" : `${w.en} — ${w.s[n - 1].en}`; }
   if (a === "got" && !S.got[w.id]) { S.got[w.id] = { at: Date.now(), step: 0, due: Date.now() + step[0] * DAY }; save();
-    const art = $("art" + i); art.classList.add("got", "pop"); art.querySelector("img").src = `sticker/${w.id}.svg`; b.className = "btn done"; b.textContent = "Sticker ✓"; setSentence(i, 1); }
+    const art = $("art" + i); art.classList.add("got", "pop"); art.querySelector("img").src = IMG(`sticker/${w.id}.svg`); b.className = "btn done"; b.textContent = "Sticker ✓"; setSentence(i, 1); }
   if (a === "ok" || a === "again") { const g = S.got[w.id]; g.step = a === "ok" ? Math.min(g.step + 1, step.length - 1) : 0; g.due = Date.now() + step[g.step] * DAY; save();
     b.parentNode.innerHTML = `<span class="chip">${a === "ok" ? "Next check in " + step[g.step] + " d" : "Back tomorrow"}</span>`; }
 });
@@ -155,7 +157,7 @@ function album() {
   if (!got.length) { $("albumBody").innerHTML = `<p class="empty">No stickers yet. Tap <b>¡Lo sé!</b> on a word you know to earn it.</p>`; return show("album"); }
   const key = S.sort === "pos" ? (w) => CFG.pos[w.pos] || w.pos : S.sort === "group" ? (w) => w.group : (w) => w.level;
   const by = {}; got.forEach((w) => (by[key(w)] ||= []).push(w));
-  $("albumBody").innerHTML = Object.keys(by).sort().map((k) => `<h2>${esc(k)} · ${by[k].length}</h2><div class="stickers">${by[k].map((w) => `<div class="st"><img src="sticker/${esc(w.id)}.svg" alt="" loading="lazy"><span>${esc(w.w)}</span></div>`).join("")}</div>`).join("");
+  $("albumBody").innerHTML = Object.keys(by).sort().map((k) => `<h2>${esc(k)} · ${by[k].length}</h2><div class="stickers">${by[k].map((w) => `<div class="st"><img src="${IMG(`sticker/${esc(w.id)}.svg`)}" alt="" loading="lazy"><span>${esc(w.w)}</span></div>`).join("")}</div>`).join("");
   show("album");
 }
 
@@ -167,7 +169,7 @@ document.addEventListener("click", (e) => {
   const s = e.target.closest("[data-sort]"); if (s) { S.sort = s.dataset.sort; save(); album(); }
 });
 
-fetch("data.json").then((r) => r.json()).then((d) => {
+(window.INLINE ? Promise.resolve(window.INLINE.data) : fetch("data.json").then((r) => r.json())).then((d) => {
   DATA = d; CFG = d.config; d.groups.forEach((g) => g.words.forEach((w) => WORDS[w.id] = w));
   setVoice(S.voice && CFG.voices[S.voice] ? S.voice : CFG.defaultVoice); home();
 }).catch(() => { document.body.innerHTML = "<p class='empty'>Could not load the word list.</p>"; });
