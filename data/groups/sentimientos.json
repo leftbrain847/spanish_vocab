@@ -1,0 +1,161 @@
+{ "words": [
+  { "id": "contento", "w": "contento", "pos": "adjective", "level": "A1", "en": "happy, pleased",
+    "s": [
+      { "es": "Mi abuela está contenta en su jardín.", "en": "My grandmother is happy in her garden.", "key": "contenta" },
+      { "es": "El perro está contento con su pelota.", "en": "The dog is happy with its ball.", "key": "contento" } ] },
+  { "id": "feliz", "w": "feliz", "pos": "adjective", "level": "A1", "en": "happy",
+    "s": [
+      { "es": "Estoy feliz con mi perrito nuevo.", "en": "I'm happy with my new puppy.", "key": "feliz" },
+      { "es": "Los novios están felices en su boda.", "en": "The bride and groom are happy at their wedding.", "key": "felices" } ] },
+  { "id": "triste", "w": "triste", "pos": "adjective", "level": "A1", "en": "sad",
+    "s": [
+      { "es": "El niño está triste porque su osito está roto.", "en": "The boy is sad because his teddy bear is broken.", "key": "triste" },
+      { "es": "La niña está triste porque se cayó su helado.", "en": "The girl is sad because her ice cream fell.", "key": "triste" } ] },
+  { "id": "enfadado", "w": "enfadado", "pos": "adjective", "level": "A1", "en": "angry",
+    "s": [
+      { "es": "Mi padre está enfadado con el perro.", "en": "My father is angry with the dog.", "key": "enfadado" },
+      { "es": "El conductor está enfadado por el tráfico.", "en": "The driver is angry about the traffic.", "key": "enfadado" } ] },
+  { "id": "cansado", "w": "cansado", "pos": "adjective", "level": "A1", "en": "tired",
+    "s": [
+      { "es": "Estoy cansado después de correr.", "en": "I'm tired after running.", "key": "cansado" },
+      { "es": "Mi madre llega cansada del trabajo.", "en": "My mother gets home tired from work.", "key": "cansada" } ] },
+  { "id": "aburrido", "w": "aburrido", "pos": "adjective", "level": "A1", "en": "bored",
+    "s": [
+      { "es": "Estoy aburrido en esta cola tan larga.", "en": "I'm bored in this very long queue.", "key": "aburrido" },
+      { "es": "El niño está aburrido en clase.", "en": "The boy is bored in class.", "key": "aburrido" } ] },
+  { "id": "nervioso", "w": "nervioso", "pos": "adjective", "level": "A1", "en": "nervous",
+    "s": [
+      { "es": "Estoy nervioso antes del examen.", "en": "I'm nervous before the exam.", "key": "nervioso" },
+      { "es": "El chico está nervioso antes de cantar.", "en": "The boy is nervous before singing.", "key": "nervioso" } ] },
+  { "id": "preocupado", "w": "preocupado", "pos": "adjective", "level": "A2", "en": "worried",
+    "s": [
+      { "es": "La madre está preocupada porque su hijo tiene fiebre.", "en": "The mother is worried because her son has a fever.", "key": "preocupada" },
+      { "es": "Mi vecino está preocupado por su gato.", "en": "My neighbour is worried about his cat.", "key": "preocupado" } ] },
+  { "id": "enfermo", "w": "enfermo", "pos": "adjective", "level": "A1", "en": "sick, ill",
+    "s": [
+      { "es": "Hoy estoy enfermo y no voy a trabajar.", "en": "Today I'm sick and I'm not going to work.", "key": "enfermo" },
+      { "es": "El niño está enfermo y va al médico.", "en": "The boy is sick and goes to the doctor.", "key": "enfermo" } ] },
+  { "id": "sorprendido", "w": "sorprendido", "pos": "adjective", "level": "A2", "en": "surprised",
+    "s": [
+      { "es": "Está sorprendido con su nota: ¡un diez!", "en": "He is surprised by his grade: a ten!", "key": "sorprendido" },
+      { "es": "El niño está sorprendido con el mago.", "en": "The boy is surprised by the magician.", "key": "sorprendido" } ] },
+  { "id": "tranquilo", "w": "tranquilo", "pos": "adjective", "level": "A1", "en": "calm, relaxed",
+    "s": [
+      { "es": "El abuelo está tranquilo en la playa.", "en": "Grandpa is relaxed at the beach.", "key": "tranquilo" },
+      { "es": "Ella está tranquila con su té.", "en": "She is calm with her tea.", "key": "tranquila" } ] },
+  { "id": "el_miedo", "w": "el miedo", "pos": "noun", "level": "A1", "en": "fear",
+    "s": [
+      { "es": "El niño tiene miedo de la oscuridad.", "en": "The boy is afraid of the dark.", "key": "miedo" },
+      { "es": "Tengo miedo de los perros grandes.", "en": "I'm afraid of big dogs.", "key": "miedo" } ] },
+  { "id": "el_amor", "w": "el amor", "pos": "noun", "level": "A1", "en": "love",
+    "s": [
+      { "es": "El amor de una madre es muy grande.", "en": "A mother's love is very big.", "key": "amor" },
+      { "es": "Ella escribe una carta de amor.", "en": "She writes a love letter.", "key": "amor" } ] },
+  { "id": "reir", "w": "reír", "pos": "verb", "level": "A1", "en": "to laugh",
+    "s": [
+      { "es": "Los niños se ríen con el payaso.", "en": "The children laugh at the clown.", "key": "ríen" },
+      { "es": "Mi abuelo ríe mucho con la tele.", "en": "My grandpa laughs a lot at the TV.", "key": "ríe" } ] },
+  { "id": "llorar", "w": "llorar", "pos": "verb", "level": "A1", "en": "to cry",
+    "s": [
+      { "es": "El bebé llora porque tiene hambre.", "en": "The baby cries because he is hungry.", "key": "llora" },
+      { "es": "Lloro cuando corto cebolla.", "en": "I cry when I cut onion.", "key": "Lloro" } ] },
+  { "id": "sonreir", "w": "sonreír", "pos": "verb", "level": "A1", "en": "to smile",
+    "s": [
+      { "es": "La niña sonríe para la foto.", "en": "The girl smiles for the photo.", "key": "sonríe" },
+      { "es": "El panadero sonríe a los clientes.", "en": "The baker smiles at the customers.", "key": "sonríe" } ] },
+  { "id": "gritar", "w": "gritar", "pos": "verb", "level": "A1", "en": "to shout, to scream",
+    "s": [
+      { "es": "El entrenador grita en el partido.", "en": "The coach shouts during the match.", "key": "grita" },
+      { "es": "No grites, el bebé duerme.", "en": "Don't shout, the baby is sleeping.", "key": "grites" } ] },
+  { "id": "solo", "w": "solo", "pos": "adjective", "level": "A1", "en": "alone",
+    "s": [
+      { "es": "El abuelo come solo en la cocina.", "en": "Grandpa eats alone in the kitchen.", "key": "solo" },
+      { "es": "El perro está solo en casa.", "en": "The dog is home alone.", "key": "solo" } ] },
+  { "id": "ocupado", "w": "ocupado", "pos": "adjective", "level": "A1", "en": "busy; occupied",
+    "s": [
+      { "es": "Mamá está muy ocupada en la oficina.", "en": "Mum is very busy at the office.", "key": "ocupada" },
+      { "es": "El baño está ocupado.", "en": "The bathroom is occupied.", "key": "ocupado" } ] },
+  { "id": "listo", "w": "listo", "pos": "adjective", "level": "A1", "en": "ready",
+    "s": [
+      { "es": "Ya estoy lista para salir.", "en": "I'm ready to go out now.", "key": "lista" },
+      { "es": "La cena está lista.", "en": "Dinner is ready.", "key": "lista" } ] },
+  { "id": "asustado", "w": "asustado", "pos": "adjective", "level": "A2", "en": "scared, frightened",
+    "s": [
+      { "es": "El gato está asustado por el perro.", "en": "The cat is scared of the dog.", "key": "asustado" },
+      { "es": "La niña está asustada por la tormenta.", "en": "The girl is frightened by the storm.", "key": "asustada" } ] },
+  { "id": "emocionado", "w": "emocionado", "pos": "adjective", "level": "A2", "en": "excited",
+    "s": [
+      { "es": "El niño está emocionado con su bici nueva.", "en": "The boy is excited about his new bike.", "key": "emocionado" },
+      { "es": "Ella está emocionada en el concierto.", "en": "She is excited at the concert.", "key": "emocionada" } ] },
+  { "id": "orgulloso", "w": "orgulloso", "pos": "adjective", "level": "A2", "en": "proud",
+    "s": [
+      { "es": "El padre está orgulloso de su hija.", "en": "The father is proud of his daughter.", "key": "orgulloso" },
+      { "es": "Estoy orgulloso de mi dibujo.", "en": "I'm proud of my drawing.", "key": "orgulloso" } ] },
+  { "id": "timido", "w": "tímido", "pos": "adjective", "level": "A2", "en": "shy",
+    "s": [
+      { "es": "El niño es tímido y se esconde.", "en": "The boy is shy and hides.", "key": "tímido" },
+      { "es": "Mi hermana es muy tímida en clase.", "en": "My sister is very shy in class.", "key": "tímida" } ] },
+  { "id": "enamorado", "w": "enamorado", "pos": "adjective", "level": "A2", "en": "in love",
+    "s": [
+      { "es": "Pedro está enamorado de Ana.", "en": "Pedro is in love with Ana.", "key": "enamorado" },
+      { "es": "Mi gato está enamorado de la gata vecina.", "en": "My cat is in love with the neighbour's cat.", "key": "enamorado" } ] },
+  { "id": "la_sonrisa", "w": "la sonrisa", "pos": "noun", "level": "A2", "en": "smile",
+    "s": [
+      { "es": "Tiene una sonrisa muy bonita.", "en": "She has a very nice smile.", "key": "sonrisa" },
+      { "es": "El dentista mira mi sonrisa.", "en": "The dentist looks at my smile.", "key": "sonrisa" } ] },
+  { "id": "la_lagrima", "w": "la lágrima", "pos": "noun", "level": "A2", "en": "tear (from crying)",
+    "s": [
+      { "es": "Una lágrima cae por su cara.", "en": "A tear runs down her face.", "key": "lágrima" },
+      { "es": "Tiene lágrimas en los ojos en el cine.", "en": "He has tears in his eyes at the cinema.", "key": "lágrimas" } ] },
+  { "id": "la_sorpresa", "w": "la sorpresa", "pos": "noun", "level": "A1", "en": "surprise",
+    "s": [
+      { "es": "¡Sorpresa! Es tu fiesta de cumpleaños.", "en": "Surprise! It's your birthday party.", "key": "Sorpresa" },
+      { "es": "La caja tiene una sorpresa dentro.", "en": "The box has a surprise inside.", "key": "sorpresa" } ] },
+  { "id": "la_alegria", "w": "la alegría", "pos": "noun", "level": "A2", "en": "joy",
+    "s": [
+      { "es": "Los niños saltan de alegría en la nieve.", "en": "The children jump for joy in the snow.", "key": "alegría" },
+      { "es": "¡Qué alegría verte, abuela!", "en": "How lovely to see you, Grandma!", "key": "alegría" } ] },
+  { "id": "sentirse", "w": "sentirse", "pos": "verb", "level": "A1", "en": "to feel",
+    "s": [
+      { "es": "Hoy me siento muy bien.", "en": "Today I feel very good.", "key": "siento" },
+      { "es": "El niño se siente solo en el recreo.", "en": "The boy feels lonely at break time.", "key": "siente" } ] },
+  { "id": "odiar", "w": "odiar", "pos": "verb", "level": "A2", "en": "to hate",
+    "s": [
+      { "es": "El niño odia las verduras.", "en": "The boy hates vegetables.", "key": "odia" },
+      { "es": "Mi gato odia el agua.", "en": "My cat hates water.", "key": "odia" } ] },
+  { "id": "calmarse", "w": "calmarse", "pos": "verb", "level": "A2", "en": "to calm down",
+    "s": [
+      { "es": "Cálmate, es solo una araña.", "en": "Calm down, it's only a spider.", "key": "Cálmate" },
+      { "es": "El bebé se calma con la música.", "en": "The baby calms down with music.", "key": "calma" } ] },
+  { "id": "bostezar", "w": "bostezar", "pos": "verb", "level": "A2", "en": "to yawn",
+    "s": [
+      { "es": "Mi padre bosteza delante de la tele.", "en": "My father yawns in front of the TV.", "key": "bosteza" },
+      { "es": "El perro bosteza en su cama.", "en": "The dog yawns in its bed.", "key": "bosteza" } ] },
+  { "id": "tener_sueno", "w": "tener sueño", "pos": "phrase", "level": "A1", "en": "to be sleepy",
+    "s": [
+      { "es": "Tengo sueño, quiero dormir.", "en": "I'm sleepy, I want to sleep.", "key": "Tengo sueño" },
+      { "es": "El estudiante tiene sueño en la biblioteca.", "en": "The student is sleepy in the library.", "key": "tiene sueño" } ] },
+  { "id": "echar_de_menos", "w": "echar de menos", "pos": "phrase", "level": "A2", "en": "to miss (someone or something)",
+    "s": [
+      { "es": "Echo de menos a mi familia.", "en": "I miss my family.", "key": "Echo de menos" },
+      { "es": "En invierno echamos de menos la playa.", "en": "In winter we miss the beach.", "key": "echamos de menos" } ] },
+  { "id": "que_te_pasa", "w": "¿qué te pasa?", "pos": "phrase", "level": "A1", "en": "what's wrong?",
+    "s": [
+      { "es": "¿Qué te pasa? ¿Estás triste?", "en": "What's wrong? Are you sad?", "key": "¿Qué te pasa?" },
+      { "es": "Mamá pregunta: ¿qué te pasa, hijo?", "en": "Mum asks: what's wrong, son?", "key": "¿qué te pasa" } ] },
+  { "id": "ay", "w": "¡ay!", "pos": "interjection", "level": "A1", "en": "ouch!, oh!",
+    "s": [
+      { "es": "¡Ay! Me duele el pie.", "en": "Ouch! My foot hurts.", "key": "¡Ay!" },
+      { "es": "¡Ay, qué frío hace!", "en": "Oh, it's so cold!", "key": "¡Ay" } ] },
+  { "id": "que_pena", "w": "¡qué pena!", "pos": "interjection", "level": "A1", "en": "what a shame!",
+    "s": [
+      { "es": "¡Qué pena! No hay partido por la lluvia.", "en": "What a shame! No match because of the rain.", "key": "¡Qué pena!" },
+      { "es": "¡Qué pena! Se cayó el pastel.", "en": "What a shame! The cake fell.", "key": "¡Qué pena!" } ] },
+  { "id": "que_bien", "w": "¡qué bien!", "pos": "interjection", "level": "A1", "en": "great!, how nice!",
+    "s": [
+      { "es": "¡Qué bien! Hay pizza para cenar.", "en": "Great! There's pizza for dinner.", "key": "¡Qué bien!" },
+      { "es": "¡Qué bien! Ganamos el partido.", "en": "Great! We won the match.", "key": "¡Qué bien!" } ] },
+  { "id": "mal", "w": "mal", "pos": "adverb", "level": "A1", "en": "badly",
+    "s": [
+      { "es": "El niño duerme mal por el ruido.", "en": "The boy sleeps badly because of the noise.", "key": "mal" },
+      { "es": "Mi hermano canta muy mal.", "en": "My brother sings very badly.", "key": "mal" } ] } ] }
