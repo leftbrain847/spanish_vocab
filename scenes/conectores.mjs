@@ -507,17 +507,6 @@ const B = {
     subj: h.counter(170, 236, 124, 66) + k.person({ x: 96, y: 236, top: P.red2, bottom: P.navy, arms: ["hold", "point"], hair: "pony", hc: P.hair.blond, mood: "happy" })
       + h.bag(96, 196, 56, 50, P.tan) + k.food.bread(98, 150, .5) + h.milk(176, 150, .9) + h.plus(136, 112, 13) + h.coinRow(214, 160, 2),
   })),
-  asi_1: sc((k, h, P) => ({
-    bg: k.bg.living() + h.radio(250, 236, .8, P.teal) + h.notes([[248, 160, 1], [272, 140, 1]], P.blue),
-    subj: k.person({ x: 90, y: 240, top: P.red2, bottom: P.navy, arms: ["up", "hip"], legs: "walk", hair: "long", hc: P.hair.black, mood: "laugh", skin: P.skin[2] })
-      + k.person({ x: 196, y: 240, age: "kid", top: P.gold, bottom: P.blue, arms: ["up", "hip"], legs: "walk", hair: "kid", hc: P.hair.black, mood: "happy", skin: P.skin[2] }),
-  })),
-  asi_2: sc((k, h, P) => ({
-    bg: k.bg.kitchen(),
-    subj: k.person({ x: 84, y: 236, top: P.white, bottom: P.navy, arms: ["front", "point"], hair: "short", hc: P.hair.gray, mood: "happy", beard: true }) + h.counter(100, 236, 180, 86) + h.board(170, 150, 120) + k.food.bread(172, 140, 1.1)
-      + k.D(`<path d="M150,106 v34 M172,104 v36 M194,106 v34" stroke="${P.red2}" stroke-width="2.4" stroke-dasharray="4 4"/>`) + h.knife(150, 96, 0)
-      + k.person({ x: 256, y: 236, s: .9, age: "kid", top: P.pink, bottom: P.blue, arms: ["down", "down"], hair: "pony", hc: P.hair.brown, mood: "wow" }),
-  })),
   por_eso_1: sc((k, h, P) => ({
     bg: k.bg.street(),
     subj: h.cloud(66, 92, 1.4, P.gray) + h.rain(30, 116, 80, 110, P.blue2, 14) + h.fat(124, 150, 46) + k.person({ x: 214, y: 240, top: P.gold, bottom: P.navy, arms: ["down", "up"], hair: "long", hc: P.hair.red, mood: "happy" }) + h.umbrella(254, 92, 1.1, P.red2) + h.rain(184, 30, 110, 40, P.blue2, 6),

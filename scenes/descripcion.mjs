@@ -475,17 +475,6 @@ export default {
       + k.R(40, 186, 220, 14, P.woodL, 3) + k.R(56, 200, 12, 40, P.wood, 2) + k.R(232, 200, 12, 40, P.wood, 2) + h.glow(150, 178, 112, 30) + h.pizza(150, 180, 106, 28),
   })),
   // ---------- guapo ----------
-  guapo_1: S((k, h) => ({
-    bg: k.bg.bedroom() + k.R(240, 70, 50, 140, P.woodL, 6) + k.R(246, 76, 38, 128, "#e6f3f8", 4),
-    subj: h.glow(110, 150, 62, 94) + h.who({ x: 110, y: 240, top: P.navy, bottom: P.navy, mood: "happy", arms: ["hip", "down"], hair: "short", hc: P.hair.black }) + h.tie(110, 141, P.red2) + h.sparkles([[62, 92, 9], [156, 100, 8], [150, 150, 6]], P.gold)
-      + h.who({ x: 206, y: 240, s: .85, top: P.pink, mood: "laugh", arms: ["wave", "down"], hair: "long", hc: P.hair.black, dress: true }),
-  })),
-  guapo_2: S((k, h) => ({
-    bg: k.bg.outdoor({ trees: false }) + k.L("M30,236 V110 Q150,10 270,110 V236", P.rose, 12) + h.dots([[30, 140], [40, 100], [80, 66], [150, 48], [220, 66], [260, 100], [270, 140]], 9, P.white),
-    subj: h.glow(116, 150, 62, 96) + h.veil(116, 116, 22) + h.who({ x: 116, y: 240, top: P.white, mood: "laugh", arms: ["hold", "down"], hair: "bun", hc: P.hair.brown, dress: true }) + h.bouquet(104, 160)
-      + h.who({ x: 206, y: 240, top: P.dark, bottom: P.dark, mood: "happy", arms: ["down", "down"], hair: "short", hc: P.hair.black }) + h.tie(206, 141, P.ink),
-  })),
-  // ---------- parecido ----------
   parecido_1: S((k, h) => ({
     bg: k.bg.street(),
     subj: h.glow(150, 214, 140, 36) + k.car(80, 258, P.red2, .72) + k.car(220, 258, P.red, .72) + h.det("M210,224 h40", P.white, 3) + h.who({ x: 152, y: 250, s: .6, top: P.teal, mood: "laugh", arms: ["out", "out"], hair: "short", hc: P.hair.black }),
@@ -577,17 +566,6 @@ export default {
     subj: h.glow(150, 140, 120, 36) + k.dog(90, 240, 1, P.brown, P.brownD) + k.cat(214, 240, 1.62, P.orange) + h.dash("M40,108 H260", P.red2, 3),
   })),
   // ---------- mal / así ----------
-  mal_1: S((k, h) => ({
-    bg: k.bg.living({ frame: false }),
-    subj: h.glow(96, 150, 60, 96) + h.who({ x: 96, y: 240, top: P.red2, mood: "laugh", arms: ["front", "up"], hair: "short", hc: P.hair.brown }) + k.L("M56,166 L66,148", P.dark, 5) + k.C(67, 144, 7, P.grayD) + h.notes(130, 76, P.ink, true) + h.det("M126,104 l8,-4 l-4,8 l10,-4", P.red2, 2.4)
-      + h.who({ x: 230, y: 240, s: .85, top: P.gold, mood: "angry", arms: ["head", "head"], hair: "long", hc: P.hair.black, dress: true }),
-  })),
-  mal_2: S((k, h) => ({
-    bg: k.bg.bedroom({ wall: "#6b7aa6", window: false }) + k.D(`<rect x="200" y="36" width="70" height="60" rx="4" fill="${P.paper}"/><rect x="206" y="42" width="58" height="48" fill="#26304f"/><circle cx="246" cy="58" r="10" fill="#f4f1de"/>`),
-    subj: h.bed(130, 236, 200, P.purple) + k.P("M60,180 Q90,150 130,186 Q170,150 220,176 L230,214 H40Z", P.purple)
-      + h.glow(84, 150, 44, 40) + k.head({ x: 84, y: 150, r: 22, mood: "tired", hair: "short", hc: P.hair.brown }) + k.D(`<path d="M68,158 q6,4 12,0 M88,158 q6,4 12,0" stroke="#7b6ab0" stroke-width="3" fill="none"/>`)
-      + k.R(150, 196, 40, 40, P.woodL, 3) + k.clock(170, 172, 20),
-  })),
   asi_1: S((k, h) => ({
     bg: k.bg.beach(),
     subj: h.glow(110, 130, 96, 40) + h.who({ x: 110, y: 240, top: P.gold, mood: "laugh", arms: ["out", "out"], hair: "short", hc: P.hair.brown, hat: "sun" })

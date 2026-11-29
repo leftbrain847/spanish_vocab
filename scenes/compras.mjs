@@ -341,18 +341,6 @@ export default {
       + bill(k, 196, 194, "20", { w: 40, rot: 6 }) + bill(k, 222, 194, "20", { w: 40, rot: -4 })
       + who(k, { x: 96, arms: ["down", "out"], mood: "laugh", ...PAPA, top: PAL.purple }) + bill(k, 164, 140, "20", { w: 42, rot: -14 }) + k.C(158, 142, 6, SK[0]),
   }),
-  caja_1: (k) => ({
-    bg: store(k) + stick(k, 150, 0, 20, PAL.dark, 3) + `<rect x="100" y="20" width="100" height="32" rx="4" fill="${PAL.red2}"/>` + k.text(150, 43, "CAJA", 20, PAL.white),
-    subj: staff(k, { x: 250, arms: ["out", "down"], skin: SK[3], hair: "long", hc: HC.black }) + counter(k, 158, 142) + terminal(k, 204, LOOK.cy, -4)
-      + cart(k, 88, FL, milk(k, 70, 160, .9) + baguette(k, 100, 140, 64, -40) + apple(k, 120, 150, .3), .85)
-      + who(k, { x: 136, arms: ["down", "out"], mood: "happy", ...LUIS }) + card(k, 196, 132, { rot: -14, w: 36 }) + k.line("M212,112 q6,6 0,12 M218,106 q10,12 0,24", PAL.teal, 2.4) + who(k, { x: 30, arms: ["down", "out"], mood: "laugh", ...ANA }),
-  }),
-  caja_2: (k) => ({
-    bg: store(k),
-    subj: staff(k, { x: 150, arms: ["hip", "hip"], mood: "laugh", skin: SK[2], hair: "short", hc: HC.black }) + counter(k, 30, 240, { y: 160 })
-      + k.R(70, 172, 160, 44, PAL.gray, 4) + [0, 1, 2, 3].map((i) => k.R(76 + i * 38, 178, 34, 32, PAL.grayD, 3) + [0, 1, 2].map((j) => coin(k, 87 + i * 38 + (j % 2) * 12, 204 - j * 9, 8)).join("")).join("")
-      + k.R(60, 150, 180, 16, PAL.grayD, 3) + coin(k, 252, 150, 9) + coin(k, 266, 156, 9),
-  }),
   carrito_1: (k) => ({
     bg: store(k),
     subj: cart(k, 186, FL, milk(k, 146, 148, 1.1) + bottle(k, 236, 146, 1.2, PAL.red2) + baguette(k, 190, 108, 96, -62) + k.food.banana(212, 128, .7) + apple(k, 168, 132, .42) + apple(k, 206, 136, .42, PAL.leaf) + k.food.cheese(170, 146, .7) + orange(k, 124, 134, 13) + orange(k, 252, 134, 12), 1.1)

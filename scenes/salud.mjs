@@ -441,15 +441,6 @@ export default {
     subj: k.R(f.x - 50, f.y - 64, 100, 12, P.woodL, 4) + k.R(f.x - 42, f.y - 52, 8, 52, P.dark, 2) + k.R(f.x + 34, f.y - 52, 8, 52, P.dark, 2) + fig(k, f, { arms: ["hold", "hold"] }) + k.R(f.x + 4, f.y - 34 * u, 14, 22, P.white, 3) + k.D(`<path d="M${f.x + 4},${f.y - 28 * u} h14 M${f.x + 4},${f.y - 22 * u} h14" stroke="${P.grayL}" stroke-width="2"/>`) + fig(k, d, { arms: [{ x: f.x + 24, y: f.y - 28 * u }, "hip"] }) + k.C(f.x + 30, f.y - 28 * u, 8, P.white) + ball(k, 40, FLOOR, 16),
   }; },
   // sentirse
-  sentirse_1: (k) => { const C = cast(k.PAL), P = k.PAL, w = { ...C.woman, x: 150, y: FLOOR, s: 1.3, mood: "laugh", top: P.gold, bottom: P.blue }; return {
-    bg: k.bg.bedroom({ wx: 30 }) + k.bed(170, FLOOR, 120, P.lilac) + k.D(`<path d="M50,90 l-16,-10 M64,98 v-18" stroke="${P.gold}" stroke-width="3"/>`),
-    subj: fig(k, w, { arms: ["up", "up"] }) + k.D(`<g opacity=".9">`) + star(k, 92, 70, 9) + star(k, 210, 64, 8) + k.D(`</g>`),
-  }; },
-  sentirse_2: (k) => { const C = cast(k.PAL), P = k.PAL, d = { ...C.dad, x: 110, y: FLOOR, s: 1.15, legs: "sit", mood: "sick" }, g = { ...C.girl, x: 226, y: FLOOR, s: 1.15, legs: "sit", mood: "wow" }, h = headOf(d); return {
-    bg: k.bg.kitchen(),
-    subj: k.chair(70, FLOOR, P.woodL) + k.chair(250, FLOOR, P.woodL, true) + fig(k, d, { arms: ["hold", "hold"] }) + sweat(k, [[h.x - h.r - 6, h.y - 6]]) + fig(k, g, { arms: ["hold", "hold"] }) + k.table(60, 160, 200, 62) + k.plate(130, 158, 60) + k.food.egg(130, 150, .5) + k.plate(206, 158, 50) + k.R(150, 116, 20, 26, P.blueL, 3),
-  }; },
-  // sano
   sano_1: (k) => { const C = cast(k.PAL), P = k.PAL, g = { ...C.gpa, x: 140, y: FLOOR, s: 1.25, legs: "run", mood: "laugh", top: P.red2, bottom: P.blue }, h = headOf(g); return {
     bg: k.bg.park(),
     subj: fig(k, g, { arms: ["wave", { x: 92, y: FLOOR - 82 }] }) + k.R(h.x - h.r, h.y - h.r * .55, h.r * 2, 7, P.white, 3) + waterBottle(k, 92, FLOOR - 70, .9) + heartIcon(k, 228, 90, .9, P.red2),
@@ -469,25 +460,6 @@ export default {
     subj: k.g(`rotate(5 166 236)`, fig(k, w, { arms: [{ x: h.x - h.r * .8, y: h.y - h.r * .7 }, "out"] }) + dizzy(k, h.x, h.y - h.r - 22)),
   }; },
   // roto
-  roto_1: (k) => { const C = cast(k.PAL), P = k.PAL, m = { ...C.man, x: 110, y: FLOOR, s: 1.3, mood: "sad", top: P.orange }; return {
-    bg: clinic(k, { poster: false, cabinet: false }) + k.R(180, 36, 100, 120, P.dark, 6) + k.R(186, 42, 88, 108, "#1d2533", 3)
-      + k.D(`<path d="M210,60 L226,92 M232,104 L250,136" stroke="#e8eef5" stroke-width="12" stroke-linecap="round"/><path d="M222,94 l6,2 -4,4 6,2" stroke="${P.red2}" stroke-width="3" fill="none"/>`),
-    subj: fig(k, m, { arms: ["down", "none"] }) + sling(k, m.x - 0, m.y, 1.3),
-  }; },
-  roto_2: (k) => { const C = cast(k.PAL), P = k.PAL, g = { ...C.girl, x: 150, y: FLOOR, s: 1.35, mood: "happy", top: P.teal, bottom: P.purple }, u = unit(g); return {
-    bg: k.bg.living({ wx: 214 }),
-    subj: crutch(k, 102, FLOOR, 112, 4) + crutch(k, 198, FLOOR, 112, -4) + fig(k, g, { arms: [{ x: 108, y: FLOOR - 64 }, { x: 192, y: FLOOR - 64 }] }) + k.R(g.x + 2, FLOOR - 50 * u, 16, 52 * u, P.white, 6) + k.D(`<path d="M${g.x + 4},${FLOOR - 36 * u} l12,4 M${g.x + 4},${FLOOR - 20 * u} l12,-3" stroke="${P.red2}" stroke-width="2.4"/>`),
-  }; },
-  // mal
-  mal_1: (k) => { const C = cast(k.PAL), P = k.PAL, hd = { ...C.woman, hair: "short", r: 22, mood: "sick", top: P.gold }; return {
-    bg: k.bg.bedroom() + nightstand(k, 240) + k.clock(265, FLOOR - 76, 18),
-    subj: inBed(k, { x: 30, w: 200, blanket: P.rose, head: hd, sit: true }) + k.L(`M96,152 Q112,168 130,160`, P.gold, 11) + thumbDown(k, 136, 158, P.skin[0]),
-  }; },
-  mal_2: (k) => { const C = cast(k.PAL), P = k.PAL, hd = { ...C.boy, r: 23, mood: "tired" }; return {
-    bg: k.bg.night() + k.R(20, 120, 260, 116, "#3a4a6e", 0) + k.window(200, 30, 70, 60, "#26304f"),
-    subj: inBed(k, { x: 30, w: 200, blanket: P.blue2, head: hd, sit: true }) + puffs(k, 96, 128, 1, .9) + k.D(`<circle cx="84" cy="98" r="3" fill="#fff"/><circle cx="68" cy="92" r="2" fill="#fff"/>`),
-  }; },
-  // ¡socorro!
   socorro_1: (k) => { const C = cast(k.PAL), P = k.PAL, f = { ...C.woman, x: 216, y: 270, s: 1.15, mood: "wow", top: P.red2 }, sh = { x: 86, y: 170, r: 20, skin: P.skin[2], hair: "short", hc: P.hair.black, mood: "wow" }; return {
     bg: k.bg.beach(),
     subj: k.L(`M70,186 L50,140`, P.skin[2], 10) + k.L(`M102,186 L122,140`, P.skin[2], 10) + k.C(50, 138, 7, P.skin[2]) + k.C(122, 138, 7, P.skin[2]) + k.head(sh) + k.flat(`<path d="M30,190 q14,-8 28,0 t28,0 t28,0 t28,0" stroke="#fff" stroke-width="4" fill="none"/>`) + k.R(30, 186, 112, 24, P.blue2, 10)
@@ -498,16 +470,6 @@ export default {
     subj: k.R(196, 80, 26, 156, P.trunk, 4) + k.L(`M206,118 L130,96`, P.trunk, 12) + k.C(206, 64, 60, P.leaf) + k.C(258, 96, 40, P.leafD) + k.C(150, 70, 36, P.leaf) + cat(k, 144, 96, .7, P.orange) + fig(k, g, { arms: ["mouth", { x: 132, y: 112 }] }),
   }; },
   // ¿qué te pasa?
-  que_te_pasa_1: (k) => { const C = cast(k.PAL), P = k.PAL, m = { ...C.mom, x: 196, y: FLOOR, s: 1.2 }, b = { ...C.boy, x: 104, y: FLOOR, s: 1.2, mood: "sad", top: P.gold }, hb = headOf(b); return {
-    bg: k.bg.living({ wx: 214 }),
-    subj: fig(k, b, { arms: [{ x: 96, y: FLOOR - 66 }, { x: 112, y: FLOOR - 64 }] }) + fig(k, m, { arms: [{ x: 132, y: FLOOR - 92 }, "out"] }) + qmark(k, 158, 70, 40),
-  }; },
-  que_te_pasa_2: (k) => { const C = cast(k.PAL), P = k.PAL, a = { ...C.man, x: 98, y: FLOOR, s: 1.1, legs: "sit", mood: "sick", top: P.blue2 }, b = { ...C.woman, x: 216, y: FLOOR, s: 1.15, mood: "wow", top: P.red }, ha = headOf(a); return {
-    bg: office(k),
-    subj: fig(k, a, { arms: [{ x: ha.x - ha.r * .8, y: ha.y - ha.r * .6 }, "hold"] }) + deskT(k, 30, FLOOR, 140, 82) + k.R(44, FLOOR - 120, 50, 38, P.dark, 4) + k.R(48, FLOOR - 116, 42, 30, P.blueL, 2)
-      + fig(k, b, { arms: [{ x: 160, y: FLOOR - 118 }, "hip"] }) + qmark(k, 172, 76, 40) + tissueBox(k, 136, FLOOR - 80, P.rose),
-  }; },
-  // ¡que te mejores!
   que_te_mejores_1: (k) => { const C = cast(k.PAL), P = k.PAL, hd = { ...C.man, r: 22, mood: "happy", fever: true }, f = { ...C.woman, x: 226, y: FLOOR, s: 1.15, top: P.gold, mood: "laugh" }; return {
     bg: k.bg.bedroom({ wx: 30 }) + k.L(`M268,40 L250,120`, P.grayD, 1.6) + k.C(268, 34, 18, P.red2),
     subj: inBed(k, { x: 20, w: 180, blanket: P.teal, head: hd, sit: true }) + fig(k, f, { arms: [{ x: 176, y: FLOOR - 120 }, "out"] }) + bouquet(k, 170, FLOOR - 112, 1.1),

@@ -495,25 +495,6 @@
    ]
   },
   {
-   "id": "guapo",
-   "w": "guapo",
-   "pos": "adjective",
-   "level": "A1",
-   "en": "good-looking",
-   "s": [
-    {
-     "es": "Mi hermano está guapo con traje.",
-     "en": "My brother looks handsome in a suit.",
-     "key": "guapo"
-    },
-    {
-     "es": "La novia está muy guapa.",
-     "en": "The bride looks very pretty.",
-     "key": "guapa"
-    }
-   ]
-  },
-  {
    "id": "parecido",
    "w": "parecido",
    "pos": "adjective",
@@ -681,25 +662,6 @@
      "es": "El gato es tan grande como el perro.",
      "en": "The cat is as big as the dog.",
      "key": "tan"
-    }
-   ]
-  },
-  {
-   "id": "mal",
-   "w": "mal",
-   "pos": "adverb",
-   "level": "A1",
-   "en": "badly",
-   "s": [
-    {
-     "es": "Mi hermano canta muy mal.",
-     "en": "My brother sings really badly.",
-     "key": "mal"
-    },
-    {
-     "es": "Esta noche he dormido mal.",
-     "en": "I slept badly last night.",
-     "key": "mal"
     }
    ]
   },

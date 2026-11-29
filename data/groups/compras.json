@@ -248,25 +248,6 @@
    ]
   },
   {
-   "id": "caja",
-   "w": "la caja",
-   "pos": "noun",
-   "level": "A2",
-   "en": "checkout, till",
-   "s": [
-    {
-     "es": "Pagamos en la caja.",
-     "en": "We pay at the checkout.",
-     "key": "caja"
-    },
-    {
-     "es": "La caja está llena de monedas.",
-     "en": "The till is full of coins.",
-     "key": "caja"
-    }
-   ]
-  },
-  {
    "id": "carrito",
    "w": "el carrito",
    "pos": "noun",
