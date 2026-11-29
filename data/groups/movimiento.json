@@ -533,25 +533,6 @@
    ]
   },
   {
-   "id": "de_pie",
-   "w": "de pie",
-   "pos": "phrase",
-   "level": "A1",
-   "en": "standing",
-   "s": [
-    {
-     "es": "En el autobús voy de pie.",
-     "en": "On the bus I stand.",
-     "key": "de pie"
-    },
-    {
-     "es": "Mi abuela está sentada y yo estoy de pie.",
-     "en": "My grandma is sitting and I'm standing.",
-     "key": "de pie"
-    }
-   ]
-  },
-  {
    "id": "dar_una_vuelta",
    "w": "dar una vuelta",
    "pos": "phrase",

@@ -552,19 +552,6 @@ export default {
       + k.person({ x: 240, y: 300, top: P.red2, bottom: P.navy, hair: "long", hc: P.hair.blond, arms: ["up", "wave"], mood: "laugh" }),
   }),
   // ¡cuidado!: wet floor sign, a person stepping carefully
-  de_pie_1: (k) => ({
-    bg: busInsideBg(k),
-    subj: k.R(0, 30, 300, 6, P.grayD, 3) + k.person({ x: 150, y: 262, top: P.red2, bottom: P.navy, hair: "long", hc: P.hair.brown, arms: ["down", "up"] }) + k.L("M190,36 L190,104", P.grayD, 4) + k.D(`<circle cx="190" cy="112" r="9" fill="none" stroke="${P.dark}" stroke-width="4"/>`)
-      + k.R(10, 190, 80, 50, P.blue, 8) + k.person({ x: 50, y: 236, s: .8, legs: "sit", top: P.gold, hair: "short", hc: P.hair.black, arms: ["hold", "hold"] })
-      + k.R(212, 190, 80, 50, P.blue, 8) + k.person({ x: 252, y: 236, s: .8, legs: "sit", top: P.teal, hair: "bun", hc: P.hair.gray, glasses: true, arms: ["hold", "hold"] }),
-  }),
-  // de pie: grandma sits, I stand
-  de_pie_2: (k) => ({
-    bg: k.bg.living(),
-    subj: k.chair(70, 236, P.woodL) + k.person({ x: 100, y: 230, legs: "sit", top: P.purple, bottom: P.lilac, hair: "bun", hc: P.hair.gray, glasses: true, arms: ["hold", "hold"] })
-      + k.person({ x: 210, y: 236, top: P.teal, bottom: P.navy, hair: "kid", hc: P.hair.brown, arms: ["point", "down"], mood: "happy" }),
-  }),
-  // dar una vuelta: a walk around the park pond
   dar_una_vuelta_1: (k) => ({
     bg: k.bg.outdoor(),
     subj: k.E(150, 250, 70, 18, CFG.water) + arrowPath(k, "M60,250 Q60,210 150,210 Q240,210 240,248", 240, 248, 240, 220, P.gold, 5)
