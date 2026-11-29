@@ -1,0 +1,669 @@
+{
+ "words": [
+  {
+   "id": "comprar",
+   "w": "comprar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to buy",
+   "s": [
+    {
+     "es": "Ana compra una camiseta azul.",
+     "en": "Ana buys a blue T-shirt.",
+     "key": "compra"
+    },
+    {
+     "es": "Mi padre compra fruta en el mercado.",
+     "en": "My father buys fruit at the market.",
+     "key": "compra"
+    }
+   ]
+  },
+  {
+   "id": "vender",
+   "w": "vender",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to sell",
+   "s": [
+    {
+     "es": "El señor vende flores en la calle.",
+     "en": "The man sells flowers in the street.",
+     "key": "vende"
+    },
+    {
+     "es": "Vendo mi bicicleta vieja.",
+     "en": "I'm selling my old bike.",
+     "key": "Vendo"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "w": "el precio",
+   "pos": "noun",
+   "level": "A1",
+   "en": "price",
+   "s": [
+    {
+     "es": "El precio está en la etiqueta.",
+     "en": "The price is on the tag.",
+     "key": "precio"
+    },
+    {
+     "es": "El precio de la gasolina sube mucho.",
+     "en": "The price of petrol goes up a lot.",
+     "key": "precio"
+    }
+   ]
+  },
+  {
+   "id": "euro",
+   "w": "el euro",
+   "pos": "noun",
+   "level": "A1",
+   "en": "euro",
+   "s": [
+    {
+     "es": "El pan cuesta un euro.",
+     "en": "The bread costs one euro.",
+     "key": "euro"
+    },
+    {
+     "es": "El billete de cinco euros es gris.",
+     "en": "The five-euro note is grey.",
+     "key": "euros"
+    }
+   ]
+  },
+  {
+   "id": "tarjeta",
+   "w": "la tarjeta",
+   "pos": "noun",
+   "level": "A1",
+   "en": "card (bank card)",
+   "s": [
+    {
+     "es": "Ella paga con tarjeta.",
+     "en": "She pays by card.",
+     "key": "tarjeta"
+    },
+    {
+     "es": "Saco la tarjeta del bolso.",
+     "en": "I take the card out of my bag.",
+     "key": "tarjeta"
+    }
+   ]
+  },
+  {
+   "id": "efectivo",
+   "w": "el efectivo",
+   "pos": "noun",
+   "level": "A2",
+   "en": "cash",
+   "s": [
+    {
+     "es": "Este señor paga en efectivo.",
+     "en": "This man pays in cash.",
+     "key": "efectivo"
+    },
+    {
+     "es": "El mercado solo acepta efectivo.",
+     "en": "The market only takes cash.",
+     "key": "efectivo"
+    }
+   ]
+  },
+  {
+   "id": "cambio",
+   "w": "el cambio",
+   "pos": "noun",
+   "level": "A2",
+   "en": "change (money back)",
+   "s": [
+    {
+     "es": "La cajera me da el cambio.",
+     "en": "The cashier gives me the change.",
+     "key": "cambio"
+    },
+    {
+     "es": "¿Tiene cambio de cincuenta euros?",
+     "en": "Do you have change for fifty euros?",
+     "key": "cambio"
+    }
+   ]
+  },
+  {
+   "id": "rebajas",
+   "w": "las rebajas",
+   "pos": "noun",
+   "level": "A2",
+   "en": "the sales",
+   "s": [
+    {
+     "es": "En enero hay rebajas.",
+     "en": "In January there are sales.",
+     "key": "rebajas"
+    },
+    {
+     "es": "Hay mucha gente en las rebajas.",
+     "en": "There are lots of people at the sales.",
+     "key": "rebajas"
+    }
+   ]
+  },
+  {
+   "id": "talla",
+   "w": "la talla",
+   "pos": "noun",
+   "level": "A2",
+   "en": "size (clothes)",
+   "s": [
+    {
+     "es": "Necesito una talla más grande.",
+     "en": "I need a bigger size.",
+     "key": "talla"
+    },
+    {
+     "es": "Mi talla es la M.",
+     "en": "My size is M.",
+     "key": "talla"
+    }
+   ]
+  },
+  {
+   "id": "probarse",
+   "w": "probarse",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to try on",
+   "s": [
+    {
+     "es": "Ella se prueba un sombrero.",
+     "en": "She tries on a hat.",
+     "key": "se prueba"
+    },
+    {
+     "es": "Me pruebo unos zapatos nuevos.",
+     "en": "I try on some new shoes.",
+     "key": "pruebo"
+    }
+   ]
+  },
+  {
+   "id": "bolsa",
+   "w": "la bolsa",
+   "pos": "noun",
+   "level": "A1",
+   "en": "bag (shopping bag)",
+   "s": [
+    {
+     "es": "¿Quiere una bolsa, señora?",
+     "en": "Would you like a bag, madam?",
+     "key": "bolsa"
+    },
+    {
+     "es": "La bolsa tiene pan y leche.",
+     "en": "The bag has bread and milk.",
+     "key": "bolsa"
+    }
+   ]
+  },
+  {
+   "id": "cliente",
+   "w": "el cliente",
+   "pos": "noun",
+   "level": "A2",
+   "en": "customer",
+   "s": [
+    {
+     "es": "El cliente busca una chaqueta.",
+     "en": "The customer is looking for a jacket.",
+     "key": "cliente"
+    },
+    {
+     "es": "El primer cliente llega a las nueve.",
+     "en": "The first customer arrives at nine.",
+     "key": "cliente"
+    }
+   ]
+  },
+  {
+   "id": "cajero",
+   "w": "el cajero",
+   "pos": "noun",
+   "level": "A2",
+   "en": "cashier; cash machine",
+   "s": [
+    {
+     "es": "El cajero es muy amable.",
+     "en": "The cashier is very kind.",
+     "key": "cajero"
+    },
+    {
+     "es": "Saco dinero del cajero.",
+     "en": "I take money out of the cash machine.",
+     "key": "cajero"
+    }
+   ]
+  },
+  {
+   "id": "carrito",
+   "w": "el carrito",
+   "pos": "noun",
+   "level": "A2",
+   "en": "shopping trolley, cart",
+   "s": [
+    {
+     "es": "El carrito está lleno de comida.",
+     "en": "The trolley is full of food.",
+     "key": "carrito"
+    },
+    {
+     "es": "El niño va sentado en el carrito.",
+     "en": "The boy is sitting in the trolley.",
+     "key": "carrito"
+    }
+   ]
+  },
+  {
+   "id": "moneda",
+   "w": "la moneda",
+   "pos": "noun",
+   "level": "A1",
+   "en": "coin",
+   "s": [
+    {
+     "es": "Tengo tres monedas en la mano.",
+     "en": "I have three coins in my hand.",
+     "key": "monedas"
+    },
+    {
+     "es": "Esta moneda es de dos euros.",
+     "en": "This coin is a two-euro coin.",
+     "key": "moneda"
+    }
+   ]
+  },
+  {
+   "id": "cartera",
+   "w": "la cartera",
+   "pos": "noun",
+   "level": "A2",
+   "en": "wallet",
+   "s": [
+    {
+     "es": "Saco veinte euros de la cartera.",
+     "en": "I take twenty euros out of my wallet.",
+     "key": "cartera"
+    },
+    {
+     "es": "Mi cartera está vacía.",
+     "en": "My wallet is empty.",
+     "key": "cartera"
+    }
+   ]
+  },
+  {
+   "id": "probador",
+   "w": "el probador",
+   "pos": "noun",
+   "level": "A2",
+   "en": "fitting room",
+   "s": [
+    {
+     "es": "Ella entra en el probador.",
+     "en": "She goes into the fitting room.",
+     "key": "probador"
+    },
+    {
+     "es": "El probador tiene un espejo grande.",
+     "en": "The fitting room has a big mirror.",
+     "key": "probador"
+    }
+   ]
+  },
+  {
+   "id": "escaparate",
+   "w": "el escaparate",
+   "pos": "noun",
+   "level": "A2",
+   "en": "shop window",
+   "s": [
+    {
+     "es": "Miro los zapatos del escaparate.",
+     "en": "I look at the shoes in the shop window.",
+     "key": "escaparate"
+    },
+    {
+     "es": "Hay un vestido rojo en el escaparate.",
+     "en": "There is a red dress in the shop window.",
+     "key": "escaparate"
+    }
+   ]
+  },
+  {
+   "id": "recibo",
+   "w": "el recibo",
+   "pos": "noun",
+   "level": "A2",
+   "en": "receipt",
+   "s": [
+    {
+     "es": "El recibo es muy largo.",
+     "en": "The receipt is very long.",
+     "key": "recibo"
+    },
+    {
+     "es": "Necesito el recibo para devolver la camisa.",
+     "en": "I need the receipt to return the shirt.",
+     "key": "recibo"
+    }
+   ]
+  },
+  {
+   "id": "oferta",
+   "w": "la oferta",
+   "pos": "noun",
+   "level": "A2",
+   "en": "special offer",
+   "s": [
+    {
+     "es": "Las naranjas están de oferta.",
+     "en": "Oranges are on special offer.",
+     "key": "oferta"
+    },
+    {
+     "es": "¡Mira esta oferta: dos por uno!",
+     "en": "Look at this offer: two for one!",
+     "key": "oferta"
+    }
+   ]
+  },
+  {
+   "id": "costar",
+   "w": "costar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to cost",
+   "s": [
+    {
+     "es": "El libro cuesta diez euros.",
+     "en": "The book costs ten euros.",
+     "key": "cuesta"
+    },
+    {
+     "es": "Las entradas del cine cuestan ocho euros.",
+     "en": "Cinema tickets cost eight euros.",
+     "key": "cuestan"
+    }
+   ]
+  },
+  {
+   "id": "gastar",
+   "w": "gastar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to spend (money)",
+   "s": [
+    {
+     "es": "Gasto mucho dinero en ropa.",
+     "en": "I spend a lot of money on clothes.",
+     "key": "Gasto"
+    },
+    {
+     "es": "Mi hijo gasta su dinero en dulces.",
+     "en": "My son spends his money on sweets.",
+     "key": "gasta"
+    }
+   ]
+  },
+  {
+   "id": "ahorrar",
+   "w": "ahorrar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to save (money)",
+   "s": [
+    {
+     "es": "Ahorro un euro cada día.",
+     "en": "I save one euro every day.",
+     "key": "Ahorro"
+    },
+    {
+     "es": "Ahorramos para las vacaciones.",
+     "en": "We are saving for the holidays.",
+     "key": "Ahorramos"
+    }
+   ]
+  },
+  {
+   "id": "devolver",
+   "w": "devolver",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to return, give back",
+   "s": [
+    {
+     "es": "Devuelvo los zapatos a la tienda.",
+     "en": "I return the shoes to the shop.",
+     "key": "Devuelvo"
+    },
+    {
+     "es": "Mi amigo me devuelve el libro.",
+     "en": "My friend gives me back the book.",
+     "key": "devuelve"
+    }
+   ]
+  },
+  {
+   "id": "elegir",
+   "w": "elegir",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to choose",
+   "s": [
+    {
+     "es": "No sé qué vestido elegir.",
+     "en": "I don't know which dress to choose.",
+     "key": "elegir"
+    },
+    {
+     "es": "El niño elige un juguete.",
+     "en": "The boy chooses a toy.",
+     "key": "elige"
+    }
+   ]
+  },
+  {
+   "id": "abierto",
+   "w": "abierto",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "open",
+   "s": [
+    {
+     "es": "La tienda está abierta.",
+     "en": "The shop is open.",
+     "key": "abierta"
+    },
+    {
+     "es": "La farmacia está abierta por la noche.",
+     "en": "The pharmacy is open at night.",
+     "key": "abierta"
+    }
+   ]
+  },
+  {
+   "id": "cerrado",
+   "w": "cerrado",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "closed",
+   "s": [
+    {
+     "es": "La tienda está cerrada hoy.",
+     "en": "The shop is closed today.",
+     "key": "cerrada"
+    },
+    {
+     "es": "El banco está cerrado los domingos.",
+     "en": "The bank is closed on Sundays.",
+     "key": "cerrado"
+    }
+   ]
+  },
+  {
+   "id": "gratis",
+   "w": "gratis",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "free (no cost)",
+   "s": [
+    {
+     "es": "Los globos son gratis.",
+     "en": "The balloons are free.",
+     "key": "gratis"
+    },
+    {
+     "es": "La entrada al museo es gratis.",
+     "en": "Entry to the museum is free.",
+     "key": "gratis"
+    }
+   ]
+  },
+  {
+   "id": "rebajado",
+   "w": "rebajado",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "reduced (in price)",
+   "s": [
+    {
+     "es": "El abrigo está rebajado.",
+     "en": "The coat is reduced.",
+     "key": "rebajado"
+    },
+    {
+     "es": "Compro una lámpara rebajada.",
+     "en": "I'm buying a reduced lamp.",
+     "key": "rebajada"
+    }
+   ]
+  },
+  {
+   "id": "doscientos",
+   "w": "doscientos",
+   "pos": "number",
+   "level": "A2",
+   "en": "two hundred",
+   "s": [
+    {
+     "es": "El teléfono cuesta doscientos euros.",
+     "en": "The phone costs two hundred euros.",
+     "key": "doscientos"
+    },
+    {
+     "es": "Compro doscientos gramos de queso.",
+     "en": "I buy two hundred grams of cheese.",
+     "key": "doscientos"
+    }
+   ]
+  },
+  {
+   "id": "cuanto_cuesta",
+   "w": "¿cuánto cuesta?",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "how much is it?",
+   "s": [
+    {
+     "es": "¿Cuánto cuesta este bolso?",
+     "en": "How much is this handbag?",
+     "key": "¿Cuánto cuesta"
+    },
+    {
+     "es": "Perdone, ¿cuánto cuesta el pan?",
+     "en": "Excuse me, how much is the bread?",
+     "key": "¿cuánto cuesta"
+    }
+   ]
+  },
+  {
+   "id": "ir_de_compras",
+   "w": "ir de compras",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "to go shopping",
+   "s": [
+    {
+     "es": "Los sábados vamos de compras.",
+     "en": "On Saturdays we go shopping.",
+     "key": "vamos de compras"
+    },
+    {
+     "es": "Me gusta ir de compras con mi amiga.",
+     "en": "I like going shopping with my friend.",
+     "key": "ir de compras"
+    }
+   ]
+  },
+  {
+   "id": "algo_mas",
+   "w": "¿algo más?",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "anything else?",
+   "s": [
+    {
+     "es": "¿Quiere algo más, señora?",
+     "en": "Would you like anything else, madam?",
+     "key": "algo más"
+    },
+    {
+     "es": "¿Algo más? Sí, un kilo de tomates.",
+     "en": "Anything else? Yes, a kilo of tomatoes.",
+     "key": "¿Algo más?"
+    }
+   ]
+  },
+  {
+   "id": "solo_estoy_mirando",
+   "w": "solo estoy mirando",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "I'm just looking",
+   "s": [
+    {
+     "es": "No, gracias, solo estoy mirando.",
+     "en": "No, thanks, I'm just looking.",
+     "key": "solo estoy mirando"
+    },
+    {
+     "es": "Solo estamos mirando los relojes.",
+     "en": "We're just looking at the watches.",
+     "key": "Solo estamos mirando"
+    }
+   ]
+  },
+  {
+   "id": "aqui_tiene",
+   "w": "aquí tiene",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "here you are",
+   "s": [
+    {
+     "es": "Aquí tiene diez euros.",
+     "en": "Here are ten euros.",
+     "key": "Aquí tiene"
+    },
+    {
+     "es": "Aquí tiene su helado.",
+     "en": "Here is your ice cream.",
+     "key": "Aquí tiene"
+    }
+   ]
+  }
+ ]
+}

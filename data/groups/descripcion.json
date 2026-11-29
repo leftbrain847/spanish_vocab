@@ -1,0 +1,916 @@
+{
+ "words": [
+  {
+   "id": "grande",
+   "w": "grande",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "big, large",
+   "s": [
+    {
+     "es": "Tengo un perro grande y un gato.",
+     "en": "I have a big dog and a cat.",
+     "key": "grande"
+    },
+    {
+     "es": "Vivimos en una casa grande.",
+     "en": "We live in a big house.",
+     "key": "grande"
+    }
+   ]
+  },
+  {
+   "id": "pequeno",
+   "w": "pequeño",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "small, little",
+   "s": [
+    {
+     "es": "El gato duerme en la caja pequeña.",
+     "en": "The cat sleeps in the small box.",
+     "key": "pequeña"
+    },
+    {
+     "es": "Quiero el vaso pequeño, por favor.",
+     "en": "I want the small glass, please.",
+     "key": "pequeño"
+    }
+   ]
+  },
+  {
+   "id": "largo",
+   "w": "largo",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "long",
+   "s": [
+    {
+     "es": "Mi hermana tiene el pelo largo.",
+     "en": "My sister has long hair.",
+     "key": "largo"
+    },
+    {
+     "es": "El lápiz rojo es largo.",
+     "en": "The red pencil is long.",
+     "key": "largo"
+    }
+   ]
+  },
+  {
+   "id": "corto",
+   "w": "corto",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "short (length)",
+   "s": [
+    {
+     "es": "Hoy llevo pantalones cortos.",
+     "en": "Today I'm wearing shorts.",
+     "key": "cortos"
+    },
+    {
+     "es": "La cuerda azul es corta.",
+     "en": "The blue rope is short.",
+     "key": "corta"
+    }
+   ]
+  },
+  {
+   "id": "bueno",
+   "w": "bueno",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "good",
+   "s": [
+    {
+     "es": "Mi perro es un buen chico.",
+     "en": "My dog is a good boy.",
+     "key": "buen"
+    },
+    {
+     "es": "Esta manzana está buena.",
+     "en": "This apple is good.",
+     "key": "buena"
+    }
+   ]
+  },
+  {
+   "id": "malo",
+   "w": "malo",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "bad",
+   "s": [
+    {
+     "es": "La leche está mala, no la bebas.",
+     "en": "The milk is bad, don't drink it.",
+     "key": "mala"
+    },
+    {
+     "es": "Hoy es un mal día para mí.",
+     "en": "Today is a bad day for me.",
+     "key": "mal"
+    }
+   ]
+  },
+  {
+   "id": "mejor",
+   "w": "mejor",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "better, best",
+   "s": [
+    {
+     "es": "Tu dibujo es mejor que el mío.",
+     "en": "Your drawing is better than mine.",
+     "key": "mejor"
+    },
+    {
+     "es": "Mi coche nuevo es mejor que el viejo.",
+     "en": "My new car is better than the old one.",
+     "key": "mejor"
+    }
+   ]
+  },
+  {
+   "id": "peor",
+   "w": "peor",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "worse, worst",
+   "s": [
+    {
+     "es": "Mi nota es peor que la tuya.",
+     "en": "My grade is worse than yours.",
+     "key": "peor"
+    },
+    {
+     "es": "Mi paraguas es peor que el tuyo.",
+     "en": "My umbrella is worse than yours.",
+     "key": "peor"
+    }
+   ]
+  },
+  {
+   "id": "feo",
+   "w": "feo",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "ugly",
+   "s": [
+    {
+     "es": "Ese pez es muy feo.",
+     "en": "That fish is very ugly.",
+     "key": "feo"
+    },
+    {
+     "es": "No me gusta este cuadro feo.",
+     "en": "I don't like this ugly painting.",
+     "key": "feo"
+    }
+   ]
+  },
+  {
+   "id": "limpio",
+   "w": "limpio",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "clean",
+   "s": [
+    {
+     "es": "Este plato está limpio.",
+     "en": "This plate is clean.",
+     "key": "limpio"
+    },
+    {
+     "es": "La niña tiene las manos limpias.",
+     "en": "The girl has clean hands.",
+     "key": "limpias"
+    }
+   ]
+  },
+  {
+   "id": "sucio",
+   "w": "sucio",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "dirty",
+   "s": [
+    {
+     "es": "El perro está sucio después del parque.",
+     "en": "The dog is dirty after the park.",
+     "key": "sucio"
+    },
+    {
+     "es": "Tu camiseta está sucia.",
+     "en": "Your T-shirt is dirty.",
+     "key": "sucia"
+    }
+   ]
+  },
+  {
+   "id": "caro",
+   "w": "caro",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "expensive",
+   "s": [
+    {
+     "es": "Este reloj es muy caro.",
+     "en": "This watch is very expensive.",
+     "key": "caro"
+    },
+    {
+     "es": "El coche rojo es caro.",
+     "en": "The red car is expensive.",
+     "key": "caro"
+    }
+   ]
+  },
+  {
+   "id": "barato",
+   "w": "barato",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "cheap",
+   "s": [
+    {
+     "es": "Las manzanas son baratas hoy.",
+     "en": "Apples are cheap today.",
+     "key": "baratas"
+    },
+    {
+     "es": "Compro una camiseta barata.",
+     "en": "I'm buying a cheap T-shirt.",
+     "key": "barata"
+    }
+   ]
+  },
+  {
+   "id": "pesado",
+   "w": "pesado",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "heavy",
+   "s": [
+    {
+     "es": "Esta caja es muy pesada.",
+     "en": "This box is very heavy.",
+     "key": "pesada"
+    },
+    {
+     "es": "La olla de sopa es pesada.",
+     "en": "The pot of soup is heavy.",
+     "key": "pesada"
+    }
+   ]
+  },
+  {
+   "id": "ligero",
+   "w": "ligero",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "light (weight)",
+   "s": [
+    {
+     "es": "La pluma es más ligera que la piedra.",
+     "en": "The feather is lighter than the stone.",
+     "key": "ligera"
+    },
+    {
+     "es": "Mi mochila es ligera hoy.",
+     "en": "My backpack is light today.",
+     "key": "ligera"
+    }
+   ]
+  },
+  {
+   "id": "redondo",
+   "w": "redondo",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "round",
+   "s": [
+    {
+     "es": "La pelota es redonda.",
+     "en": "The ball is round.",
+     "key": "redonda"
+    },
+    {
+     "es": "El reloj de la cocina es redondo.",
+     "en": "The kitchen clock is round.",
+     "key": "redondo"
+    }
+   ]
+  },
+  {
+   "id": "cuadrado",
+   "w": "cuadrado",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "square",
+   "s": [
+    {
+     "es": "La ventana de mi cuarto es cuadrada.",
+     "en": "My bedroom window is square.",
+     "key": "cuadrada"
+    },
+    {
+     "es": "Quiero la galleta cuadrada.",
+     "en": "I want the square cookie.",
+     "key": "cuadrada"
+    }
+   ]
+  },
+  {
+   "id": "igual",
+   "w": "igual",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "the same, equal",
+   "s": [
+    {
+     "es": "Las dos fotos son iguales.",
+     "en": "The two photos are the same.",
+     "key": "iguales"
+    },
+    {
+     "es": "Mi taza es igual que la tuya.",
+     "en": "My mug is the same as yours.",
+     "key": "igual"
+    }
+   ]
+  },
+  {
+   "id": "diferente",
+   "w": "diferente",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "different",
+   "s": [
+    {
+     "es": "Llevo dos zapatos diferentes.",
+     "en": "I'm wearing two different shoes.",
+     "key": "diferentes"
+    },
+    {
+     "es": "Mis dos gatos son diferentes.",
+     "en": "My two cats are different.",
+     "key": "diferentes"
+    }
+   ]
+  },
+  {
+   "id": "ancho",
+   "w": "ancho",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "wide",
+   "s": [
+    {
+     "es": "La puerta del garaje es ancha.",
+     "en": "The garage door is wide.",
+     "key": "ancha"
+    },
+    {
+     "es": "Mis padres tienen una cama ancha.",
+     "en": "My parents have a wide bed.",
+     "key": "ancha"
+    }
+   ]
+  },
+  {
+   "id": "estrecho",
+   "w": "estrecho",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "narrow",
+   "s": [
+    {
+     "es": "La calle es muy estrecha.",
+     "en": "The street is very narrow.",
+     "key": "estrecha"
+    },
+    {
+     "es": "El puente del río es estrecho.",
+     "en": "The bridge over the river is narrow.",
+     "key": "estrecho"
+    }
+   ]
+  },
+  {
+   "id": "gordo",
+   "w": "gordo",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "fat, thick",
+   "s": [
+    {
+     "es": "El gato gordo duerme en el sofá.",
+     "en": "The fat cat sleeps on the sofa.",
+     "key": "gordo"
+    },
+    {
+     "es": "El diccionario es un libro gordo.",
+     "en": "The dictionary is a thick book.",
+     "key": "gordo"
+    }
+   ]
+  },
+  {
+   "id": "duro",
+   "w": "duro",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "hard",
+   "s": [
+    {
+     "es": "El pan de ayer está duro.",
+     "en": "Yesterday's bread is hard.",
+     "key": "duro"
+    },
+    {
+     "es": "Esta silla de madera es dura.",
+     "en": "This wooden chair is hard.",
+     "key": "dura"
+    }
+   ]
+  },
+  {
+   "id": "blando",
+   "w": "blando",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "soft",
+   "s": [
+    {
+     "es": "Mi almohada es muy blanda.",
+     "en": "My pillow is very soft.",
+     "key": "blanda"
+    },
+    {
+     "es": "Mi osito de peluche es blando.",
+     "en": "My teddy bear is soft.",
+     "key": "blando"
+    }
+   ]
+  },
+  {
+   "id": "roto",
+   "w": "roto",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "broken",
+   "s": [
+    {
+     "es": "El vaso está roto.",
+     "en": "The glass is broken.",
+     "key": "roto"
+    },
+    {
+     "es": "Esa silla está rota.",
+     "en": "That chair is broken.",
+     "key": "rota"
+    }
+   ]
+  },
+  {
+   "id": "enorme",
+   "w": "enorme",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "huge",
+   "s": [
+    {
+     "es": "El elefante es enorme.",
+     "en": "The elephant is huge.",
+     "key": "enorme"
+    },
+    {
+     "es": "Pedimos una pizza enorme.",
+     "en": "We ordered a huge pizza.",
+     "key": "enorme"
+    }
+   ]
+  },
+  {
+   "id": "parecido",
+   "w": "parecido",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "similar",
+   "s": [
+    {
+     "es": "Nuestros coches son parecidos.",
+     "en": "Our cars are similar.",
+     "key": "parecidos"
+    },
+    {
+     "es": "Tu perro es parecido al mío.",
+     "en": "Your dog is similar to mine.",
+     "key": "parecido"
+    }
+   ]
+  },
+  {
+   "id": "raro",
+   "w": "raro",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "strange, weird",
+   "s": [
+    {
+     "es": "Esta fruta es rara.",
+     "en": "This fruit is strange.",
+     "key": "rara"
+    },
+    {
+     "es": "Mi tío lleva un sombrero raro.",
+     "en": "My uncle is wearing a weird hat.",
+     "key": "raro"
+    }
+   ]
+  },
+  {
+   "id": "perfecto",
+   "w": "perfecto",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "perfect",
+   "s": [
+    {
+     "es": "Su círculo es perfecto.",
+     "en": "Her circle is perfect.",
+     "key": "perfecto"
+    },
+    {
+     "es": "El pastel ha quedado perfecto.",
+     "en": "The cake turned out perfect.",
+     "key": "perfecto"
+    }
+   ]
+  },
+  {
+   "id": "profundo",
+   "w": "profundo",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "deep",
+   "s": [
+    {
+     "es": "El agua es profunda en este lado.",
+     "en": "The water is deep on this side.",
+     "key": "profunda"
+    },
+    {
+     "es": "El perro hace un agujero profundo.",
+     "en": "The dog is digging a deep hole.",
+     "key": "profundo"
+    }
+   ]
+  },
+  {
+   "id": "fino",
+   "w": "fino",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "thin, fine",
+   "s": [
+    {
+     "es": "Corto el queso en trozos finos.",
+     "en": "I cut the cheese into thin slices.",
+     "key": "finos"
+    },
+    {
+     "es": "El pájaro está en una rama fina.",
+     "en": "The bird is on a thin branch.",
+     "key": "fina"
+    }
+   ]
+  },
+  {
+   "id": "muy",
+   "w": "muy",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "very",
+   "s": [
+    {
+     "es": "Esta torre es muy alta.",
+     "en": "This tower is very tall.",
+     "key": "muy"
+    },
+    {
+     "es": "Mi perro es muy pequeño.",
+     "en": "My dog is very small.",
+     "key": "muy"
+    }
+   ]
+  },
+  {
+   "id": "bastante",
+   "w": "bastante",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "quite, fairly",
+   "s": [
+    {
+     "es": "El vaso está bastante lleno.",
+     "en": "The glass is quite full.",
+     "key": "bastante"
+    },
+    {
+     "es": "Este árbol es bastante alto.",
+     "en": "This tree is quite tall.",
+     "key": "bastante"
+    }
+   ]
+  },
+  {
+   "id": "demasiado",
+   "w": "demasiado",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "too (much)",
+   "s": [
+    {
+     "es": "El café está demasiado caliente.",
+     "en": "The coffee is too hot.",
+     "key": "demasiado"
+    },
+    {
+     "es": "Los zapatos son demasiado grandes.",
+     "en": "The shoes are too big.",
+     "key": "demasiado"
+    }
+   ]
+  },
+  {
+   "id": "tan",
+   "w": "tan",
+   "pos": "adverb",
+   "level": "A2",
+   "en": "as, so",
+   "s": [
+    {
+     "es": "Mi hijo es tan alto como yo.",
+     "en": "My son is as tall as me.",
+     "key": "tan"
+    },
+    {
+     "es": "El gato es tan grande como el perro.",
+     "en": "The cat is as big as the dog.",
+     "key": "tan"
+    }
+   ]
+  },
+  {
+   "id": "asi",
+   "w": "así",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "like this, this way",
+   "s": [
+    {
+     "es": "El pez era así de grande.",
+     "en": "The fish was this big.",
+     "key": "así"
+    },
+    {
+     "es": "La eñe se escribe así.",
+     "en": "The letter ñ is written like this.",
+     "key": "así"
+    }
+   ]
+  },
+  {
+   "id": "el_tamano",
+   "w": "el tamaño",
+   "pos": "noun",
+   "level": "A2",
+   "en": "size",
+   "s": [
+    {
+     "es": "Hay pizzas de tres tamaños.",
+     "en": "There are pizzas in three sizes.",
+     "key": "tamaños"
+    },
+    {
+     "es": "El tomate tiene el tamaño de una pelota.",
+     "en": "The tomato is the size of a ball.",
+     "key": "tamaño"
+    }
+   ]
+  },
+  {
+   "id": "la_forma",
+   "w": "la forma",
+   "pos": "noun",
+   "level": "A1",
+   "en": "shape",
+   "s": [
+    {
+     "es": "Las galletas tienen forma de estrella.",
+     "en": "The cookies are star-shaped.",
+     "key": "forma"
+    },
+    {
+     "es": "Esa nube tiene forma de corazón.",
+     "en": "That cloud is heart-shaped.",
+     "key": "forma"
+    }
+   ]
+  },
+  {
+   "id": "el_circulo",
+   "w": "el círculo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "circle",
+   "s": [
+    {
+     "es": "El niño dibuja un círculo.",
+     "en": "The boy draws a circle.",
+     "key": "círculo"
+    },
+    {
+     "es": "El perro corre en círculos.",
+     "en": "The dog runs in circles.",
+     "key": "círculos"
+    }
+   ]
+  },
+  {
+   "id": "el_triangulo",
+   "w": "el triángulo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "triangle",
+   "s": [
+    {
+     "es": "La señal tiene forma de triángulo.",
+     "en": "The sign is triangle-shaped.",
+     "key": "triángulo"
+    },
+    {
+     "es": "La niña toca el triángulo en clase.",
+     "en": "The girl plays the triangle in class.",
+     "key": "triángulo"
+    }
+   ]
+  },
+  {
+   "id": "el_peso",
+   "w": "el peso",
+   "pos": "noun",
+   "level": "A2",
+   "en": "weight",
+   "s": [
+    {
+     "es": "Miro mi peso en la báscula.",
+     "en": "I check my weight on the scale.",
+     "key": "peso"
+    },
+    {
+     "es": "El médico mira el peso del bebé.",
+     "en": "The doctor checks the baby's weight.",
+     "key": "peso"
+    }
+   ]
+  },
+  {
+   "id": "parecer",
+   "w": "parecer",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to seem, to look",
+   "s": [
+    {
+     "es": "El abuelo parece cansado.",
+     "en": "Grandpa looks tired.",
+     "key": "parece"
+    },
+    {
+     "es": "Esta casa parece muy vieja.",
+     "en": "This house looks very old.",
+     "key": "parece"
+    }
+   ]
+  },
+  {
+   "id": "medir",
+   "w": "medir",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to measure",
+   "s": [
+    {
+     "es": "Mamá mide a mi hermano.",
+     "en": "Mum measures my brother.",
+     "key": "mide"
+    },
+    {
+     "es": "Mido la mesa con la cinta.",
+     "en": "I measure the table with the tape.",
+     "key": "Mido"
+    }
+   ]
+  },
+  {
+   "id": "pesar",
+   "w": "pesar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to weigh",
+   "s": [
+    {
+     "es": "Mi maleta pesa veinte kilos.",
+     "en": "My suitcase weighs twenty kilos.",
+     "key": "pesa"
+    },
+    {
+     "es": "El vendedor pesa el pescado.",
+     "en": "The seller weighs the fish.",
+     "key": "pesa"
+    }
+   ]
+  },
+  {
+   "id": "romper",
+   "w": "romper",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to break, to tear",
+   "s": [
+    {
+     "es": "La pelota rompe la ventana.",
+     "en": "The ball breaks the window.",
+     "key": "rompe"
+    },
+    {
+     "es": "Ella rompe el papel en dos.",
+     "en": "She tears the paper in two.",
+     "key": "rompe"
+    }
+   ]
+  },
+  {
+   "id": "mismo",
+   "w": "mismo",
+   "pos": "determiner",
+   "level": "A1",
+   "en": "same",
+   "s": [
+    {
+     "es": "Llevamos el mismo vestido.",
+     "en": "We're wearing the same dress.",
+     "key": "mismo"
+    },
+    {
+     "es": "Los perros beben del mismo cuenco.",
+     "en": "The dogs drink from the same bowl.",
+     "key": "mismo"
+    }
+   ]
+  },
+  {
+   "id": "como_es",
+   "w": "¿cómo es?",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "what is it like?",
+   "s": [
+    {
+     "es": "¿Cómo es tu casa nueva?",
+     "en": "What is your new house like?",
+     "key": "¿Cómo es"
+    },
+    {
+     "es": "¿Cómo es tu perro?",
+     "en": "What is your dog like?",
+     "key": "¿Cómo es"
+    }
+   ]
+  },
+  {
+   "id": "que_grande",
+   "w": "¡qué grande!",
+   "pos": "interjection",
+   "level": "A1",
+   "en": "how big!",
+   "s": [
+    {
+     "es": "¡Qué grande es tu casa!",
+     "en": "How big your house is!",
+     "key": "¡Qué grande"
+    },
+    {
+     "es": "¡Qué grande está tu hijo!",
+     "en": "How big your son has got!",
+     "key": "¡Qué grande"
+    }
+   ]
+  }
+ ]
+}

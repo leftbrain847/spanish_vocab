@@ -1,0 +1,498 @@
+{
+ "words": [
+  {
+   "id": "el_telefono",
+   "w": "el teléfono",
+   "pos": "noun",
+   "level": "A1",
+   "en": "telephone, phone",
+   "s": [
+    {
+     "es": "El teléfono suena en la cocina.",
+     "en": "The phone is ringing in the kitchen.",
+     "key": "teléfono"
+    },
+    {
+     "es": "Mi abuelo habla por teléfono en el sofá.",
+     "en": "My grandfather talks on the phone on the sofa.",
+     "key": "teléfono"
+    }
+   ]
+  },
+  {
+   "id": "el_movil",
+   "w": "el móvil",
+   "pos": "noun",
+   "level": "A1",
+   "en": "mobile phone, cell phone",
+   "s": [
+    {
+     "es": "Tengo el móvil en la mano.",
+     "en": "I have my phone in my hand.",
+     "key": "móvil"
+    },
+    {
+     "es": "Mi móvil está en el sofá.",
+     "en": "My phone is on the sofa.",
+     "key": "móvil"
+    }
+   ]
+  },
+  {
+   "id": "el_ordenador",
+   "w": "el ordenador",
+   "pos": "noun",
+   "level": "A1",
+   "en": "computer",
+   "s": [
+    {
+     "es": "Trabajo con el ordenador en la oficina.",
+     "en": "I work on the computer at the office.",
+     "key": "ordenador"
+    },
+    {
+     "es": "Mi hijo juega con el ordenador.",
+     "en": "My son plays on the computer.",
+     "key": "ordenador"
+    }
+   ]
+  },
+  {
+   "id": "internet",
+   "w": "internet",
+   "pos": "noun",
+   "level": "A1",
+   "en": "the internet",
+   "s": [
+    {
+     "es": "Hoy no hay internet en casa.",
+     "en": "There is no internet at home today.",
+     "key": "internet"
+    },
+    {
+     "es": "Busco una receta en internet.",
+     "en": "I look for a recipe on the internet.",
+     "key": "internet"
+    }
+   ]
+  },
+  {
+   "id": "el_correo",
+   "w": "el correo",
+   "pos": "noun",
+   "level": "A2",
+   "en": "email, mail",
+   "s": [
+    {
+     "es": "Leo el correo cada mañana.",
+     "en": "I read my email every morning.",
+     "key": "correo"
+    },
+    {
+     "es": "Tengo un correo nuevo de mi jefe.",
+     "en": "I have a new email from my boss.",
+     "key": "correo"
+    }
+   ]
+  },
+  {
+   "id": "el_mensaje",
+   "w": "el mensaje",
+   "pos": "noun",
+   "level": "A1",
+   "en": "message, text",
+   "s": [
+    {
+     "es": "Escribo un mensaje a mi amiga.",
+     "en": "I write a message to my friend.",
+     "key": "mensaje"
+    },
+    {
+     "es": "Leo el mensaje en el autobús.",
+     "en": "I read the message on the bus.",
+     "key": "mensaje"
+    }
+   ]
+  },
+  {
+   "id": "la_television",
+   "w": "la televisión",
+   "pos": "noun",
+   "level": "A1",
+   "en": "television, TV",
+   "s": [
+    {
+     "es": "Vemos la televisión en el sofá.",
+     "en": "We watch television on the sofa.",
+     "key": "televisión"
+    },
+    {
+     "es": "Hay fútbol en la televisión del bar.",
+     "en": "There is football on the TV in the bar.",
+     "key": "televisión"
+    }
+   ]
+  },
+  {
+   "id": "la_radio",
+   "w": "la radio",
+   "pos": "noun",
+   "level": "A1",
+   "en": "radio",
+   "s": [
+    {
+     "es": "Escucho la radio en el coche.",
+     "en": "I listen to the radio in the car.",
+     "key": "radio"
+    },
+    {
+     "es": "Mi abuela escucha la radio en la cocina.",
+     "en": "My grandmother listens to the radio in the kitchen.",
+     "key": "radio"
+    }
+   ]
+  },
+  {
+   "id": "la_noticia",
+   "w": "la noticia",
+   "pos": "noun",
+   "level": "A2",
+   "en": "news item, piece of news",
+   "s": [
+    {
+     "es": "Veo las noticias en la televisión.",
+     "en": "I watch the news on television.",
+     "key": "noticias"
+    },
+    {
+     "es": "Mi padre lee las noticias en el periódico.",
+     "en": "My father reads the news in the newspaper.",
+     "key": "noticias"
+    }
+   ]
+  },
+  {
+   "id": "la_pantalla",
+   "w": "la pantalla",
+   "pos": "noun",
+   "level": "A2",
+   "en": "screen",
+   "s": [
+    {
+     "es": "La pantalla del móvil está rota.",
+     "en": "The phone screen is broken.",
+     "key": "pantalla"
+    },
+    {
+     "es": "La pantalla del cine es muy grande.",
+     "en": "The cinema screen is very big.",
+     "key": "pantalla"
+    }
+   ]
+  },
+  {
+   "id": "la_aplicacion",
+   "w": "la aplicación",
+   "pos": "noun",
+   "level": "A2",
+   "en": "app, application",
+   "s": [
+    {
+     "es": "Uso una aplicación para aprender español.",
+     "en": "I use an app to learn Spanish.",
+     "key": "aplicación"
+    },
+    {
+     "es": "Pido un taxi con una aplicación.",
+     "en": "I order a taxi with an app.",
+     "key": "aplicación"
+    }
+   ]
+  },
+  {
+   "id": "la_contrasena",
+   "w": "la contraseña",
+   "pos": "noun",
+   "level": "A2",
+   "en": "password",
+   "s": [
+    {
+     "es": "Escribo la contraseña en el portátil.",
+     "en": "I type the password on the laptop.",
+     "key": "contraseña"
+    },
+    {
+     "es": "No recuerdo mi contraseña.",
+     "en": "I don't remember my password.",
+     "key": "contraseña"
+    }
+   ]
+  },
+  {
+   "id": "el_portatil",
+   "w": "el portátil",
+   "pos": "noun",
+   "level": "A2",
+   "en": "laptop",
+   "s": [
+    {
+     "es": "Trabajo con el portátil en la cafetería.",
+     "en": "I work on my laptop at the café.",
+     "key": "portátil"
+    },
+    {
+     "es": "El portátil está abierto en la cama.",
+     "en": "The laptop is open on the bed.",
+     "key": "portátil"
+    }
+   ]
+  },
+  {
+   "id": "la_tableta",
+   "w": "la tableta",
+   "pos": "noun",
+   "level": "A2",
+   "en": "tablet",
+   "s": [
+    {
+     "es": "Mi hija dibuja en la tableta.",
+     "en": "My daughter draws on the tablet.",
+     "key": "tableta"
+    },
+    {
+     "es": "Los abuelos ven fotos en la tableta.",
+     "en": "The grandparents look at photos on the tablet.",
+     "key": "tableta"
+    }
+   ]
+  },
+  {
+   "id": "el_cargador",
+   "w": "el cargador",
+   "pos": "noun",
+   "level": "A2",
+   "en": "charger",
+   "s": [
+    {
+     "es": "El cargador está en el enchufe.",
+     "en": "The charger is in the socket.",
+     "key": "cargador"
+    },
+    {
+     "es": "¿Tienes un cargador para mi móvil?",
+     "en": "Do you have a charger for my phone?",
+     "key": "cargador"
+    }
+   ]
+  },
+  {
+   "id": "la_bateria",
+   "w": "la batería",
+   "pos": "noun",
+   "level": "A2",
+   "en": "battery",
+   "s": [
+    {
+     "es": "Mi móvil no tiene batería.",
+     "en": "My phone has no battery left.",
+     "key": "batería"
+    },
+    {
+     "es": "La batería del portátil está llena.",
+     "en": "The laptop battery is full.",
+     "key": "batería"
+    }
+   ]
+  },
+  {
+   "id": "los_auriculares",
+   "w": "los auriculares",
+   "pos": "noun",
+   "level": "A2",
+   "en": "headphones, earphones",
+   "s": [
+    {
+     "es": "Escucho música con los auriculares.",
+     "en": "I listen to music with headphones.",
+     "key": "auriculares"
+    },
+    {
+     "es": "Los auriculares están en la mesa.",
+     "en": "The headphones are on the table.",
+     "key": "auriculares"
+    }
+   ]
+  },
+  {
+   "id": "el_teclado",
+   "w": "el teclado",
+   "pos": "noun",
+   "level": "A2",
+   "en": "keyboard",
+   "s": [
+    {
+     "es": "Escribo rápido en el teclado.",
+     "en": "I type fast on the keyboard.",
+     "key": "teclado"
+    },
+    {
+     "es": "El gato duerme sobre el teclado.",
+     "en": "The cat is sleeping on the keyboard.",
+     "key": "teclado"
+    }
+   ]
+  },
+  {
+   "id": "enviar",
+   "w": "enviar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to send",
+   "s": [
+    {
+     "es": "Envío una foto a mi hermano.",
+     "en": "I send a photo to my brother.",
+     "key": "Envío"
+    },
+    {
+     "es": "Envío un paquete en la oficina de correos.",
+     "en": "I send a parcel at the post office.",
+     "key": "Envío"
+    }
+   ]
+  },
+  {
+   "id": "recibir",
+   "w": "recibir",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to receive, to get",
+   "s": [
+    {
+     "es": "Recibo un mensaje de mi madre.",
+     "en": "I get a message from my mother.",
+     "key": "Recibo"
+    },
+    {
+     "es": "Recibimos un paquete en casa.",
+     "en": "We receive a parcel at home.",
+     "key": "Recibimos"
+    }
+   ]
+  },
+  {
+   "id": "cargar",
+   "w": "cargar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to charge (a battery)",
+   "s": [
+    {
+     "es": "Cargo el móvil por la noche.",
+     "en": "I charge my phone at night.",
+     "key": "Cargo"
+    },
+    {
+     "es": "Cargo el coche eléctrico en la calle.",
+     "en": "I charge the electric car on the street.",
+     "key": "Cargo"
+    }
+   ]
+  },
+  {
+   "id": "conectar",
+   "w": "conectar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to connect, to plug in",
+   "s": [
+    {
+     "es": "Conecto el portátil a la televisión.",
+     "en": "I connect the laptop to the TV.",
+     "key": "Conecto"
+    },
+    {
+     "es": "Conecto el móvil al wifi del café.",
+     "en": "I connect my phone to the café's wifi.",
+     "key": "Conecto"
+    }
+   ]
+  },
+  {
+   "id": "descargar",
+   "w": "descargar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to download",
+   "s": [
+    {
+     "es": "Descargo una película en la tableta.",
+     "en": "I download a film on the tablet.",
+     "key": "Descargo"
+    },
+    {
+     "es": "Descargo las fotos de la cámara.",
+     "en": "I download the photos from the camera.",
+     "key": "Descargo"
+    }
+   ]
+  },
+  {
+   "id": "digital",
+   "w": "digital",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "digital",
+   "s": [
+    {
+     "es": "Mi reloj es digital.",
+     "en": "My watch is digital.",
+     "key": "digital"
+    },
+    {
+     "es": "Mi abuelo tiene una cámara digital.",
+     "en": "My grandfather has a digital camera.",
+     "key": "digital"
+    }
+   ]
+  },
+  {
+   "id": "en_linea",
+   "w": "en línea",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "online",
+   "s": [
+    {
+     "es": "Mi amiga está en línea ahora.",
+     "en": "My friend is online now.",
+     "key": "en línea"
+    },
+    {
+     "es": "Compro los billetes de tren en línea.",
+     "en": "I buy the train tickets online.",
+     "key": "en línea"
+    }
+   ]
+  },
+  {
+   "id": "diga",
+   "w": "¿diga?",
+   "pos": "interjection",
+   "level": "A2",
+   "en": "hello? (answering the phone)",
+   "s": [
+    {
+     "es": "¿Diga? Hola, soy Marta.",
+     "en": "Hello? Hi, it's Marta.",
+     "key": "¿Diga?"
+    },
+    {
+     "es": "¿Diga? Sí, esto es la panadería.",
+     "en": "Hello? Yes, this is the bakery.",
+     "key": "¿Diga?"
+    }
+   ]
+  }
+ ]
+}

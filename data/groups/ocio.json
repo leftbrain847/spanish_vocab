@@ -1,0 +1,897 @@
+{
+ "words": [
+  {
+   "id": "el_deporte",
+   "w": "el deporte",
+   "pos": "noun",
+   "level": "A1",
+   "en": "sport",
+   "s": [
+    {
+     "es": "La tienda de deporte tiene pelotas y raquetas.",
+     "en": "The sports shop has balls and rackets.",
+     "key": "deporte"
+    },
+    {
+     "es": "El ciclismo es un deporte duro.",
+     "en": "Cycling is a tough sport.",
+     "key": "deporte"
+    }
+   ]
+  },
+  {
+   "id": "el_futbol",
+   "w": "el fútbol",
+   "pos": "noun",
+   "level": "A1",
+   "en": "football, soccer",
+   "s": [
+    {
+     "es": "Los niños juegan al fútbol en el parque.",
+     "en": "The children play football in the park.",
+     "key": "fútbol"
+    },
+    {
+     "es": "Mi padre ve el fútbol en la tele.",
+     "en": "My father watches football on TV.",
+     "key": "fútbol"
+    }
+   ]
+  },
+  {
+   "id": "el_tenis",
+   "w": "el tenis",
+   "pos": "noun",
+   "level": "A1",
+   "en": "tennis",
+   "s": [
+    {
+     "es": "Ella juega al tenis con su amiga.",
+     "en": "She plays tennis with her friend.",
+     "key": "tenis"
+    },
+    {
+     "es": "Las pelotas de tenis son amarillas.",
+     "en": "Tennis balls are yellow.",
+     "key": "tenis"
+    }
+   ]
+  },
+  {
+   "id": "la_musica",
+   "w": "la música",
+   "pos": "noun",
+   "level": "A1",
+   "en": "music",
+   "s": [
+    {
+     "es": "Escucho música con mis auriculares.",
+     "en": "I listen to music with my headphones.",
+     "key": "música"
+    },
+    {
+     "es": "La música está muy alta.",
+     "en": "The music is very loud.",
+     "key": "música"
+    }
+   ]
+  },
+  {
+   "id": "la_cancion",
+   "w": "la canción",
+   "pos": "noun",
+   "level": "A1",
+   "en": "song",
+   "s": [
+    {
+     "es": "Mamá canta una canción al bebé.",
+     "en": "Mum sings a song to the baby.",
+     "key": "canción"
+    },
+    {
+     "es": "Esta canción suena en la radio.",
+     "en": "This song is playing on the radio.",
+     "key": "canción"
+    }
+   ]
+  },
+  {
+   "id": "cantar",
+   "w": "cantar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to sing",
+   "s": [
+    {
+     "es": "Cantamos en el cumpleaños de papá.",
+     "en": "We sing at Dad's birthday.",
+     "key": "Cantamos"
+    },
+    {
+     "es": "Los pájaros cantan en el árbol.",
+     "en": "The birds sing in the tree.",
+     "key": "cantan"
+    }
+   ]
+  },
+  {
+   "id": "bailar",
+   "w": "bailar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to dance",
+   "s": [
+    {
+     "es": "La pareja baila en el salón.",
+     "en": "The couple dances in the living room.",
+     "key": "baila"
+    },
+    {
+     "es": "La niña baila ballet en clase.",
+     "en": "The girl dances ballet in class.",
+     "key": "baila"
+    }
+   ]
+  },
+  {
+   "id": "la_guitarra",
+   "w": "la guitarra",
+   "pos": "noun",
+   "level": "A1",
+   "en": "guitar",
+   "s": [
+    {
+     "es": "Mi tío toca la guitarra.",
+     "en": "My uncle plays the guitar.",
+     "key": "guitarra"
+    },
+    {
+     "es": "La guitarra está encima de la cama.",
+     "en": "The guitar is on the bed.",
+     "key": "guitarra"
+    }
+   ]
+  },
+  {
+   "id": "la_pelicula",
+   "w": "la película",
+   "pos": "noun",
+   "level": "A1",
+   "en": "film, movie",
+   "s": [
+    {
+     "es": "Vemos una película en casa.",
+     "en": "We watch a film at home.",
+     "key": "película"
+    },
+    {
+     "es": "Esta película es de miedo.",
+     "en": "This film is scary.",
+     "key": "película"
+    }
+   ]
+  },
+  {
+   "id": "el_cine",
+   "w": "el cine",
+   "pos": "noun",
+   "level": "A1",
+   "en": "cinema",
+   "s": [
+    {
+     "es": "En el cine comemos palomitas.",
+     "en": "At the cinema we eat popcorn.",
+     "key": "cine"
+    },
+    {
+     "es": "El cine está al lado del banco.",
+     "en": "The cinema is next to the bank.",
+     "key": "cine"
+    }
+   ]
+  },
+  {
+   "id": "el_teatro",
+   "w": "el teatro",
+   "pos": "noun",
+   "level": "A2",
+   "en": "theatre",
+   "s": [
+    {
+     "es": "El teatro tiene cortinas rojas.",
+     "en": "The theatre has red curtains.",
+     "key": "teatro"
+    },
+    {
+     "es": "Los niños hacen teatro en la escuela.",
+     "en": "The children do theatre at school.",
+     "key": "teatro"
+    }
+   ]
+  },
+  {
+   "id": "la_fiesta",
+   "w": "la fiesta",
+   "pos": "noun",
+   "level": "A1",
+   "en": "party",
+   "s": [
+    {
+     "es": "Hay una fiesta en mi casa.",
+     "en": "There is a party at my house.",
+     "key": "fiesta"
+    },
+    {
+     "es": "Llevo un regalo a la fiesta.",
+     "en": "I take a present to the party.",
+     "key": "fiesta"
+    }
+   ]
+  },
+  {
+   "id": "el_juego",
+   "w": "el juego",
+   "pos": "noun",
+   "level": "A1",
+   "en": "game",
+   "s": [
+    {
+     "es": "Los niños juegan a un juego de mesa.",
+     "en": "The children play a board game.",
+     "key": "juego"
+    },
+    {
+     "es": "En este juego tiras los dados.",
+     "en": "In this game you throw the dice.",
+     "key": "juego"
+    }
+   ]
+  },
+  {
+   "id": "pintar",
+   "w": "pintar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to paint",
+   "s": [
+    {
+     "es": "El artista pinta un cuadro.",
+     "en": "The artist paints a picture.",
+     "key": "pinta"
+    },
+    {
+     "es": "Pintamos la pared de azul.",
+     "en": "We paint the wall blue.",
+     "key": "Pintamos"
+    }
+   ]
+  },
+  {
+   "id": "dibujar",
+   "w": "dibujar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to draw",
+   "s": [
+    {
+     "es": "El niño dibuja un gato.",
+     "en": "The boy draws a cat.",
+     "key": "dibuja"
+    },
+    {
+     "es": "La profesora dibuja un sol en la pizarra.",
+     "en": "The teacher draws a sun on the board.",
+     "key": "dibuja"
+    }
+   ]
+  },
+  {
+   "id": "la_foto",
+   "w": "la foto",
+   "pos": "noun",
+   "level": "A1",
+   "en": "photo",
+   "s": [
+    {
+     "es": "Mi madre saca una foto.",
+     "en": "My mother takes a photo.",
+     "key": "foto"
+    },
+    {
+     "es": "Hay una foto de mi familia en la pared.",
+     "en": "There is a photo of my family on the wall.",
+     "key": "foto"
+    }
+   ]
+  },
+  {
+   "id": "el_partido",
+   "w": "el partido",
+   "pos": "noun",
+   "level": "A2",
+   "en": "match, game",
+   "s": [
+    {
+     "es": "Vemos el partido en el estadio.",
+     "en": "We watch the match at the stadium.",
+     "key": "partido"
+    },
+    {
+     "es": "El partido termina dos a uno.",
+     "en": "The match ends two to one.",
+     "key": "partido"
+    }
+   ]
+  },
+  {
+   "id": "divertido",
+   "w": "divertido",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "fun, funny",
+   "s": [
+    {
+     "es": "El tobogán es muy divertido.",
+     "en": "The slide is a lot of fun.",
+     "key": "divertido"
+    },
+    {
+     "es": "El payaso es muy divertido.",
+     "en": "The clown is very funny.",
+     "key": "divertido"
+    }
+   ]
+  },
+  {
+   "id": "pasear",
+   "w": "pasear",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to go for a walk, to stroll",
+   "s": [
+    {
+     "es": "Paseo con mi perro por el parque.",
+     "en": "I walk my dog in the park.",
+     "key": "Paseo"
+    },
+    {
+     "es": "Los abuelos pasean por la playa.",
+     "en": "The grandparents stroll along the beach.",
+     "key": "pasean"
+    }
+   ]
+  },
+  {
+   "id": "el_baloncesto",
+   "w": "el baloncesto",
+   "pos": "noun",
+   "level": "A1",
+   "en": "basketball",
+   "s": [
+    {
+     "es": "Juego al baloncesto con mis amigos.",
+     "en": "I play basketball with my friends.",
+     "key": "baloncesto"
+    },
+    {
+     "es": "Hay una canasta de baloncesto en el patio.",
+     "en": "There is a basketball hoop in the yard.",
+     "key": "baloncesto"
+    }
+   ]
+  },
+  {
+   "id": "la_piscina",
+   "w": "la piscina",
+   "pos": "noun",
+   "level": "A1",
+   "en": "swimming pool",
+   "s": [
+    {
+     "es": "Los niños nadan en la piscina.",
+     "en": "The children swim in the pool.",
+     "key": "piscina"
+    },
+    {
+     "es": "El hotel tiene una piscina grande.",
+     "en": "The hotel has a big pool.",
+     "key": "piscina"
+    }
+   ]
+  },
+  {
+   "id": "el_equipo",
+   "w": "el equipo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "team",
+   "s": [
+    {
+     "es": "Nuestro equipo lleva camisetas rojas.",
+     "en": "Our team wears red shirts.",
+     "key": "equipo"
+    },
+    {
+     "es": "Mi equipo gana la copa.",
+     "en": "My team wins the cup.",
+     "key": "equipo"
+    }
+   ]
+  },
+  {
+   "id": "el_jugador",
+   "w": "el jugador",
+   "pos": "noun",
+   "level": "A2",
+   "en": "player",
+   "s": [
+    {
+     "es": "El jugador corre con la pelota.",
+     "en": "The player runs with the ball.",
+     "key": "jugador"
+    },
+    {
+     "es": "El jugador número diez es muy rápido.",
+     "en": "Player number ten is very fast.",
+     "key": "jugador"
+    }
+   ]
+  },
+  {
+   "id": "el_gol",
+   "w": "el gol",
+   "pos": "noun",
+   "level": "A2",
+   "en": "goal (scored)",
+   "s": [
+    {
+     "es": "La pelota entra y es gol.",
+     "en": "The ball goes in and it's a goal.",
+     "key": "gol"
+    },
+    {
+     "es": "Ella celebra su primer gol.",
+     "en": "She celebrates her first goal.",
+     "key": "gol"
+    }
+   ]
+  },
+  {
+   "id": "la_pelota",
+   "w": "la pelota",
+   "pos": "noun",
+   "level": "A1",
+   "en": "ball",
+   "s": [
+    {
+     "es": "El perro trae la pelota.",
+     "en": "The dog brings the ball.",
+     "key": "pelota"
+    },
+    {
+     "es": "La pelota está debajo del coche.",
+     "en": "The ball is under the car.",
+     "key": "pelota"
+    }
+   ]
+  },
+  {
+   "id": "el_piano",
+   "w": "el piano",
+   "pos": "noun",
+   "level": "A1",
+   "en": "piano",
+   "s": [
+    {
+     "es": "Mi abuela toca el piano.",
+     "en": "My grandmother plays the piano.",
+     "key": "piano"
+    },
+    {
+     "es": "El gato duerme encima del piano.",
+     "en": "The cat sleeps on top of the piano.",
+     "key": "piano"
+    }
+   ]
+  },
+  {
+   "id": "el_concierto",
+   "w": "el concierto",
+   "pos": "noun",
+   "level": "A2",
+   "en": "concert",
+   "s": [
+    {
+     "es": "Hay mucha gente en el concierto.",
+     "en": "There are lots of people at the concert.",
+     "key": "concierto"
+    },
+    {
+     "es": "El concierto empieza a las nueve.",
+     "en": "The concert starts at nine.",
+     "key": "concierto"
+    }
+   ]
+  },
+  {
+   "id": "el_ajedrez",
+   "w": "el ajedrez",
+   "pos": "noun",
+   "level": "A2",
+   "en": "chess",
+   "s": [
+    {
+     "es": "El abuelo juega al ajedrez con su nieto.",
+     "en": "Grandpa plays chess with his grandson.",
+     "key": "ajedrez"
+    },
+    {
+     "es": "Las piezas de ajedrez son blancas y negras.",
+     "en": "Chess pieces are white and black.",
+     "key": "ajedrez"
+    }
+   ]
+  },
+  {
+   "id": "las_cartas",
+   "w": "las cartas",
+   "pos": "noun",
+   "level": "A2",
+   "en": "playing cards",
+   "s": [
+    {
+     "es": "Jugamos a las cartas después de cenar.",
+     "en": "We play cards after dinner.",
+     "key": "cartas"
+    },
+    {
+     "es": "Tengo cuatro cartas en la mano.",
+     "en": "I have four cards in my hand.",
+     "key": "cartas"
+    }
+   ]
+  },
+  {
+   "id": "la_raqueta",
+   "w": "la raqueta",
+   "pos": "noun",
+   "level": "A2",
+   "en": "racket",
+   "s": [
+    {
+     "es": "Mi raqueta es nueva.",
+     "en": "My racket is new.",
+     "key": "raqueta"
+    },
+    {
+     "es": "La raqueta está en la mochila.",
+     "en": "The racket is in the backpack.",
+     "key": "raqueta"
+    }
+   ]
+  },
+  {
+   "id": "la_entrada",
+   "w": "la entrada",
+   "pos": "noun",
+   "level": "A2",
+   "en": "ticket (for a show)",
+   "s": [
+    {
+     "es": "Compro dos entradas para el cine.",
+     "en": "I buy two cinema tickets.",
+     "key": "entradas"
+    },
+    {
+     "es": "La entrada del museo cuesta cinco euros.",
+     "en": "The museum ticket costs five euros.",
+     "key": "entrada"
+    }
+   ]
+  },
+  {
+   "id": "el_actor",
+   "w": "el actor",
+   "pos": "noun",
+   "level": "A2",
+   "en": "actor",
+   "s": [
+    {
+     "es": "El actor lleva una corona.",
+     "en": "The actor wears a crown.",
+     "key": "actor"
+    },
+    {
+     "es": "Ese actor sale en la película.",
+     "en": "That actor is in the film.",
+     "key": "actor"
+    }
+   ]
+  },
+  {
+   "id": "el_cantante",
+   "w": "el cantante",
+   "pos": "noun",
+   "level": "A2",
+   "en": "singer",
+   "s": [
+    {
+     "es": "El cantante canta con un micrófono.",
+     "en": "The singer sings with a microphone.",
+     "key": "cantante"
+    },
+    {
+     "es": "Mi hija quiere ser cantante.",
+     "en": "My daughter wants to be a singer.",
+     "key": "cantante"
+    }
+   ]
+  },
+  {
+   "id": "la_excursion",
+   "w": "la excursión",
+   "pos": "noun",
+   "level": "A2",
+   "en": "trip, outing",
+   "s": [
+    {
+     "es": "Hacemos una excursión a la montaña.",
+     "en": "We go on a trip to the mountains.",
+     "key": "excursión"
+    },
+    {
+     "es": "La excursión en barco es muy bonita.",
+     "en": "The boat trip is very nice.",
+     "key": "excursión"
+    }
+   ]
+  },
+  {
+   "id": "marcar",
+   "w": "marcar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to score; to dial",
+   "s": [
+    {
+     "es": "Él marca un gol de cabeza.",
+     "en": "He scores a goal with his head.",
+     "key": "marca"
+    },
+    {
+     "es": "Marco el número de mi madre.",
+     "en": "I dial my mother's number.",
+     "key": "Marco"
+    }
+   ]
+  },
+  {
+   "id": "entrenar",
+   "w": "entrenar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to train, to practise",
+   "s": [
+    {
+     "es": "El equipo entrena en el campo.",
+     "en": "The team trains on the pitch.",
+     "key": "entrena"
+    },
+    {
+     "es": "Entreno en el gimnasio por la tarde.",
+     "en": "I train at the gym in the afternoon.",
+     "key": "Entreno"
+    }
+   ]
+  },
+  {
+   "id": "aplaudir",
+   "w": "aplaudir",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to clap, to applaud",
+   "s": [
+    {
+     "es": "El público aplaude al final.",
+     "en": "The audience claps at the end.",
+     "key": "aplaude"
+    },
+    {
+     "es": "Mis padres aplauden en mi partido.",
+     "en": "My parents clap at my match.",
+     "key": "aplauden"
+    }
+   ]
+  },
+  {
+   "id": "disfrutar",
+   "w": "disfrutar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to enjoy",
+   "s": [
+    {
+     "es": "Disfruto del sol en la playa.",
+     "en": "I enjoy the sun at the beach.",
+     "key": "Disfruto"
+    },
+    {
+     "es": "Los niños disfrutan de la nieve.",
+     "en": "The children enjoy the snow.",
+     "key": "disfrutan"
+    }
+   ]
+  },
+  {
+   "id": "patinar",
+   "w": "patinar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to skate",
+   "s": [
+    {
+     "es": "Ella patina sobre el hielo.",
+     "en": "She skates on the ice.",
+     "key": "patina"
+    },
+    {
+     "es": "El chico patina en el parque.",
+     "en": "The boy skates in the park.",
+     "key": "patina"
+    }
+   ]
+  },
+  {
+   "id": "pescar",
+   "w": "pescar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to fish",
+   "s": [
+    {
+     "es": "Mi abuelo pesca en el río.",
+     "en": "My grandfather fishes in the river.",
+     "key": "pesca"
+    },
+    {
+     "es": "Pescamos un pez grande desde el barco.",
+     "en": "We catch a big fish from the boat.",
+     "key": "Pescamos"
+    }
+   ]
+  },
+  {
+   "id": "favorito",
+   "w": "favorito",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "favourite",
+   "s": [
+    {
+     "es": "Este es mi libro favorito.",
+     "en": "This is my favourite book.",
+     "key": "favorito"
+    },
+    {
+     "es": "Su comida favorita es la pizza.",
+     "en": "His favourite food is pizza.",
+     "key": "favorita"
+    }
+   ]
+  },
+  {
+   "id": "emocionante",
+   "w": "emocionante",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "exciting",
+   "s": [
+    {
+     "es": "El partido es muy emocionante.",
+     "en": "The match is very exciting.",
+     "key": "emocionante"
+    },
+    {
+     "es": "La montaña rusa es emocionante.",
+     "en": "The roller coaster is exciting.",
+     "key": "emocionante"
+    }
+   ]
+  },
+  {
+   "id": "a_menudo",
+   "w": "a menudo",
+   "pos": "adverb",
+   "level": "A2",
+   "en": "often",
+   "s": [
+    {
+     "es": "Juego al tenis a menudo.",
+     "en": "I often play tennis.",
+     "key": "a menudo"
+    },
+    {
+     "es": "Mi abuela me llama a menudo.",
+     "en": "My grandmother calls me often.",
+     "key": "a menudo"
+    }
+   ]
+  },
+  {
+   "id": "durante",
+   "w": "durante",
+   "pos": "preposition",
+   "level": "A2",
+   "en": "during",
+   "s": [
+    {
+     "es": "No hablamos durante la película.",
+     "en": "We don't talk during the film.",
+     "key": "durante"
+    },
+    {
+     "es": "Llueve durante el partido.",
+     "en": "It rains during the match.",
+     "key": "durante"
+    }
+   ]
+  },
+  {
+   "id": "bravo",
+   "w": "¡bravo!",
+   "pos": "interjection",
+   "level": "A2",
+   "en": "bravo! well done!",
+   "s": [
+    {
+     "es": "¡Bravo! ¡Qué bien cantas!",
+     "en": "Bravo! You sing so well!",
+     "key": "¡Bravo!"
+    },
+    {
+     "es": "¡Bravo! Has ganado la carrera.",
+     "en": "Well done! You won the race.",
+     "key": "¡Bravo!"
+    }
+   ]
+  },
+  {
+   "id": "hacer_deporte",
+   "w": "hacer deporte",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "to do sport, to exercise",
+   "s": [
+    {
+     "es": "Me gusta hacer deporte por la mañana.",
+     "en": "I like doing sport in the morning.",
+     "key": "hacer deporte"
+    },
+    {
+     "es": "Los abuelos hacen deporte en el parque.",
+     "en": "The grandparents exercise in the park.",
+     "key": "hacen deporte"
+    }
+   ]
+  },
+  {
+   "id": "el_tiempo_libre",
+   "w": "el tiempo libre",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "free time",
+   "s": [
+    {
+     "es": "En mi tiempo libre leo libros.",
+     "en": "In my free time I read books.",
+     "key": "tiempo libre"
+    },
+    {
+     "es": "Mi padre no tiene tiempo libre.",
+     "en": "My father has no free time.",
+     "key": "tiempo libre"
+    }
+   ]
+  }
+ ]
+}
