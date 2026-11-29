@@ -1,0 +1,707 @@
+{
+ "words": [
+  {
+   "id": "el_cafe",
+   "w": "el café",
+   "pos": "noun",
+   "level": "A1",
+   "en": "coffee",
+   "s": [
+    {
+     "es": "Tomo un café cada mañana.",
+     "en": "I have a coffee every morning.",
+     "key": "café"
+    },
+    {
+     "es": "El café está muy caliente.",
+     "en": "The coffee is very hot.",
+     "key": "café"
+    }
+   ]
+  },
+  {
+   "id": "el_te",
+   "w": "el té",
+   "pos": "noun",
+   "level": "A1",
+   "en": "tea",
+   "s": [
+    {
+     "es": "Mi abuela bebe té con limón.",
+     "en": "My grandmother drinks tea with lemon.",
+     "key": "té"
+    },
+    {
+     "es": "¿Quieres un té verde?",
+     "en": "Do you want a green tea?",
+     "key": "té"
+    }
+   ]
+  },
+  {
+   "id": "el_zumo",
+   "w": "el zumo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "juice",
+   "s": [
+    {
+     "es": "La niña bebe zumo de naranja.",
+     "en": "The girl drinks orange juice.",
+     "key": "zumo"
+    },
+    {
+     "es": "El zumo de manzana es dulce.",
+     "en": "Apple juice is sweet.",
+     "key": "zumo"
+    }
+   ]
+  },
+  {
+   "id": "la_cerveza",
+   "w": "la cerveza",
+   "pos": "noun",
+   "level": "A1",
+   "en": "beer",
+   "s": [
+    {
+     "es": "Dos cervezas frías, por favor.",
+     "en": "Two cold beers, please.",
+     "key": "cervezas"
+    },
+    {
+     "es": "Él bebe una cerveza en la terraza.",
+     "en": "He drinks a beer on the terrace.",
+     "key": "cerveza"
+    }
+   ]
+  },
+  {
+   "id": "el_vino",
+   "w": "el vino",
+   "pos": "noun",
+   "level": "A1",
+   "en": "wine",
+   "s": [
+    {
+     "es": "¿Vino tinto o vino blanco?",
+     "en": "Red wine or white wine?",
+     "key": "Vino"
+    },
+    {
+     "es": "Mis padres beben vino en la cena.",
+     "en": "My parents drink wine at dinner.",
+     "key": "vino"
+    }
+   ]
+  },
+  {
+   "id": "la_botella",
+   "w": "la botella",
+   "pos": "noun",
+   "level": "A1",
+   "en": "bottle",
+   "s": [
+    {
+     "es": "La botella de agua está en la mesa.",
+     "en": "The bottle of water is on the table.",
+     "key": "botella"
+    },
+    {
+     "es": "Él abre una botella de vino.",
+     "en": "He opens a bottle of wine.",
+     "key": "botella"
+    }
+   ]
+  },
+  {
+   "id": "el_vaso",
+   "w": "el vaso",
+   "pos": "noun",
+   "level": "A1",
+   "en": "glass (for drinking)",
+   "s": [
+    {
+     "es": "Quiero un vaso de agua fría.",
+     "en": "I want a glass of cold water.",
+     "key": "vaso"
+    },
+    {
+     "es": "El vaso se cae al suelo.",
+     "en": "The glass falls to the floor.",
+     "key": "vaso"
+    }
+   ]
+  },
+  {
+   "id": "el_plato",
+   "w": "el plato",
+   "pos": "noun",
+   "level": "A1",
+   "en": "plate, dish",
+   "s": [
+    {
+     "es": "El plato de pasta es grande.",
+     "en": "The plate of pasta is big.",
+     "key": "plato"
+    },
+    {
+     "es": "Él lava los platos en la cocina.",
+     "en": "He washes the dishes in the kitchen.",
+     "key": "platos"
+    }
+   ]
+  },
+  {
+   "id": "la_cuchara",
+   "w": "la cuchara",
+   "pos": "noun",
+   "level": "A1",
+   "en": "spoon",
+   "s": [
+    {
+     "es": "Como la sopa con una cuchara.",
+     "en": "I eat the soup with a spoon.",
+     "key": "cuchara"
+    },
+    {
+     "es": "La cuchara está en la taza.",
+     "en": "The spoon is in the cup.",
+     "key": "cuchara"
+    }
+   ]
+  },
+  {
+   "id": "el_tenedor",
+   "w": "el tenedor",
+   "pos": "noun",
+   "level": "A1",
+   "en": "fork",
+   "s": [
+    {
+     "es": "El tenedor está sucio.",
+     "en": "The fork is dirty.",
+     "key": "tenedor"
+    },
+    {
+     "es": "La niña come la pasta con el tenedor.",
+     "en": "The girl eats the pasta with the fork.",
+     "key": "tenedor"
+    }
+   ]
+  },
+  {
+   "id": "el_cuchillo",
+   "w": "el cuchillo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "knife",
+   "s": [
+    {
+     "es": "Corto la carne con el cuchillo.",
+     "en": "I cut the meat with the knife.",
+     "key": "cuchillo"
+    },
+    {
+     "es": "El cocinero tiene un cuchillo grande.",
+     "en": "The cook has a big knife.",
+     "key": "cuchillo"
+    }
+   ]
+  },
+  {
+   "id": "el_camarero",
+   "w": "el camarero",
+   "pos": "noun",
+   "level": "A1",
+   "en": "waiter",
+   "s": [
+    {
+     "es": "El camarero trae la comida.",
+     "en": "The waiter brings the food.",
+     "key": "camarero"
+    },
+    {
+     "es": "La camarera es muy simpática.",
+     "en": "The waitress is very friendly.",
+     "key": "camarera"
+    }
+   ]
+  },
+  {
+   "id": "la_cuenta",
+   "w": "la cuenta",
+   "pos": "noun",
+   "level": "A1",
+   "en": "the bill, the check",
+   "s": [
+    {
+     "es": "Perdone, la cuenta, por favor.",
+     "en": "Excuse me, the bill, please.",
+     "key": "la cuenta"
+    },
+    {
+     "es": "La cuenta es de treinta euros.",
+     "en": "The bill is thirty euros.",
+     "key": "cuenta"
+    }
+   ]
+  },
+  {
+   "id": "el_menu",
+   "w": "el menú",
+   "pos": "noun",
+   "level": "A1",
+   "en": "menu",
+   "s": [
+    {
+     "es": "El camarero nos da el menú.",
+     "en": "The waiter gives us the menu.",
+     "key": "menú"
+    },
+    {
+     "es": "Leo el menú en la puerta del restaurante.",
+     "en": "I read the menu at the restaurant door.",
+     "key": "menú"
+    }
+   ]
+  },
+  {
+   "id": "pedir",
+   "w": "pedir",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to order, to ask for",
+   "s": [
+    {
+     "es": "Ella pide una ensalada.",
+     "en": "She orders a salad.",
+     "key": "pide"
+    },
+    {
+     "es": "Pedimos pizza por teléfono.",
+     "en": "We order pizza by phone.",
+     "key": "Pedimos"
+    }
+   ]
+  },
+  {
+   "id": "pagar",
+   "w": "pagar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to pay",
+   "s": [
+    {
+     "es": "Voy a pagar con tarjeta.",
+     "en": "I'm going to pay by card.",
+     "key": "pagar"
+    },
+    {
+     "es": "Él paga la cena en efectivo.",
+     "en": "He pays for dinner in cash.",
+     "key": "paga"
+    }
+   ]
+  },
+  {
+   "id": "la_propina",
+   "w": "la propina",
+   "pos": "noun",
+   "level": "A2",
+   "en": "tip (money)",
+   "s": [
+    {
+     "es": "Dejamos una propina en la mesa.",
+     "en": "We leave a tip on the table.",
+     "key": "propina"
+    },
+    {
+     "es": "La camarera recibe una buena propina.",
+     "en": "The waitress gets a good tip.",
+     "key": "propina"
+    }
+   ]
+  },
+  {
+   "id": "reservar",
+   "w": "reservar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to book, to reserve",
+   "s": [
+    {
+     "es": "Ella reserva una mesa por teléfono.",
+     "en": "She books a table by phone.",
+     "key": "reserva"
+    },
+    {
+     "es": "Esta mesa está reservada.",
+     "en": "This table is reserved.",
+     "key": "reservada"
+    }
+   ]
+  },
+  {
+   "id": "lleno",
+   "w": "lleno",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "full",
+   "s": [
+    {
+     "es": "El restaurante está lleno.",
+     "en": "The restaurant is full.",
+     "key": "lleno"
+    },
+    {
+     "es": "Ya estoy lleno, no quiero postre.",
+     "en": "I am already full, I don't want dessert.",
+     "key": "lleno"
+    }
+   ]
+  },
+  {
+   "id": "vacio",
+   "w": "vacío",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "empty",
+   "s": [
+    {
+     "es": "La botella está vacía.",
+     "en": "The bottle is empty.",
+     "key": "vacía"
+    },
+    {
+     "es": "El restaurante está vacío hoy.",
+     "en": "The restaurant is empty today.",
+     "key": "vacío"
+    }
+   ]
+  },
+  {
+   "id": "el_restaurante",
+   "w": "el restaurante",
+   "pos": "noun",
+   "level": "A1",
+   "en": "restaurant",
+   "s": [
+    {
+     "es": "Vamos a un restaurante italiano.",
+     "en": "We're going to an Italian restaurant.",
+     "key": "restaurante"
+    },
+    {
+     "es": "El restaurante abre a las ocho.",
+     "en": "The restaurant opens at eight.",
+     "key": "restaurante"
+    }
+   ]
+  },
+  {
+   "id": "la_taza",
+   "w": "la taza",
+   "pos": "noun",
+   "level": "A1",
+   "en": "cup, mug",
+   "s": [
+    {
+     "es": "Ella tiene una taza de chocolate.",
+     "en": "She has a cup of hot chocolate.",
+     "key": "taza"
+    },
+    {
+     "es": "Las tazas están en el armario.",
+     "en": "The cups are in the cupboard.",
+     "key": "tazas"
+    }
+   ]
+  },
+  {
+   "id": "la_servilleta",
+   "w": "la servilleta",
+   "pos": "noun",
+   "level": "A2",
+   "en": "napkin",
+   "s": [
+    {
+     "es": "Necesito una servilleta, por favor.",
+     "en": "I need a napkin, please.",
+     "key": "servilleta"
+    },
+    {
+     "es": "La servilleta está debajo del tenedor.",
+     "en": "The napkin is under the fork.",
+     "key": "servilleta"
+    }
+   ]
+  },
+  {
+   "id": "la_copa",
+   "w": "la copa",
+   "pos": "noun",
+   "level": "A2",
+   "en": "wine glass, glass with a stem",
+   "s": [
+    {
+     "es": "Ella bebe una copa de vino.",
+     "en": "She drinks a glass of wine.",
+     "key": "copa"
+    },
+    {
+     "es": "El camarero llena las copas.",
+     "en": "The waiter fills the glasses.",
+     "key": "copas"
+    }
+   ]
+  },
+  {
+   "id": "el_refresco",
+   "w": "el refresco",
+   "pos": "noun",
+   "level": "A1",
+   "en": "soft drink, soda",
+   "s": [
+    {
+     "es": "Los niños beben refrescos.",
+     "en": "The children drink soft drinks.",
+     "key": "refrescos"
+    },
+    {
+     "es": "¿Hay refrescos en la nevera?",
+     "en": "Are there soft drinks in the fridge?",
+     "key": "refrescos"
+    }
+   ]
+  },
+  {
+   "id": "servir",
+   "w": "servir",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to serve",
+   "s": [
+    {
+     "es": "El camarero sirve la sopa.",
+     "en": "The waiter serves the soup.",
+     "key": "sirve"
+    },
+    {
+     "es": "Mamá sirve agua a todos.",
+     "en": "Mom serves water to everyone.",
+     "key": "sirve"
+    }
+   ]
+  },
+  {
+   "id": "probar",
+   "w": "probar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to taste, to try",
+   "s": [
+    {
+     "es": "¿Quieres probar mi postre?",
+     "en": "Do you want to try my dessert?",
+     "key": "probar"
+    },
+    {
+     "es": "El cocinero prueba la salsa.",
+     "en": "The cook tastes the sauce.",
+     "key": "prueba"
+    }
+   ]
+  },
+  {
+   "id": "recomendar",
+   "w": "recomendar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to recommend",
+   "s": [
+    {
+     "es": "¿Qué plato me recomienda?",
+     "en": "Which dish do you recommend?",
+     "key": "recomienda"
+    },
+    {
+     "es": "Te recomiendo este restaurante.",
+     "en": "I recommend this restaurant to you.",
+     "key": "recomiendo"
+    }
+   ]
+  },
+  {
+   "id": "invitar",
+   "w": "invitar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to invite, to treat (pay for someone)",
+   "s": [
+    {
+     "es": "Hoy te invito a cenar.",
+     "en": "Today dinner is on me.",
+     "key": "invito"
+    },
+    {
+     "es": "Ana me invita a su cumpleaños.",
+     "en": "Ana invites me to her birthday.",
+     "key": "invita"
+    }
+   ]
+  },
+  {
+   "id": "delicioso",
+   "w": "delicioso",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "delicious",
+   "s": [
+    {
+     "es": "¡Esta paella está deliciosa!",
+     "en": "This paella is delicious!",
+     "key": "deliciosa"
+    },
+    {
+     "es": "El pastel de chocolate es delicioso.",
+     "en": "The chocolate cake is delicious.",
+     "key": "delicioso"
+    }
+   ]
+  },
+  {
+   "id": "libre",
+   "w": "libre",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "free, available (not taken)",
+   "s": [
+    {
+     "es": "¿Está libre esta mesa?",
+     "en": "Is this table free?",
+     "key": "libre"
+    },
+    {
+     "es": "El baño está libre.",
+     "en": "The bathroom is free.",
+     "key": "libre"
+    }
+   ]
+  },
+  {
+   "id": "enseguida",
+   "w": "enseguida",
+   "pos": "adverb",
+   "level": "A2",
+   "en": "right away, in a moment",
+   "s": [
+    {
+     "es": "Enseguida le traigo la cuenta.",
+     "en": "I'll bring you the bill right away.",
+     "key": "Enseguida"
+    },
+    {
+     "es": "Mi amigo llega enseguida.",
+     "en": "My friend is arriving any moment.",
+     "key": "enseguida"
+    }
+   ]
+  },
+  {
+   "id": "salud",
+   "w": "¡Salud!",
+   "pos": "interjection",
+   "level": "A1",
+   "en": "Cheers! / Bless you!",
+   "s": [
+    {
+     "es": "¡Salud! Brindamos por Ana.",
+     "en": "Cheers! We toast to Ana.",
+     "key": "¡Salud!"
+    },
+    {
+     "es": "Él estornuda y yo digo: ¡salud!",
+     "en": "He sneezes and I say: bless you!",
+     "key": "¡salud!"
+    }
+   ]
+  },
+  {
+   "id": "buen_provecho",
+   "w": "¡Buen provecho!",
+   "pos": "interjection",
+   "level": "A2",
+   "en": "Enjoy your meal!",
+   "s": [
+    {
+     "es": "El camarero dice: ¡buen provecho!",
+     "en": "The waiter says: enjoy your meal!",
+     "key": "¡buen provecho!"
+    },
+    {
+     "es": "¡Buen provecho a todos!",
+     "en": "Enjoy your meal, everyone!",
+     "key": "¡Buen provecho"
+    }
+   ]
+  },
+  {
+   "id": "para_llevar",
+   "w": "para llevar",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "to go, takeaway",
+   "s": [
+    {
+     "es": "Un café para llevar, por favor.",
+     "en": "A coffee to go, please.",
+     "key": "para llevar"
+    },
+    {
+     "es": "Pedimos la pizza para llevar.",
+     "en": "We order the pizza to take away.",
+     "key": "para llevar"
+    }
+   ]
+  },
+  {
+   "id": "una_mesa_para_dos",
+   "w": "una mesa para dos",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "a table for two",
+   "s": [
+    {
+     "es": "Una mesa para dos, por favor.",
+     "en": "A table for two, please.",
+     "key": "Una mesa para dos"
+    },
+    {
+     "es": "Hay una mesa para dos en la terraza.",
+     "en": "There's a table for two on the terrace.",
+     "key": "una mesa para dos"
+    }
+   ]
+  },
+  {
+   "id": "que_va_a_tomar",
+   "w": "¿Qué va a tomar?",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "What will you have? (waiter, formal)",
+   "s": [
+    {
+     "es": "Buenas tardes, ¿qué va a tomar?",
+     "en": "Good afternoon, what will you have?",
+     "key": "¿qué va a tomar?"
+    },
+    {
+     "es": "¿Qué va a tomar de postre?",
+     "en": "What will you have for dessert?",
+     "key": "¿Qué va a tomar"
+    }
+   ]
+  }
+ ]
+}
