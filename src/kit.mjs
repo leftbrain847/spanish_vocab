@@ -83,7 +83,7 @@ export function makeKit(pfx, mode = "scene") {
   k.head = ({ x, y: hy, r, skin = PAL.skin[0], hair = "short", hc = PAL.hair.brown, mood = "happy", glasses = false, must = false, beard = false, hat = null, face = "front" }) => {
     let g = "";
     if (hair === "bun") g += k.C(x, hy - r * .98, r * .42, hc);
-    if (hair === "long") g += k.R(x - r * 1.12, hy - r * .4, r * 2.24, r * 1.9, hc, 10);
+    if (hair === "long") g += k.R(x - r * 1.12, hy - r * .4, r * .62, r * 1.9, hc, 8) + k.R(x + r * .5, hy - r * .4, r * .62, r * 1.9, hc, 8);   // two side panels: a full block read as a beard
     if (hair === "pony") g += k.E(x + r * 1.05, hy + r * .2, r * .3, r * .7, hc, 20);
     if (hair === "curly") g += [-.9, -.45, 0, .45, .9].map(q => k.C(x + q * r, hy - r * .7 + Math.abs(q) * r * .3, r * .38, hc)).join("");
     g += k.C(x - r * .98, hy + r * .1, r * .16, skin) + k.C(x + r * .98, hy + r * .1, r * .16, skin);

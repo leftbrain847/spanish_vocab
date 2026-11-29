@@ -1,0 +1,916 @@
+{
+ "words": [
+  {
+   "id": "escuela",
+   "w": "la escuela",
+   "pos": "noun",
+   "level": "A1",
+   "en": "school",
+   "s": [
+    {
+     "es": "Mi hija va a la escuela.",
+     "en": "My daughter goes to school.",
+     "key": "escuela"
+    },
+    {
+     "es": "La escuela tiene un patio grande.",
+     "en": "The school has a big playground.",
+     "key": "escuela"
+    }
+   ]
+  },
+  {
+   "id": "clase",
+   "w": "la clase",
+   "pos": "noun",
+   "level": "A1",
+   "en": "class, lesson; classroom",
+   "s": [
+    {
+     "es": "La clase empieza a las nueve.",
+     "en": "The class starts at nine.",
+     "key": "clase"
+    },
+    {
+     "es": "La clase de arte es divertida.",
+     "en": "Art class is fun.",
+     "key": "clase"
+    }
+   ]
+  },
+  {
+   "id": "profesor",
+   "w": "el profesor",
+   "pos": "noun",
+   "level": "A1",
+   "en": "teacher",
+   "s": [
+    {
+     "es": "El profesor lee un cuento a los niños.",
+     "en": "The teacher reads a story to the children.",
+     "key": "profesor"
+    },
+    {
+     "es": "El profesor explica el mapa.",
+     "en": "The teacher explains the map.",
+     "key": "profesor"
+    }
+   ]
+  },
+  {
+   "id": "estudiante",
+   "w": "el estudiante",
+   "pos": "noun",
+   "level": "A1",
+   "en": "student",
+   "s": [
+    {
+     "es": "Los estudiantes escuchan a la profesora.",
+     "en": "The students listen to the teacher.",
+     "key": "estudiantes"
+    },
+    {
+     "es": "Los estudiantes comen en la cafetería.",
+     "en": "The students eat in the cafeteria.",
+     "key": "estudiantes"
+    }
+   ]
+  },
+  {
+   "id": "libro",
+   "w": "el libro",
+   "pos": "noun",
+   "level": "A1",
+   "en": "book",
+   "s": [
+    {
+     "es": "Abre el libro en la página diez.",
+     "en": "Open the book to page ten.",
+     "key": "libro"
+    },
+    {
+     "es": "Hay muchos libros en la estantería.",
+     "en": "There are a lot of books on the shelf.",
+     "key": "libros"
+    }
+   ]
+  },
+  {
+   "id": "cuaderno",
+   "w": "el cuaderno",
+   "pos": "noun",
+   "level": "A1",
+   "en": "notebook",
+   "s": [
+    {
+     "es": "Escribo en mi cuaderno.",
+     "en": "I write in my notebook.",
+     "key": "cuaderno"
+    },
+    {
+     "es": "Mi cuaderno tiene muchos dibujos.",
+     "en": "My notebook has lots of drawings.",
+     "key": "cuaderno"
+    }
+   ]
+  },
+  {
+   "id": "lapiz",
+   "w": "el lápiz",
+   "pos": "noun",
+   "level": "A1",
+   "en": "pencil",
+   "s": [
+    {
+     "es": "El niño dibuja una casa con un lápiz.",
+     "en": "The boy draws a house with a pencil.",
+     "key": "lápiz"
+    },
+    {
+     "es": "Tengo tres lápices de colores.",
+     "en": "I have three coloured pencils.",
+     "key": "lápices"
+    }
+   ]
+  },
+  {
+   "id": "examen",
+   "w": "el examen",
+   "pos": "noun",
+   "level": "A1",
+   "en": "exam, test",
+   "s": [
+    {
+     "es": "Hoy tenemos un examen de matemáticas.",
+     "en": "Today we have a maths test.",
+     "key": "examen"
+    },
+    {
+     "es": "El examen es muy largo.",
+     "en": "The exam is very long.",
+     "key": "examen"
+    }
+   ]
+  },
+  {
+   "id": "trabajo",
+   "w": "el trabajo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "work, job",
+   "s": [
+    {
+     "es": "Me gusta mucho mi trabajo.",
+     "en": "I like my job a lot.",
+     "key": "trabajo"
+    },
+    {
+     "es": "Mi trabajo termina a las cinco.",
+     "en": "My work finishes at five.",
+     "key": "trabajo"
+    }
+   ]
+  },
+  {
+   "id": "oficina",
+   "w": "la oficina",
+   "pos": "noun",
+   "level": "A1",
+   "en": "office",
+   "s": [
+    {
+     "es": "Trabajo en una oficina grande.",
+     "en": "I work in a big office.",
+     "key": "oficina"
+    },
+    {
+     "es": "Por la noche no hay nadie en la oficina.",
+     "en": "At night there is nobody in the office.",
+     "key": "oficina"
+    }
+   ]
+  },
+  {
+   "id": "jefe",
+   "w": "el jefe",
+   "pos": "noun",
+   "level": "A2",
+   "en": "boss",
+   "s": [
+    {
+     "es": "El jefe tiene una oficina enorme.",
+     "en": "The boss has a huge office.",
+     "key": "jefe"
+    },
+    {
+     "es": "Mi jefe está enfadado hoy.",
+     "en": "My boss is angry today.",
+     "key": "jefe"
+    }
+   ]
+  },
+  {
+   "id": "medico",
+   "w": "el médico",
+   "pos": "noun",
+   "level": "A1",
+   "en": "doctor",
+   "s": [
+    {
+     "es": "El médico escucha mi corazón.",
+     "en": "The doctor listens to my heart.",
+     "key": "médico"
+    },
+    {
+     "es": "Mi hermana es médica.",
+     "en": "My sister is a doctor.",
+     "key": "médica"
+    }
+   ]
+  },
+  {
+   "id": "cocinero",
+   "w": "el cocinero",
+   "pos": "noun",
+   "level": "A2",
+   "en": "cook, chef",
+   "s": [
+    {
+     "es": "El cocinero prepara la sopa.",
+     "en": "The chef makes the soup.",
+     "key": "cocinero"
+    },
+    {
+     "es": "La cocinera hace una pizza.",
+     "en": "The cook makes a pizza.",
+     "key": "cocinera"
+    }
+   ]
+  },
+  {
+   "id": "policia",
+   "w": "el policía",
+   "pos": "noun",
+   "level": "A1",
+   "en": "police officer",
+   "s": [
+    {
+     "es": "El policía para los coches.",
+     "en": "The police officer stops the cars.",
+     "key": "policía"
+    },
+    {
+     "es": "Una policía ayuda a una niña perdida.",
+     "en": "A police officer helps a lost girl.",
+     "key": "policía"
+    }
+   ]
+  },
+  {
+   "id": "dinero",
+   "w": "el dinero",
+   "pos": "noun",
+   "level": "A1",
+   "en": "money",
+   "s": [
+    {
+     "es": "No tengo dinero en la cartera.",
+     "en": "I have no money in my wallet.",
+     "key": "dinero"
+    },
+    {
+     "es": "Guardo mi dinero en una hucha.",
+     "en": "I keep my money in a piggy bank.",
+     "key": "dinero"
+    }
+   ]
+  },
+  {
+   "id": "reunion",
+   "w": "la reunión",
+   "pos": "noun",
+   "level": "A2",
+   "en": "meeting",
+   "s": [
+    {
+     "es": "La reunión es a las diez.",
+     "en": "The meeting is at ten.",
+     "key": "reunión"
+    },
+    {
+     "es": "Tenemos una reunión por vídeo.",
+     "en": "We have a video meeting.",
+     "key": "reunión"
+    }
+   ]
+  },
+  {
+   "id": "pizarra",
+   "w": "la pizarra",
+   "pos": "noun",
+   "level": "A1",
+   "en": "blackboard, whiteboard",
+   "s": [
+    {
+     "es": "Escribe tu nombre en la pizarra.",
+     "en": "Write your name on the board.",
+     "key": "pizarra"
+    },
+    {
+     "es": "Hay un gato dibujado en la pizarra.",
+     "en": "There is a cat drawn on the board.",
+     "key": "pizarra"
+    }
+   ]
+  },
+  {
+   "id": "boligrafo",
+   "w": "el bolígrafo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "pen",
+   "s": [
+    {
+     "es": "Firmo con un bolígrafo azul.",
+     "en": "I sign with a blue pen.",
+     "key": "bolígrafo"
+    },
+    {
+     "es": "¿Me prestas un bolígrafo?",
+     "en": "Can you lend me a pen?",
+     "key": "bolígrafo"
+    }
+   ]
+  },
+  {
+   "id": "goma",
+   "w": "la goma",
+   "pos": "noun",
+   "level": "A1",
+   "en": "eraser, rubber",
+   "s": [
+    {
+     "es": "Mi goma es rosa y pequeña.",
+     "en": "My eraser is pink and small.",
+     "key": "goma"
+    },
+    {
+     "es": "La goma está debajo de la mesa.",
+     "en": "The eraser is under the table.",
+     "key": "goma"
+    }
+   ]
+  },
+  {
+   "id": "regla",
+   "w": "la regla",
+   "pos": "noun",
+   "level": "A1",
+   "en": "ruler",
+   "s": [
+    {
+     "es": "Dibujo una línea recta con la regla.",
+     "en": "I draw a straight line with the ruler.",
+     "key": "regla"
+    },
+    {
+     "es": "Mi regla mide treinta centímetros.",
+     "en": "My ruler is thirty centimetres long.",
+     "key": "regla"
+    }
+   ]
+  },
+  {
+   "id": "deberes",
+   "w": "los deberes",
+   "pos": "noun",
+   "level": "A1",
+   "en": "homework",
+   "s": [
+    {
+     "es": "Hago los deberes después de cenar.",
+     "en": "I do my homework after dinner.",
+     "key": "deberes"
+    },
+    {
+     "es": "¡Mi perro se come mis deberes!",
+     "en": "My dog is eating my homework!",
+     "key": "deberes"
+    }
+   ]
+  },
+  {
+   "id": "universidad",
+   "w": "la universidad",
+   "pos": "noun",
+   "level": "A2",
+   "en": "university",
+   "s": [
+    {
+     "es": "Mi hermano estudia en la universidad.",
+     "en": "My brother studies at university.",
+     "key": "universidad"
+    },
+    {
+     "es": "Este año termino la universidad.",
+     "en": "This year I finish university.",
+     "key": "universidad"
+    }
+   ]
+  },
+  {
+   "id": "companero",
+   "w": "el compañero",
+   "pos": "noun",
+   "level": "A2",
+   "en": "classmate, colleague, flatmate",
+   "s": [
+    {
+     "es": "Mi compañero de piso cocina muy bien.",
+     "en": "My flatmate cooks very well.",
+     "key": "compañero"
+    },
+    {
+     "es": "Mis compañeros de trabajo son simpáticos.",
+     "en": "My colleagues are friendly.",
+     "key": "compañeros"
+    }
+   ]
+  },
+  {
+   "id": "sueldo",
+   "w": "el sueldo",
+   "pos": "noun",
+   "level": "A2",
+   "en": "salary, wages",
+   "s": [
+    {
+     "es": "Recibo mi sueldo el día uno.",
+     "en": "I get my salary on the first.",
+     "key": "sueldo"
+    },
+    {
+     "es": "Quiero un sueldo más alto.",
+     "en": "I want a higher salary.",
+     "key": "sueldo"
+    }
+   ]
+  },
+  {
+   "id": "bombero",
+   "w": "el bombero",
+   "pos": "noun",
+   "level": "A2",
+   "en": "firefighter",
+   "s": [
+    {
+     "es": "El bombero apaga el fuego.",
+     "en": "The firefighter puts out the fire.",
+     "key": "bombero"
+    },
+    {
+     "es": "Los bomberos llegan en un camión rojo.",
+     "en": "The firefighters arrive in a red truck.",
+     "key": "bomberos"
+    }
+   ]
+  },
+  {
+   "id": "aprender",
+   "w": "aprender",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to learn",
+   "s": [
+    {
+     "es": "Los niños aprenden a leer.",
+     "en": "The children are learning to read.",
+     "key": "aprenden"
+    },
+    {
+     "es": "Quiero aprender a tocar la guitarra.",
+     "en": "I want to learn to play the guitar.",
+     "key": "aprender"
+    }
+   ]
+  },
+  {
+   "id": "estudiar",
+   "w": "estudiar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to study",
+   "s": [
+    {
+     "es": "Estudio en mi habitación.",
+     "en": "I study in my bedroom.",
+     "key": "Estudio"
+    },
+    {
+     "es": "Mi abuelo estudia inglés.",
+     "en": "My grandfather studies English.",
+     "key": "estudia"
+    }
+   ]
+  },
+  {
+   "id": "ensenar",
+   "w": "enseñar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to teach; to show",
+   "s": [
+    {
+     "es": "Mi madre me enseña a hacer galletas.",
+     "en": "My mother teaches me to make cookies.",
+     "key": "enseña"
+    },
+    {
+     "es": "Ella enseña matemáticas.",
+     "en": "She teaches maths.",
+     "key": "enseña"
+    }
+   ]
+  },
+  {
+   "id": "trabajar",
+   "w": "trabajar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to work",
+   "s": [
+    {
+     "es": "Mi padre trabaja en el campo.",
+     "en": "My father works in the fields.",
+     "key": "trabaja"
+    },
+    {
+     "es": "Ella trabaja en casa.",
+     "en": "She works from home.",
+     "key": "trabaja"
+    }
+   ]
+  },
+  {
+   "id": "ganar",
+   "w": "ganar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to earn; to win",
+   "s": [
+    {
+     "es": "Mi tío gana mucho dinero.",
+     "en": "My uncle earns a lot of money.",
+     "key": "gana"
+    },
+    {
+     "es": "Ella gana dinero con su limonada.",
+     "en": "She earns money with her lemonade.",
+     "key": "gana"
+    }
+   ]
+  },
+  {
+   "id": "aprobar",
+   "w": "aprobar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to pass (an exam)",
+   "s": [
+    {
+     "es": "¡He aprobado el examen!",
+     "en": "I have passed the exam!",
+     "key": "aprobado"
+    },
+    {
+     "es": "Mi hermana aprueba el examen de conducir.",
+     "en": "My sister passes her driving test.",
+     "key": "aprueba"
+    }
+   ]
+  },
+  {
+   "id": "suspender",
+   "w": "suspender",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to fail (an exam)",
+   "s": [
+    {
+     "es": "Suspendí el examen de historia.",
+     "en": "I failed the history exam.",
+     "key": "Suspendí"
+    },
+    {
+     "es": "Si no estudias, vas a suspender.",
+     "en": "If you don't study, you're going to fail.",
+     "key": "suspender"
+    }
+   ]
+  },
+  {
+   "id": "practicar",
+   "w": "practicar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to practise",
+   "s": [
+    {
+     "es": "Practico el piano cada día.",
+     "en": "I practise the piano every day.",
+     "key": "Practico"
+    },
+    {
+     "es": "El equipo practica en el campo.",
+     "en": "The team practises on the field.",
+     "key": "practica"
+    }
+   ]
+  },
+  {
+   "id": "repetir",
+   "w": "repetir",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to repeat",
+   "s": [
+    {
+     "es": "Los niños repiten las vocales.",
+     "en": "The children repeat the vowels.",
+     "key": "repiten"
+    },
+    {
+     "es": "El loro repite todo.",
+     "en": "The parrot repeats everything.",
+     "key": "repite"
+    }
+   ]
+  },
+  {
+   "id": "borrar",
+   "w": "borrar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to erase, to rub out",
+   "s": [
+    {
+     "es": "La profesora borra la pizarra.",
+     "en": "The teacher wipes the board.",
+     "key": "borra"
+    },
+    {
+     "es": "Borro el error con la goma.",
+     "en": "I rub out the mistake with the eraser.",
+     "key": "Borro"
+    }
+   ]
+  },
+  {
+   "id": "corregir",
+   "w": "corregir",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to correct, to mark",
+   "s": [
+    {
+     "es": "La profesora corrige los exámenes.",
+     "en": "The teacher marks the exams.",
+     "key": "corrige"
+    },
+    {
+     "es": "El jefe corrige mi informe.",
+     "en": "The boss corrects my report.",
+     "key": "corrige"
+    }
+   ]
+  },
+  {
+   "id": "facil",
+   "w": "fácil",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "easy",
+   "s": [
+    {
+     "es": "Este puzzle es fácil.",
+     "en": "This puzzle is easy.",
+     "key": "fácil"
+    },
+    {
+     "es": "El examen es muy fácil.",
+     "en": "The exam is very easy.",
+     "key": "fácil"
+    }
+   ]
+  },
+  {
+   "id": "dificil",
+   "w": "difícil",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "difficult, hard",
+   "s": [
+    {
+     "es": "Este puzzle es difícil.",
+     "en": "This puzzle is difficult.",
+     "key": "difícil"
+    },
+    {
+     "es": "Este problema es muy difícil.",
+     "en": "This problem is very difficult.",
+     "key": "difícil"
+    }
+   ]
+  },
+  {
+   "id": "inteligente",
+   "w": "inteligente",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "intelligent, clever",
+   "s": [
+    {
+     "es": "La niña es muy inteligente.",
+     "en": "The girl is very clever.",
+     "key": "inteligente"
+    },
+    {
+     "es": "Mi perro es muy inteligente.",
+     "en": "My dog is very clever.",
+     "key": "inteligente"
+    }
+   ]
+  },
+  {
+   "id": "trabajador",
+   "w": "trabajador",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "hard-working",
+   "s": [
+    {
+     "es": "Mi vecino es muy trabajador.",
+     "en": "My neighbour is very hard-working.",
+     "key": "trabajador"
+    },
+    {
+     "es": "Las abejas son muy trabajadoras.",
+     "en": "Bees are very hard-working.",
+     "key": "trabajadoras"
+    }
+   ]
+  },
+  {
+   "id": "importante",
+   "w": "importante",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "important",
+   "s": [
+    {
+     "es": "Mañana tengo un examen importante.",
+     "en": "Tomorrow I have an important exam.",
+     "key": "importante"
+    },
+    {
+     "es": "Es importante beber agua.",
+     "en": "It is important to drink water.",
+     "key": "importante"
+    }
+   ]
+  },
+  {
+   "id": "mal",
+   "w": "mal",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "badly",
+   "s": [
+    {
+     "es": "Luis escribe muy mal.",
+     "en": "Luis writes very badly.",
+     "key": "mal"
+    },
+    {
+     "es": "El ordenador funciona mal.",
+     "en": "The computer works badly.",
+     "key": "mal"
+    }
+   ]
+  },
+  {
+   "id": "silencio",
+   "w": "¡silencio!",
+   "pos": "interjection",
+   "level": "A1",
+   "en": "quiet! silence!",
+   "s": [
+    {
+     "es": "¡Silencio, por favor!",
+     "en": "Quiet, please!",
+     "key": "¡Silencio"
+    },
+    {
+     "es": "¡Silencio! El bebé duerme.",
+     "en": "Quiet! The baby is sleeping.",
+     "key": "¡Silencio!"
+    }
+   ]
+  },
+  {
+   "id": "presente",
+   "w": "¡presente!",
+   "pos": "interjection",
+   "level": "A2",
+   "en": "here! present! (at roll call)",
+   "s": [
+    {
+     "es": "—¿Luis? —¡Presente!",
+     "en": "\"Luis?\" \"Here!\"",
+     "key": "¡Presente!"
+    },
+    {
+     "es": "En el campamento, Leo grita: «¡Presente!»",
+     "en": "At camp, Leo shouts: \"Here!\"",
+     "key": "¡Presente!"
+    }
+   ]
+  },
+  {
+   "id": "levantar_la_mano",
+   "w": "levantar la mano",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "to raise your hand",
+   "s": [
+    {
+     "es": "Levanto la mano para hablar.",
+     "en": "I raise my hand to speak.",
+     "key": "Levanto la mano"
+    },
+    {
+     "es": "¿Quién quiere pastel? Todos levantan la mano.",
+     "en": "Who wants cake? Everyone raises their hand.",
+     "key": "levantan la mano"
+    }
+   ]
+  },
+  {
+   "id": "tomar_apuntes",
+   "w": "tomar apuntes",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "to take notes",
+   "s": [
+    {
+     "es": "Tomo apuntes en clase.",
+     "en": "I take notes in class.",
+     "key": "Tomo apuntes"
+    },
+    {
+     "es": "Ella toma apuntes durante la llamada.",
+     "en": "She takes notes during the call.",
+     "key": "toma apuntes"
+    }
+   ]
+  },
+  {
+   "id": "sacar_buena_nota",
+   "w": "sacar buena nota",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "to get a good grade",
+   "s": [
+    {
+     "es": "Siempre saco buenas notas.",
+     "en": "I always get good grades.",
+     "key": "saco buenas notas"
+    },
+    {
+     "es": "Luis saca buena nota en inglés.",
+     "en": "Luis gets a good grade in English.",
+     "key": "saca buena nota"
+    }
+   ]
+  },
+  {
+   "id": "muy_bien",
+   "w": "¡muy bien!",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "very good! well done!",
+   "s": [
+    {
+     "es": "¡Muy bien, Ana!",
+     "en": "Well done, Ana!",
+     "key": "¡Muy bien"
+    },
+    {
+     "es": "¡Muy bien! ¡Qué gol!",
+     "en": "Well done! What a goal!",
+     "key": "¡Muy bien!"
+    }
+   ]
+  }
+ ]
+}
