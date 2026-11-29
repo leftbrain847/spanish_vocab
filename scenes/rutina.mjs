@@ -255,12 +255,12 @@ export default {
   ducharse_1: S((k, h) => ({
     bg: h.bath({ sx: 220, sy: 80 }) + h.towel(226, 120, 44, 70, k.PAL.gold),
     subj: h.showerHead(110) + h.water(110, 76, 226, 7) + h.tray(40, 150) + k.person({ x: 116, y: 230, s: 1, top: k.PAL.skin[1], bottom: k.PAL.skin[1], shoes: k.PAL.skin[1], skin: SK(k)[1], arms: ["head", "head"], mood: "laugh", hair: "short", hc: k.PAL.hair.black })
-      + h.bubbles([[96, 92, 7], [120, 84, 6], [140, 96, 5]]) + h.curtain(180, 20, 226, k.PAL.teal),
+      + h.bubbles([[96, 92, 7], [120, 84, 6], [140, 96, 5]]) + k.R(66, 152, 102, 80, "#d9ecf6", 6) + k.D(`<path d="M80,166 l20,-10 M84,190 l40,-20 M110,212 l40,-20" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`) + h.curtain(180, 20, 226, k.PAL.teal),
   })),
   ducharse_2: S((k, h) => ({
     bg: h.bath({ wall: k.PAL.wallGreen, sx: 210, sy: 76 }) + k.R(206, 190, 70, 46, k.PAL.blue, 6) + h.ballFoot(262, 176, 16) + k.E(220, 236, 14, 5, k.PAL.ink) + k.E(246, 236, 14, 5, k.PAL.ink),
     subj: h.showerHead(84) + h.water(84, 76, 226, 7) + h.tray(20, 140) + k.person({ x: 90, y: 230, s: 1, top: k.PAL.skin[2], bottom: k.PAL.skin[2], shoes: k.PAL.skin[2], skin: SK(k)[2], arms: ["up", "head"], mood: "happy", hair: "short", hc: k.PAL.hair.brown })
-      + h.bubbles([[74, 92, 7], [96, 84, 6], [112, 96, 5]]) + h.curtain(146, 20, 226, k.PAL.purple),
+      + h.bubbles([[74, 92, 7], [96, 84, 6], [112, 96, 5]]) + k.R(40, 152, 102, 80, "#d9ecf6", 6) + k.D(`<path d="M54,166 l20,-10 M58,190 l40,-20 M84,212 l40,-20" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`) + h.curtain(146, 20, 226, k.PAL.purple),
   })),
   lavarse_1: S((k, h) => ({
     bg: h.bath() + h.mirror(206, 40, 66, 80) + h.towel(40, 110, 40, 60, k.PAL.teal),
@@ -543,42 +543,6 @@ export default {
     subj: h.picnic(150, 250, 240) + k.person({ x: 90, y: 232, legs: "sit", top: k.PAL.blue2, arms: ["down", "front"], mood: "eat", hair: "short", hc: k.PAL.hair.black, skin: SK(k)[3] }) + h.sandwich(128, 158, 1)
       + k.person({ x: 210, y: 232, legs: "sit", top: k.PAL.gold, arms: ["front", "down"], mood: "laugh", hair: "pony", hc: k.PAL.hair.red }) + k.food.apple(170, 158, .4) + h.basket(150, 236),
   })),
-  cenar_1: S((k, h) => ({
-    bg: k.bg.room({ wall: k.PAL.wall2, window: false }) + h.moonView(206, 36) + k.frame(30, 40) + `<path d="M150,0 V60" stroke="${k.PAL.dark}" stroke-width="2"/>` + `<path d="M130,74 h40 l-8,-14 h-24Z" fill="${k.PAL.gold}"/><circle cx="150" cy="120" r="70" fill="#fff3b0" opacity=".25"/>`,
-    subj: k.person({ x: 60, y: 236, legs: "sit", top: k.PAL.blue2, arms: ["hold", "hold"], mood: "happy", hair: "short", hc: k.PAL.hair.brown, beard: true })
-      + k.person({ x: 150, y: 236, age: "kid", legs: "sit", top: k.PAL.gold, arms: ["hold", "hold"], mood: "eat", hair: "kid", hc: k.PAL.hair.brown })
-      + k.person({ x: 240, y: 236, legs: "sit", top: k.PAL.red, arms: ["hold", "hold"], mood: "laugh", hair: "long", hc: k.PAL.hair.black })
-      + h.table(14, 186, 272) + h.plate(60, 186, 56) + h.plate(150, 186, 56) + h.plate(240, 186, 56) + k.food.bread(106, 186, .45) + h.glass(196, 186, .45),
-  })),
-  cenar_2: S((k, h) => ({
-    bg: h.restaurantBg(),
-    subj: k.person({ x: 80, y: 236, legs: "sit", top: k.PAL.navy, arms: ["hold", "hold"], mood: "laugh", hair: "short", hc: k.PAL.hair.black, skin: SK(k)[2] })
-      + k.person({ x: 220, y: 236, legs: "sit", top: k.PAL.redD, dress: true, arms: ["hold", "hold"], mood: "happy", hair: "long", hc: k.PAL.hair.brown })
-      + k.R(40, 184, 220, 16, k.PAL.white, 4) + k.P("M44,200 h212 l-6,36 h-200Z", k.PAL.white) + k.R(140, 200, 20, 36, k.PAL.wood, 2)
-      + h.plate(90, 184, 56) + h.plate(210, 184, 56) + h.candle(150, 184) + h.wine(122, 184) + h.wine(178, 184),
-  })),
-  empezar_1: S((k, h) => ({
-    bg: k.bg.classroom(),
-    subj: h.clk(110, 82, 40, 9, 0) + k.person({ x: 230, y: 236, top: k.PAL.teal, arms: ["wave", "down"], mood: "laugh", hair: "short", hc: k.PAL.hair.gray, glasses: true, beard: true })
-      + k.person({ x: 70, y: 262, age: "kid", face: "back", top: k.PAL.red, hair: "kid", hc: k.PAL.hair.brown }) + k.person({ x: 150, y: 262, age: "kid", face: "back", top: k.PAL.purple, hair: "long", hc: k.PAL.hair.black })
-      + k.R(20, 238, 190, 10, k.PAL.woodL, 3),
-  })),
-  empezar_2: S((k, h) => ({
-    bg: k.bg.outdoor() + `<rect x="0" y="214" width="300" height="40" fill="${k.PAL.red}" opacity=".8"/><path d="M0,234 H300" stroke="#fff" stroke-width="2" opacity=".8"/>`,
-    subj: k.L("M10,250 H290", k.PAL.white, 6) + k.person({ x: 60, y: 246, legs: "run", top: k.PAL.blue2, bottom: k.PAL.navy, arms: ["out", "out"], mood: "laugh", hair: "short", hc: k.PAL.hair.black, skin: SK(k)[3] })
-      + k.person({ x: 160, y: 246, legs: "run", top: k.PAL.gold, bottom: k.PAL.navy, arms: ["out", "out"], mood: "happy", hair: "pony", hc: k.PAL.hair.red })
-      + h.flagStart(258, 250) + h.motion(30, 150, 1),
-  })),
-  terminar_1: S((k, h) => ({
-    bg: h.office() + h.clk(150, 56, 22, 5, 0),
-    subj: k.chair(73, 236, k.PAL.grayD) + k.person({ x: 100, y: 236, legs: "sit", top: k.PAL.purple, arms: ["up", "up"], mood: "laugh", hair: "bun", hc: k.PAL.hair.brown, skin: SK(k)[2] })
-      + h.desk(30, 176, 250) + k.P("M170,176 h76 l-6,-8 h-64Z", k.PAL.gray) + k.R(168, 176, 80, 4, k.PAL.grayD, 1) + k.book(256, 176, 16, 30, k.PAL.teal),
-  })),
-  terminar_2: S((k, h) => ({
-    bg: k.bg.kitchen(),
-    subj: k.person({ x: 170, y: 236, age: "kid", s: 1.2, legs: "sit", top: k.PAL.red2, arms: ["down", "up"], mood: "laugh", hair: "kid", hc: k.PAL.hair.blond }) + h.table(30, 186, 240)
-      + h.bowl(90, 186, k.PAL.blue2, k.PAL.white, 1.3) + h.spoon(130, 186, 30) + h.glass(240, 186, .6),
-  })),
   cepillarse_los_dientes_1: S((k, h) => ({
     bg: h.bath() + h.mirror(206, 40, 66, 80) + h.towel(40, 110, 40, 60, k.PAL.teal),
     subj: k.person({ x: 140, y: 236, s: 1.05, top: k.PAL.blue2, arms: ["down", "mouth"], mood: "laugh", hair: "short", hc: k.PAL.hair.black, skin: SK(k)[3] })
@@ -598,23 +562,6 @@ export default {
     subj: k.person({ x: 110, y: 236, top: k.PAL.gold, arms: ["down", "out"], mood: "happy", hair: "short", hc: k.PAL.hair.gray, glasses: true }) + h.wateringCan(170, 154, k.PAL.teal, true)
       + k.R(190, 192, 100, 10, k.PAL.woodL, 3) + h.potPlant(212, 192, false, .8) + h.potPlant(264, 192, false, .8) + k.R(200, 202, 8, 34, k.PAL.wood, 2) + k.R(272, 202, 8, 34, k.PAL.wood, 2),
   })),
-  despertador_1: S((k, h) => ({
-    bg: h.bedroom({ dawn: true }) + h.dim(.12),
-    subj: h.lieBed(10, 236, 150, k.PAL.purple, { hair: "short", hc: k.PAL.hair.brown, mood: "sleep" }) + h.nightstand(214, 236, 64, 70) + h.alarm(214, 160, 1.45, k.PAL.red2, 6, 0, true),
-  })),
-  despertador_2: S((k, h) => ({
-    bg: h.bedroom({ dawn: true }) + h.dim(.12),
-    subj: h.lieBed(20, 236, 190, k.PAL.teal, { hair: "short", hc: k.PAL.hair.black, mood: "sleep", must: true, skin: k.PAL.skin[2] }) + h.zz(76, 112, 1) + h.nightstand(256, 236, 44, 54) + h.alarm(256, 176, .85, k.PAL.gold, 7, 0, true),
-  })),
-  ducha_1: S((k, h) => ({
-    bg: h.bath({ sx: 216, sy: 70 }) + h.towel(226, 130, 44, 70, k.PAL.red),
-    subj: h.showerHead(110) + h.water(110, 76, 220, 7) + h.tray(20, 200) + k.R(20, 30, 200, 6, k.PAL.grayD, 2) + k.R(20, 30, 6, 202, k.PAL.grayD, 2) + k.R(214, 30, 6, 202, k.PAL.grayD, 2)
-      + k.D(`<rect x="26" y="36" width="188" height="190" fill="#ffffff" opacity=".22"/><path d="M40,60 l30,-20 M40,90 l60,-50 M180,200 l26,-20" stroke="#fff" stroke-width="4" opacity=".7"/>`) + k.R(60, 120, 20, 6, k.PAL.grayD, 1) + k.R(62, 100, 10, 20, k.PAL.teal, 3),
-  })),
-  ducha_2: S((k, h) => ({
-    bg: k.bg.beach() + h.umbrella(250, 232, k.PAL.red2),
-    subj: h.beachShower(170, 236) + h.water(104, 60, 214, 6, .9) + k.person({ x: 110, y: 230, top: k.PAL.blue2, bottom: k.PAL.blue2, shoes: k.PAL.skin[1], skin: SK(k)[1], arms: ["up", "up"], mood: "laugh", hair: "pony", hc: k.PAL.hair.blond, dress: false }),
-  })),
   jabon_1: S((k, h) => ({
     bg: h.bath() + h.mirror(116, 20, 70, 70) + h.towel(230, 120, 40, 60, k.PAL.gold),
     subj: h.sink(150, 236, false, 0) + k.E(110, 124, 26, 6, k.PAL.grayL) + h.soap(110, 124, k.PAL.rose, true) + h.brushCup(196, 126),
@@ -623,16 +570,6 @@ export default {
     bg: h.bath({ shelf: true }),
     subj: k.person({ x: 230, y: 236, top: k.PAL.orange, arms: ["out", "down"], mood: "laugh", hair: "short", hc: k.PAL.hair.brown, skin: SK(k)[2] }) + k.dog(120, 196, .9, k.PAL.gold, k.PAL.brown) + h.bathtub(30, 236, 180)
       + h.bubbles([[60, 160, 12], [86, 152, 10], [150, 156, 12], [176, 162, 10], [120, 92, 8], [136, 78, 6], [104, 70, 5]]) + h.soap(178, 168, k.PAL.rose, false),
-  })),
-  toalla_1: S((k, h) => ({
-    bg: h.bath() + h.sink(60, 236, false, 30) + k.L("M206,96 h70", k.PAL.grayD, 6),
-    subj: k.person({ x: 170, y: 236, s: 1.05, top: k.PAL.blue2, arms: ["hold", "hold"], mood: "happy", hair: "long", hc: k.PAL.hair.black, skin: SK(k)[2] })
-      + k.R(136, 132, 68, 50, k.PAL.red, 6) + k.line("M140,170 h60 M140,176 h60", "#ffffffaa", 3) + k.C(146, 150, 7, SK(k)[2]) + k.C(194, 150, 7, SK(k)[2]) + h.drops([[130, 190], [210, 186], [150, 200]]),
-  })),
-  toalla_2: S((k, h) => ({
-    bg: k.bg.beach() + h.umbrella(60, 232, k.PAL.teal),
-    subj: h.beachTowel(190, 244, k.PAL.gold, k.PAL.red) + k.person({ x: 130, y: 236, top: k.PAL.red2, bottom: k.PAL.navy, shoes: k.PAL.skin[2], skin: SK(k)[2], arms: ["down", "front"], mood: "laugh", hair: "short", hc: k.PAL.hair.black, hat: "sun" })
-      + k.R(150, 140, 40, 18, k.PAL.blue2, 8) + k.line("M156,140 v18 M176,140 v18", "#fff", 3),
   })),
   cepillo_de_dientes_1: S((k, h) => ({
     bg: h.bath() + h.towel(230, 120, 40, 60, k.PAL.teal),
@@ -658,15 +595,6 @@ export default {
     bg: k.bg.classroom(),
     subj: k.person({ x: 150, y: 236, age: "kid", s: 1.2, legs: "sit", top: k.PAL.pink, arms: ["hold", "hold"], mood: "sleep", hair: "long", hc: k.PAL.hair.brown }) + h.schoolDesk(80, 236, 140) + h.openBook(130, 162, 50, k.PAL.blue) + h.zz(184, 96, 1),
   })),
-  mojado_1: S((k, h) => ({
-    bg: h.bath() + h.showerHead(-10) + h.tray(0, 70) + h.towel(230, 110, 40, 60, k.PAL.teal),
-    subj: k.person({ x: 150, y: 236, s: 1.1, top: k.PAL.purple, arms: ["head", "down"], mood: "wow", hair: "long", hc: k.PAL.hair.brown, skin: SK(k)[1] }) + k.R(118, 128, 64, 14, k.PAL.gold, 7)
-      + h.drops([[116, 120, 1.3], [184, 120, 1.3], [110, 146, 1.2], [190, 146, 1.2], [124, 96], [176, 96], [150, 72]]),
-  })),
-  mojado_2: S((k, h) => ({
-    bg: h.cloudy() + h.rain() + h.puddle(150, 250, 180),
-    subj: k.dog(150, 236, 1.2, k.PAL.brown, k.PAL.brownD) + h.drops([[100, 140, 1.4], [200, 140, 1.4], [112, 190, 1.2], [188, 190, 1.2], [150, 88, 1.2], [126, 70], [174, 70]]),
-  })),
   normalmente_1: S((k, h) => ({
     bg: k.bg.street(),
     subj: h.bike(170, 250, k.PAL.teal, 1.3) + k.person({ x: 76, y: 250, top: k.PAL.orange, bottom: k.PAL.navy, arms: ["down", "out"], mood: "laugh", hair: "short", hc: k.PAL.hair.brown, skin: SK(k)[2] })
@@ -675,25 +603,6 @@ export default {
   normalmente_2: S((k, h) => ({
     bg: k.bg.room({ wall: k.PAL.wall2, window: false }) + h.moonView(206, 36) + h.clk(150, 60, 24, 9, 0),
     subj: k.person({ x: 150, y: 236, legs: "sit", top: k.PAL.blue, arms: ["hold", "hold"], mood: "eat", hair: "pony", hc: k.PAL.hair.black, skin: SK(k)[3] }) + h.table(40, 186, 220) + h.plate(150, 186, 70) + k.food.egg(150, 180, .5) + h.glass(214, 186, .5) + h.candle(90, 186),
-  })),
-  ya_1: S((k, h) => ({
-    bg: k.bg.street(),
-    subj: h.busStop(290, 250) + h.bus(118, 250, k.PAL.red2, [null, { hair: "short", hc: k.PAL.hair.brown }, null, null], { door: "#4a3a33" })
-      + k.person({ x: 262, y: 262, s: .85, top: k.PAL.gold, arms: ["point", "down"], mood: "laugh", hair: "long", hc: k.PAL.hair.blond }),
-  })),
-  ya_2: S((k, h) => ({
-    bg: k.bg.kitchen(),
-    subj: h.counter(20, 160, 168) + h.stove(90, 168) + h.pot(90, 164, k.PAL.red2, true) + k.person({ x: 222, y: 236, top: k.PAL.teal, arms: ["wave", "hip"], mood: "laugh", hair: "short", hc: k.PAL.hair.black, beard: true, skin: SK(k)[3] }) + k.R(200, 150, 44, 64, k.PAL.white, 8),
-  })),
-  mientras_1: S((k, h) => ({
-    bg: h.bath({ sx: 220, sy: 80 }) + h.towel(226, 130, 44, 70, k.PAL.purple),
-    subj: h.showerHead(80) + h.water(80, 76, 226, 6) + h.tray(10, 150) + k.person({ x: 86, y: 230, top: k.PAL.skin[0], bottom: k.PAL.skin[0], shoes: k.PAL.skin[0], arms: ["out", "head"], mood: "laugh", hair: "bun", hc: k.PAL.hair.red })
-      + h.notes([[160, 120], [184, 92, .9], [204, 124, .8], [176, 150, .7]], k.PAL.purple) + h.bubbles([[70, 82, 6], [94, 76, 5]]),
-  })),
-  mientras_2: S((k, h) => ({
-    bg: k.bg.kitchen(),
-    subj: k.person({ x: 100, y: 236, top: k.PAL.red, arms: ["down", "out"], mood: "laugh", hair: "long", hc: k.PAL.hair.brown }) + h.counter(10, 280, 168) + h.stove(160, 168) + h.pot(160, 164, k.PAL.blue2, true) + h.spoon(150, 140, 20)
-      + h.radio(246, 160, k.PAL.red2) + h.notes([[222, 92], [250, 70, .9], [272, 96, .8]], k.PAL.navy),
   })),
   se_1: S((k, h) => ({
     bg: h.bedroom({ wx: 30 }),
@@ -713,14 +622,5 @@ export default {
     bg: k.bg.park(),
     subj: k.person({ x: 70, y: 236, age: "kid", s: 1.1, legs: "walk", top: k.PAL.orange, bottom: k.PAL.blue, arms: ["down", "point"], mood: "laugh", hair: "kid", hc: k.PAL.hair.red })
       + k.person({ x: 176, y: 236, top: k.PAL.blue2, legs: "walk", arms: ["down", "front"], mood: "laugh", hair: "pony", hc: k.PAL.hair.black, skin: SK(k)[3] }) + k.dog(254, 236, .75, k.PAL.tan, k.PAL.brown) + h.leash([216, 156], [240, 190]) + k.R(236, 186, 36, 6, k.PAL.red2, 3),
-  })),
-  a_que_hora_1: S((k, h) => ({
-    bg: k.bg.classroom(),
-    subj: h.clk(110, 82, 36, 9, 0) + k.person({ x: 220, y: 236, age: "kid", s: 1.2, top: k.PAL.blue2, arms: ["point", "down"], mood: "wow", hair: "pony", hc: k.PAL.hair.brown, skin: SK(k)[1] }) + h.qmark(264, 96, 46) + h.backpack(266, 236, k.PAL.red2),
-  })),
-  a_que_hora_2: S((k, h) => ({
-    bg: `<rect width="300" height="300" fill="${k.PAL.wall3}"/><rect y="236" width="300" height="64" fill="${k.PAL.grayD}"/><rect y="214" width="300" height="22" fill="${k.PAL.gold}" opacity=".8"/>`,
-    subj: h.trainBoard(16, 30, ["MADRID  ?", "SEVILLA  ?"]) + h.train(-70, 222, k.PAL.red2) + k.person({ x: 230, y: 236, s: 1.05, top: k.PAL.purple, arms: ["point", "down"], mood: "wow", hair: "short", hc: k.PAL.hair.brown, glasses: true }) + h.qmark(270, 90, 46)
-      + k.R(160, 186, 40, 50, k.PAL.blue, 6) + k.L("M172,186 v-14 h16 v14", k.PAL.dark, 3),
   })),
 };

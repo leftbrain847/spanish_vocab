@@ -540,18 +540,6 @@ export default {
       + k.person({ x: 178, y: 252, s: .8, age: "kid", top: P.teal, hair: "kid", hc: P.hair.red, arms: ["down", "down"] }) + k.line("M236,144 l-12,-8 M236,156 h-14 M236,168 l-12,8", P.gold, 3),
   }),
   // ¡vamos!: mum at the door calls the kid, it's late
-  vamos_1: (k) => ({
-    bg: roomBg(k, { wall: P.wall2 }) + k.clock(150, 62, 26),
-    subj: k.door(206, 236, 74, 150, P.woodL, .4) + k.person({ x: 226, y: 236, hair: "long", hc: P.hair.black, top: P.red2, bottom: P.navy, skin: P.skin[2], arms: ["wave", "point"].reverse(), mood: "wow" })
-      + runner(k, { x: 96, y: 256, age: "kid", top: P.gold, bottom: P.blue, hair: "kid", hc: P.hair.black, skin: P.skin[2] }) + speed(k, 38, 180, 1),
-  }),
-  // ¡vamos!: fans cheer for the team
-  vamos_2: (k) => ({
-    bg: fieldBg(k),
-    subj: goal(k, 100, 250, 120, 80) + k.ball(182, 236, 12, P.white) + k.person({ x: 60, y: 300, top: P.red2, bottom: P.navy, hair: "short", hc: P.hair.brown, arms: ["up", "up"], mood: "laugh" })
-      + k.person({ x: 240, y: 300, top: P.red2, bottom: P.navy, hair: "long", hc: P.hair.blond, arms: ["up", "wave"], mood: "laugh" }),
-  }),
-  // ¡cuidado!: wet floor sign, a person stepping carefully
   dar_una_vuelta_1: (k) => ({
     bg: k.bg.outdoor(),
     subj: k.E(150, 250, 70, 18, CFG.water) + arrowPath(k, "M60,250 Q60,210 150,210 Q240,210 240,248", 240, 248, 240, 220, P.gold, 5)

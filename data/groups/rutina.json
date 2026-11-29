@@ -571,63 +571,6 @@
    ]
   },
   {
-   "id": "cenar",
-   "w": "cenar",
-   "pos": "verb",
-   "level": "A1",
-   "en": "to have dinner",
-   "s": [
-    {
-     "es": "Hoy cenamos en familia.",
-     "en": "Today we have dinner as a family.",
-     "key": "cenamos"
-    },
-    {
-     "es": "Esta noche cenamos en un restaurante.",
-     "en": "Tonight we have dinner at a restaurant.",
-     "key": "cenamos"
-    }
-   ]
-  },
-  {
-   "id": "empezar",
-   "w": "empezar",
-   "pos": "verb",
-   "level": "A1",
-   "en": "to start, to begin",
-   "s": [
-    {
-     "es": "La clase empieza a las nueve.",
-     "en": "The class starts at nine.",
-     "key": "empieza"
-    },
-    {
-     "es": "La carrera empieza ahora.",
-     "en": "The race starts now.",
-     "key": "empieza"
-    }
-   ]
-  },
-  {
-   "id": "terminar",
-   "w": "terminar",
-   "pos": "verb",
-   "level": "A1",
-   "en": "to finish",
-   "s": [
-    {
-     "es": "Termino el trabajo a las cinco.",
-     "en": "I finish work at five.",
-     "key": "Termino"
-    },
-    {
-     "es": "El niño termina la sopa.",
-     "en": "The boy finishes the soup.",
-     "key": "termina"
-    }
-   ]
-  },
-  {
    "id": "cepillarse_los_dientes",
    "w": "cepillarse los dientes",
    "pos": "phrase",
@@ -666,44 +609,6 @@
    ]
   },
   {
-   "id": "despertador",
-   "w": "el despertador",
-   "pos": "noun",
-   "level": "A2",
-   "en": "alarm clock",
-   "s": [
-    {
-     "es": "El despertador suena a las seis.",
-     "en": "The alarm clock rings at six.",
-     "key": "despertador"
-    },
-    {
-     "es": "El despertador no despierta a Juan.",
-     "en": "The alarm clock doesn't wake Juan up.",
-     "key": "despertador"
-    }
-   ]
-  },
-  {
-   "id": "ducha",
-   "w": "la ducha",
-   "pos": "noun",
-   "level": "A1",
-   "en": "shower",
-   "s": [
-    {
-     "es": "Mi baño tiene una ducha grande.",
-     "en": "My bathroom has a big shower.",
-     "key": "ducha"
-    },
-    {
-     "es": "Hay una ducha en la playa.",
-     "en": "There is a shower on the beach.",
-     "key": "ducha"
-    }
-   ]
-  },
-  {
    "id": "jabon",
    "w": "el jabón",
    "pos": "noun",
@@ -719,25 +624,6 @@
      "es": "Lavo al perro con jabón.",
      "en": "I wash the dog with soap.",
      "key": "jabón"
-    }
-   ]
-  },
-  {
-   "id": "toalla",
-   "w": "la toalla",
-   "pos": "noun",
-   "level": "A1",
-   "en": "towel",
-   "s": [
-    {
-     "es": "Me seco las manos con la toalla.",
-     "en": "I dry my hands with the towel.",
-     "key": "toalla"
-    },
-    {
-     "es": "Llevo una toalla a la playa.",
-     "en": "I take a towel to the beach.",
-     "key": "toalla"
     }
    ]
   },
@@ -799,25 +685,6 @@
    ]
   },
   {
-   "id": "mojado",
-   "w": "mojado",
-   "pos": "adjective",
-   "level": "A1",
-   "en": "wet",
-   "s": [
-    {
-     "es": "Mi pelo está mojado.",
-     "en": "My hair is wet.",
-     "key": "mojado"
-    },
-    {
-     "es": "El perro está mojado.",
-     "en": "The dog is wet.",
-     "key": "mojado"
-    }
-   ]
-  },
-  {
    "id": "normalmente",
    "w": "normalmente",
    "pos": "adverb",
@@ -833,44 +700,6 @@
      "es": "Normalmente ceno a las nueve.",
      "en": "I usually have dinner at nine.",
      "key": "Normalmente"
-    }
-   ]
-  },
-  {
-   "id": "ya",
-   "w": "ya",
-   "pos": "adverb",
-   "level": "A1",
-   "en": "already, now",
-   "s": [
-    {
-     "es": "El autobús ya está aquí.",
-     "en": "The bus is already here.",
-     "key": "ya"
-    },
-    {
-     "es": "La comida ya está lista.",
-     "en": "The food is ready now.",
-     "key": "ya"
-    }
-   ]
-  },
-  {
-   "id": "mientras",
-   "w": "mientras",
-   "pos": "conjunction",
-   "level": "A2",
-   "en": "while",
-   "s": [
-    {
-     "es": "Canto mientras me ducho.",
-     "en": "I sing while I shower.",
-     "key": "mientras"
-    },
-    {
-     "es": "Escucho la radio mientras cocino.",
-     "en": "I listen to the radio while I cook.",
-     "key": "mientras"
     }
    ]
   },
@@ -909,25 +738,6 @@
      "es": "¡Vamos todos al parque!",
      "en": "Let's all go to the park!",
      "key": "Vamos"
-    }
-   ]
-  },
-  {
-   "id": "a_que_hora",
-   "w": "¿a qué hora?",
-   "pos": "question",
-   "level": "A1",
-   "en": "at what time?",
-   "s": [
-    {
-     "es": "¿A qué hora empieza la clase?",
-     "en": "What time does the class start?",
-     "key": "A qué hora"
-    },
-    {
-     "es": "¿A qué hora sale el tren?",
-     "en": "What time does the train leave?",
-     "key": "A qué hora"
     }
    ]
   }
