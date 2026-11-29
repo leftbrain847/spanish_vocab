@@ -500,16 +500,6 @@ export default {
       + woodTable(k, 82, 136, 170) + glass(k, 110, 170, .8, k.PAL.blueL, .7) + glass(k, 190, 170, .8, k.PAL.blueL, .2) + k.P(`M176,108 h30 l-4,40 h-22Z`, k.PAL.cloud) + k.R(180,124,22,22,k.PAL.blueL,2) + k.L(`M206,112 q10,0 8,14`, k.PAL.cloud, 5) + k.line(`M178,110 q4,14 12,40`, k.PAL.blueL, 4),
   }),
   // ===== probar =====
-  probar_1: (k) => ({
-    bg: barBg(k, { counter: false }) + k.R(0, 160, 300, 4, k.PAL.woodL, 1),
-    subj: diner(k, { x: 62, top: k.PAL.pink, hair: "pony", hc: k.PAL.hair.brown, arms: ["down", "out"], mood: "happy" }) + diner(k, { x: 238, flip: true, top: k.PAL.blue2, hair: "short", hc: k.PAL.hair.black, skin: k.PAL.skin[3], arms: ["down", "down"], mood: "wow" })
-      + tbl(k, 94, 112) + dish(k, 130, 166, 56, "cake") + spoon(k, 132, 106, .7, 60) + k.P(`M150,116 l8,-2 l2,6 l-8,2Z`, k.PAL.brownD) + mug(k, 186, 166, .6, k.PAL.white, k.PAL.brownD),
-  }),
-  probar_2: (k) => ({
-    bg: k.bg.kitchen() + k.R(0, 176, 300, 60, k.PAL.grayL, 3),
-    subj: stove(k, 130, 160) + pot(k, 210, 172, .9, k.PAL.red2) + steam(k, 210, 124, 1) + chef(k, { x: 100, arms: ["down", "out"], mood: "eat" }) + k.L(`M162,142 L136,118`, k.PAL.woodL, 5) + k.E(132, 114, 9, 6, k.PAL.woodL, -40) + k.E(132, 114, 5, 3, k.PAL.red2, -40),
-  }),
-  // ===== recomendar =====
   recomendar_1: (k) => ({
     bg: restBg(k, { lamps: [260], board: false, window: false }),
     subj: k.R(26, 30, 150, 104, k.PAL.wood, 4) + k.R(32, 36, 138, 92, k.PAL.dark, 2) + paella(k, 100, 92, .9) + stars(k, 100, 114, 5, 6) + k.text(100, 56, "HOY", 12, k.PAL.paper)
@@ -532,17 +522,6 @@ export default {
       + k.R(200, 196, 50, 40, k.PAL.purple, 4) + k.R(221, 196, 8, 40, k.PAL.gold, 1) + k.E(216, 192, 10, 6, k.PAL.gold, -20) + k.E(234, 192, 10, 6, k.PAL.gold, 20),
   }),
   // ===== delicioso =====
-  delicioso_1: (k) => ({
-    bg: terraceBg(k) + umbrella(k, 150, 30, 160),
-    subj: diner(k, { x: 66, top: k.PAL.orange, hair: "short", hc: k.PAL.hair.black, arms: ["down", "front"], mood: "laugh" }) + diner(k, { x: 236, flip: true, top: k.PAL.teal, hair: "long", hc: k.PAL.hair.brown, arms: ["front", "down"], mood: "laugh" }) + tbl(k, 90, 120)
-      + paella(k, 150, 172, 1) + heart(k, 40, 70, 8) + heart(k, 92, 60, 6) + heart(k, 214, 62, 7) + heart(k, 262, 72, 6),
-  }),
-  delicioso_2: (k) => ({
-    bg: k.bg.kitchen(),
-    subj: woodTable(k, 92, 190, 170) + k.R(140, 160, 80, 6, k.PAL.white, 2) + k.R(176, 152, 8, 10, k.PAL.white) + cakeWhole(k, 180, 152, 1.15)
-      + k.person({ x: 60, y: FL, age: "kid", top: k.PAL.red, hair: "short", hc: k.PAL.hair.brown, arms: ["down", "up"], mood: "laugh" }) + heart(k, 92, 60, 8) + heart(k, 30, 72, 6) + dish(k, 252, 172, 50, "cake"),
-  }),
-  // ===== libre =====
   libre_1: (k) => ({
     bg: restBg(k, { lamps: [70, 230], board: false, window: true, wx: 210 }) + k.person({ x: 36, y: FL, s: .7, legs: "sit", top: k.PAL.red, hair: "long", hc: k.PAL.hair.black }) + k.person({ x: 104, y: FL, s: .7, legs: "sit", top: k.PAL.blue2, hair: "short" }) + tbl(k, 44, 52, 180),
     subj: emptyChair(k, 144, false) + emptyChair(k, 262, true) + tbl(k, 180, 70, 172) + napkinFold(k, 200, 172, 22) + napkinFold(k, 230, 172, 22, k.PAL.blue2)
@@ -577,17 +556,6 @@ export default {
       + k.person({ x: 214, y: FL, top: k.PAL.gold, hair: "long", hc: k.PAL.hair.black, arms: ["point", "down"], mood: "happy" }),
   }),
   // ===== ¡Buen provecho! =====
-  buen_provecho_1: (k) => ({
-    bg: restBg(k, { lamps: [150], window: true, wx: 210 }),
-    subj: waiter(k, { x: 150, s: .9, arms: ["out", "out"], mood: "laugh" }) + diner(k, { x: 46, s: .85, top: k.PAL.red, hair: "long", hc: k.PAL.hair.brown, arms: ["down", "front"] }) + diner(k, { x: 254, flip: true, s: .85, top: k.PAL.blue2, hair: "short", arms: ["front", "down"] })
-      + tbl(k, 70, 160, 172) + dish(k, 110, 174, 64, "pasta") + dish(k, 190, 174, 64, "steak"),
-  }),
-  buen_provecho_2: (k) => ({
-    bg: k.bg.living({ window: true }),
-    subj: k.person({ x: 150, y: FL, top: k.PAL.orange, hair: "bun", hc: k.PAL.hair.brown, arms: ["up", "up"], mood: "laugh" }) + diner(k, { x: 52, age: "kid", top: k.PAL.teal, hair: "short", arms: ["down", "front"], mood: "laugh" }) + diner(k, { x: 250, flip: true, top: k.PAL.blue, hair: "short", hc: k.PAL.hair.black, beard: true, arms: ["front", "down"], mood: "laugh" })
-      + woodTable(k, 76, 148, 170) + paella(k, 150, 182, .9) + glass(k, 96, 170, .6, k.PAL.redD, .5) + glass(k, 206, 170, .6, k.PAL.blueL, .6),
-  }),
-  // ===== para llevar =====
   para_llevar_1: (k) => ({
     bg: barBg(k, { cy: 186 }) + espresso(k, 238, 186),
     subj: k.person({ x: 76, y: FL, top: k.PAL.red, hair: "short", hc: k.PAL.hair.brown, arms: ["down", "front"], mood: "happy" }) + toGoCup(k, 140, 186, 1.2) + paperBag(k, 196, 186, .9),

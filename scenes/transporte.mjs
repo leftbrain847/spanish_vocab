@@ -699,17 +699,6 @@ export default {
   }),
 
   // libre
-  libre_1: (k) => ({
-    bg: k.bg.street(),
-    subj: taxi(k, 150, 284, { s: 1.4, libre: true }),
-  }),
-  libre_2: (k) => ({
-    bg: k.bg.room({ wall: P.wall, wx: 120 }),
-    subj: k.table(144, 166, 84, 56) + k.P("M168,150 h18 v10 q0,6 -6,6 h-6 q-6,0 -6,-6Z", P.red2) + k.L("M186,153 q6,0 5,5 q-1,4 -5,3", P.red2, 2.5) + k.E(206, 165, 12, 2.5, P.white) + k.E(206, 161, 6, 4, P.tan) + k.chair(290, 236, P.woodL, true) + k.person({ x: 258, y: 236, s: .85, legs: "sit", hair: "long", hc: HC.black, skin: SK[2], top: P.pink, bottom: P.navy })
-      + k.chair(84, 236, P.teal, false) + k.person({ x: 40, y: 290, s: .95, arms: ["down", "point"], mood: "happy", hair: "short", hc: HC.brown, skin: SK[0], top: P.gold, bottom: P.dark }) + qmark(k, 40, 64, 26, P.blue),
-  }),
-
-  // próximo
   a_pie_1: (k) => ({
     bg: k.bg.street() + `<rect y="236" width="300" height="64" fill="${P.grayL}"/>`,
     subj: k.D([30, 60, 90].map((x, i) => `<ellipse cx="${x}" cy="${280 - (i % 2) * 10}" rx="9" ry="5" fill="${P.grayD}" opacity=".5"/>`).join("")) + k.person({ x: 170, y: 286, s: 1.05, legs: "walk", arms: ["down", "down"], hair: "short", hc: HC.brown, skin: SK[2], top: P.navy, bottom: P.dark }) + briefcase(k, 202, 236 + 0),

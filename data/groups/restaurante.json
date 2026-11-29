@@ -495,25 +495,6 @@
    ]
   },
   {
-   "id": "probar",
-   "w": "probar",
-   "pos": "verb",
-   "level": "A2",
-   "en": "to taste, to try",
-   "s": [
-    {
-     "es": "¿Quieres probar mi postre?",
-     "en": "Do you want to try my dessert?",
-     "key": "probar"
-    },
-    {
-     "es": "El cocinero prueba la salsa.",
-     "en": "The cook tastes the sauce.",
-     "key": "prueba"
-    }
-   ]
-  },
-  {
    "id": "recomendar",
    "w": "recomendar",
    "pos": "verb",
@@ -548,25 +529,6 @@
      "es": "Ana me invita a su cumpleaños.",
      "en": "Ana invites me to her birthday.",
      "key": "invita"
-    }
-   ]
-  },
-  {
-   "id": "delicioso",
-   "w": "delicioso",
-   "pos": "adjective",
-   "level": "A2",
-   "en": "delicious",
-   "s": [
-    {
-     "es": "¡Esta paella está deliciosa!",
-     "en": "This paella is delicious!",
-     "key": "deliciosa"
-    },
-    {
-     "es": "El pastel de chocolate es delicioso.",
-     "en": "The chocolate cake is delicious.",
-     "key": "delicioso"
     }
    ]
   },
@@ -624,25 +586,6 @@
      "es": "Él estornuda y yo digo: ¡salud!",
      "en": "He sneezes and I say: bless you!",
      "key": "¡salud!"
-    }
-   ]
-  },
-  {
-   "id": "buen_provecho",
-   "w": "¡Buen provecho!",
-   "pos": "interjection",
-   "level": "A2",
-   "en": "Enjoy your meal!",
-   "s": [
-    {
-     "es": "El camarero dice: ¡buen provecho!",
-     "en": "The waiter says: enjoy your meal!",
-     "key": "¡buen provecho!"
-    },
-    {
-     "es": "¡Buen provecho a todos!",
-     "en": "Enjoy your meal, everyone!",
-     "key": "¡Buen provecho"
     }
    ]
   },

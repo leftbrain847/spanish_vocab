@@ -685,25 +685,6 @@
    ]
   },
   {
-   "id": "libre",
-   "w": "libre",
-   "pos": "adjective",
-   "level": "A2",
-   "en": "free, available",
-   "s": [
-    {
-     "es": "Este taxi está libre.",
-     "en": "This taxi is free.",
-     "key": "libre"
-    },
-    {
-     "es": "¿Está libre esta silla?",
-     "en": "Is this chair free?",
-     "key": "libre"
-    }
-   ]
-  },
-  {
    "id": "a_pie",
    "w": "a pie",
    "pos": "phrase",
