@@ -818,25 +818,6 @@
    ]
   },
   {
-   "id": "contra",
-   "w": "contra",
-   "pos": "preposition",
-   "level": "A2",
-   "en": "against",
-   "s": [
-    {
-     "es": "Hoy jugamos contra el equipo azul.",
-     "en": "Today we play against the blue team.",
-     "key": "contra"
-    },
-    {
-     "es": "La bici está contra la pared.",
-     "en": "The bike is against the wall.",
-     "key": "contra"
-    }
-   ]
-  },
-  {
    "id": "durante",
    "w": "durante",
    "pos": "preposition",

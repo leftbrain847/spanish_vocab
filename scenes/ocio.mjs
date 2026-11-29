@@ -898,18 +898,6 @@ export default {
       + k.D(`<path d="M100,130 Q150,170 204,150" stroke="${P.grayD}" stroke-width="2.4" fill="none" stroke-dasharray="6 6"/>`),
   }),
   // contra: today we play against the blue team
-  contra_1: (k) => ({
-    bg: fieldBg(k) + k.flat(`<path d="M150,166 V300" stroke="#fff" stroke-width="3"/><ellipse cx="150" cy="250" rx="50" ry="16" fill="none" stroke="#fff" stroke-width="3"/>`),
-    subj: [[34, 262], [96, 250]].map(([x, y], i) => fig(k, { x, y, s: .8, top: CFG.home, bottom: P.white, hair: i ? "pony" : "short", hc: P.hair.black, skin: P.skin[i * 3], mood: "angry", arms: ["hip", "hip"] })).join("")
-      + [[204, 250], [266, 262]].map(([x, y], i) => fig(k, { x, y, s: .8, top: CFG.away, bottom: P.white, hair: i ? "short" : "long", hc: P.hair.brown, skin: P.skin[i + 1], mood: "angry", arms: ["hip", "hip"] })).join("")
-      + football(k, 150, 250, 12),
-  }),
-  // contra: the bike is against the wall
-  contra_2: (k) => ({
-    bg: sky() + brickWall(k, 30, 236) + k.flat(`<rect y="236" width="300" height="64" fill="${P.grayL}"/>`),
-    subj: rot(k, -8, 160, 236, bike(k, 160, 236, P.red2)) + k.plant(260, 236, .8),
-  }),
-  // durante: we don't talk during the film
   durante_1: (k) => ({
     bg: cinemaBg(k, `<rect x="30" y="24" width="240" height="120" fill="${P.blueL}"/><path d="M30,144 L100,90 L150,120 L210,70 L270,144Z" fill="${P.leaf}"/><circle cx="70" cy="56" r="14" fill="${P.sun}"/>`),
     subj: backView(k, 60, 176, { r: 20, top: P.teal, hair: "long", hc: P.hair.brown }) + backView(k, 240, 176, { r: 20, top: P.gold, hair: "short", hc: P.hair.black })
