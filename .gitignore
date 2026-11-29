@@ -25,3 +25,9 @@ Thumbs.db
 
 # Claude Code
 .claude/worktrees/
+
+# Build outputs (the Pages workflow rebuilds these)
+dist/
+sheets/
+.audio_cache/
+models/
