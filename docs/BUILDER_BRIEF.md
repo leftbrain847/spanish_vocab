@@ -48,7 +48,8 @@ export default {
 4. **Subject large and central**, nothing important cropped, nothing overlapping a face.
 5. **Contrast where the word is relational:** adjectives and comparisons show both sides (big next to small), prepositions show the reference object clearly, numbers are countable at a glance, pronouns use pointing and speech-bubble-free staging (a person pointing at self for `yo`, at the viewer for `tú`).
 6. **Abstract words** (articles, conjunctions, `que`, `si`): depict the whole sentence as clearly as possible; the learner can tap "?" for the translation. Never leave it blank.
-7. Only text in a scene when text IS the meaning (a sign, a price tag, a page): use `k.text`.
+7. **Everyone is clothed.** Shower and bath scenes show head and shoulders only (a frosted screen, curtain or foam covers the rest); beach scenes use swimsuits with a top. No logos, crests or brands.
+8. Only text in a scene when text IS the meaning (a sign, a price tag, a page): use `k.text`.
 
 ## Check your work (required)
 ```
