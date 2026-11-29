@@ -1,0 +1,1163 @@
+{
+ "words": [
+  {
+   "id": "pan",
+   "w": "el pan",
+   "pos": "noun",
+   "level": "A1",
+   "en": "bread",
+   "s": [
+    {
+     "es": "Hay pan en la mesa.",
+     "en": "There is bread on the table.",
+     "key": "pan"
+    },
+    {
+     "es": "Mi abuela hace pan en casa.",
+     "en": "My grandmother makes bread at home.",
+     "key": "pan"
+    }
+   ]
+  },
+  {
+   "id": "agua",
+   "w": "el agua",
+   "pos": "noun",
+   "level": "A1",
+   "en": "water",
+   "s": [
+    {
+     "es": "Bebo un vaso de agua.",
+     "en": "I drink a glass of water.",
+     "key": "agua"
+    },
+    {
+     "es": "El perro bebe agua.",
+     "en": "The dog drinks water.",
+     "key": "agua"
+    }
+   ]
+  },
+  {
+   "id": "leche",
+   "w": "la leche",
+   "pos": "noun",
+   "level": "A1",
+   "en": "milk",
+   "s": [
+    {
+     "es": "Bebo leche por la mañana.",
+     "en": "I drink milk in the morning.",
+     "key": "leche"
+    },
+    {
+     "es": "El gato bebe leche.",
+     "en": "The cat drinks milk.",
+     "key": "leche"
+    }
+   ]
+  },
+  {
+   "id": "huevo",
+   "w": "el huevo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "egg",
+   "s": [
+    {
+     "es": "El huevo está en el plato.",
+     "en": "The egg is on the plate.",
+     "key": "huevo"
+    },
+    {
+     "es": "La gallina tiene un huevo.",
+     "en": "The hen has an egg.",
+     "key": "huevo"
+    }
+   ]
+  },
+  {
+   "id": "queso",
+   "w": "el queso",
+   "pos": "noun",
+   "level": "A1",
+   "en": "cheese",
+   "s": [
+    {
+     "es": "Me gusta el queso.",
+     "en": "I like cheese.",
+     "key": "queso"
+    },
+    {
+     "es": "El ratón come queso.",
+     "en": "The mouse eats cheese.",
+     "key": "queso"
+    }
+   ]
+  },
+  {
+   "id": "carne",
+   "w": "la carne",
+   "pos": "noun",
+   "level": "A1",
+   "en": "meat",
+   "s": [
+    {
+     "es": "La carne está en la parrilla.",
+     "en": "The meat is on the grill.",
+     "key": "carne"
+    },
+    {
+     "es": "El perro quiere la carne.",
+     "en": "The dog wants the meat.",
+     "key": "carne"
+    }
+   ]
+  },
+  {
+   "id": "pollo",
+   "w": "el pollo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "chicken (food)",
+   "s": [
+    {
+     "es": "Hoy comemos pollo asado.",
+     "en": "Today we eat roast chicken.",
+     "key": "pollo"
+    },
+    {
+     "es": "El pollo está en el horno.",
+     "en": "The chicken is in the oven.",
+     "key": "pollo"
+    }
+   ]
+  },
+  {
+   "id": "pescado",
+   "w": "el pescado",
+   "pos": "noun",
+   "level": "A1",
+   "en": "fish (food)",
+   "s": [
+    {
+     "es": "El pescado está en el plato.",
+     "en": "The fish is on the plate.",
+     "key": "pescado"
+    },
+    {
+     "es": "El gato mira el pescado.",
+     "en": "The cat looks at the fish.",
+     "key": "pescado"
+    }
+   ]
+  },
+  {
+   "id": "arroz",
+   "w": "el arroz",
+   "pos": "noun",
+   "level": "A1",
+   "en": "rice",
+   "s": [
+    {
+     "es": "El arroz está en la olla.",
+     "en": "The rice is in the pot.",
+     "key": "arroz"
+    },
+    {
+     "es": "La niña come arroz.",
+     "en": "The girl eats rice.",
+     "key": "arroz"
+    }
+   ]
+  },
+  {
+   "id": "fruta",
+   "w": "la fruta",
+   "pos": "noun",
+   "level": "A1",
+   "en": "fruit",
+   "s": [
+    {
+     "es": "La fruta está en el bol.",
+     "en": "The fruit is in the bowl.",
+     "key": "fruta"
+    },
+    {
+     "es": "El niño lleva fruta en la cesta.",
+     "en": "The boy carries fruit in the basket.",
+     "key": "fruta"
+    }
+   ]
+  },
+  {
+   "id": "manzana",
+   "w": "la manzana",
+   "pos": "noun",
+   "level": "A1",
+   "en": "apple",
+   "s": [
+    {
+     "es": "La manzana es roja.",
+     "en": "The apple is red.",
+     "key": "manzana"
+    },
+    {
+     "es": "La niña come una manzana.",
+     "en": "The girl eats an apple.",
+     "key": "manzana"
+    }
+   ]
+  },
+  {
+   "id": "platano",
+   "w": "el plátano",
+   "pos": "noun",
+   "level": "A1",
+   "en": "banana",
+   "s": [
+    {
+     "es": "El mono come un plátano.",
+     "en": "The monkey eats a banana.",
+     "key": "plátano"
+    },
+    {
+     "es": "Compro plátanos en el mercado.",
+     "en": "I buy bananas at the market.",
+     "key": "plátanos"
+    }
+   ]
+  },
+  {
+   "id": "naranja",
+   "w": "la naranja",
+   "pos": "noun",
+   "level": "A1",
+   "en": "orange (fruit)",
+   "s": [
+    {
+     "es": "Hay tres naranjas en la mesa.",
+     "en": "There are three oranges on the table.",
+     "key": "naranjas"
+    },
+    {
+     "es": "Hago zumo de naranja.",
+     "en": "I make orange juice.",
+     "key": "naranja"
+    }
+   ]
+  },
+  {
+   "id": "verdura",
+   "w": "la verdura",
+   "pos": "noun",
+   "level": "A1",
+   "en": "vegetables",
+   "s": [
+    {
+     "es": "Mi abuela tiene verdura en el huerto.",
+     "en": "My grandmother has vegetables in the garden.",
+     "key": "verdura"
+    },
+    {
+     "es": "Corto la verdura para la sopa.",
+     "en": "I cut the vegetables for the soup.",
+     "key": "verdura"
+    }
+   ]
+  },
+  {
+   "id": "tomate",
+   "w": "el tomate",
+   "pos": "noun",
+   "level": "A1",
+   "en": "tomato",
+   "s": [
+    {
+     "es": "El tomate está en la planta.",
+     "en": "The tomato is on the plant.",
+     "key": "tomate"
+    },
+    {
+     "es": "Pongo tomate en el pan.",
+     "en": "I put tomato on the bread.",
+     "key": "tomate"
+    }
+   ]
+  },
+  {
+   "id": "sal",
+   "w": "la sal",
+   "pos": "noun",
+   "level": "A1",
+   "en": "salt",
+   "s": [
+    {
+     "es": "Pásame la sal, por favor.",
+     "en": "Pass me the salt, please.",
+     "key": "sal"
+    },
+    {
+     "es": "Pongo sal en el huevo.",
+     "en": "I put salt on the egg.",
+     "key": "sal"
+    }
+   ]
+  },
+  {
+   "id": "azucar",
+   "w": "el azúcar",
+   "pos": "noun",
+   "level": "A1",
+   "en": "sugar",
+   "s": [
+    {
+     "es": "Pongo azúcar en el café.",
+     "en": "I put sugar in the coffee.",
+     "key": "azúcar"
+    },
+    {
+     "es": "La abuela pone azúcar en las fresas.",
+     "en": "Grandma puts sugar on the strawberries.",
+     "key": "azúcar"
+    }
+   ]
+  },
+  {
+   "id": "desayuno",
+   "w": "el desayuno",
+   "pos": "noun",
+   "level": "A1",
+   "en": "breakfast",
+   "s": [
+    {
+     "es": "El desayuno está listo.",
+     "en": "Breakfast is ready.",
+     "key": "desayuno"
+    },
+    {
+     "es": "Tomo el desayuno a las ocho.",
+     "en": "I have breakfast at eight.",
+     "key": "desayuno"
+    }
+   ]
+  },
+  {
+   "id": "comida",
+   "w": "la comida",
+   "pos": "noun",
+   "level": "A1",
+   "en": "food; lunch",
+   "s": [
+    {
+     "es": "La comida está en la mesa.",
+     "en": "The food is on the table.",
+     "key": "comida"
+    },
+    {
+     "es": "Hay mucha comida en la nevera.",
+     "en": "There is a lot of food in the fridge.",
+     "key": "comida"
+    }
+   ]
+  },
+  {
+   "id": "cena",
+   "w": "la cena",
+   "pos": "noun",
+   "level": "A1",
+   "en": "dinner",
+   "s": [
+    {
+     "es": "Preparo la cena para mi familia.",
+     "en": "I make dinner for my family.",
+     "key": "cena"
+    },
+    {
+     "es": "El abuelo duerme después de la cena.",
+     "en": "Grandpa sleeps after dinner.",
+     "key": "cena"
+    }
+   ]
+  },
+  {
+   "id": "almuerzo",
+   "w": "el almuerzo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "lunch",
+   "s": [
+    {
+     "es": "Llevo el almuerzo en una caja.",
+     "en": "I carry my lunch in a box.",
+     "key": "almuerzo"
+    },
+    {
+     "es": "Comemos el almuerzo en el parque.",
+     "en": "We eat lunch in the park.",
+     "key": "almuerzo"
+    }
+   ]
+  },
+  {
+   "id": "sopa",
+   "w": "la sopa",
+   "pos": "noun",
+   "level": "A1",
+   "en": "soup",
+   "s": [
+    {
+     "es": "Mi abuela hace sopa.",
+     "en": "My grandmother makes soup.",
+     "key": "sopa"
+    },
+    {
+     "es": "Como la sopa con una cuchara.",
+     "en": "I eat the soup with a spoon.",
+     "key": "sopa"
+    }
+   ]
+  },
+  {
+   "id": "ensalada",
+   "w": "la ensalada",
+   "pos": "noun",
+   "level": "A1",
+   "en": "salad",
+   "s": [
+    {
+     "es": "La ensalada tiene lechuga y tomate.",
+     "en": "The salad has lettuce and tomato.",
+     "key": "ensalada"
+    },
+    {
+     "es": "Mi hermana come una ensalada.",
+     "en": "My sister eats a salad.",
+     "key": "ensalada"
+    }
+   ]
+  },
+  {
+   "id": "patata",
+   "w": "la patata",
+   "pos": "noun",
+   "level": "A1",
+   "en": "potato",
+   "s": [
+    {
+     "es": "Hay patatas fritas en el plato.",
+     "en": "There are French fries on the plate.",
+     "key": "patatas"
+    },
+    {
+     "es": "La patata crece debajo de la tierra.",
+     "en": "The potato grows under the ground.",
+     "key": "patata"
+    }
+   ]
+  },
+  {
+   "id": "cebolla",
+   "w": "la cebolla",
+   "pos": "noun",
+   "level": "A1",
+   "en": "onion",
+   "s": [
+    {
+     "es": "La cebolla me hace llorar.",
+     "en": "The onion makes me cry.",
+     "key": "cebolla"
+    },
+    {
+     "es": "Hay una cebolla en la cesta.",
+     "en": "There is an onion in the basket.",
+     "key": "cebolla"
+    }
+   ]
+  },
+  {
+   "id": "zanahoria",
+   "w": "la zanahoria",
+   "pos": "noun",
+   "level": "A1",
+   "en": "carrot",
+   "s": [
+    {
+     "es": "El conejo come una zanahoria.",
+     "en": "The rabbit eats a carrot.",
+     "key": "zanahoria"
+    },
+    {
+     "es": "Las zanahorias están en la tabla.",
+     "en": "The carrots are on the board.",
+     "key": "zanahorias"
+    }
+   ]
+  },
+  {
+   "id": "uva",
+   "w": "la uva",
+   "pos": "noun",
+   "level": "A1",
+   "en": "grape",
+   "s": [
+    {
+     "es": "Me gustan las uvas moradas.",
+     "en": "I like purple grapes.",
+     "key": "uvas"
+    },
+    {
+     "es": "Mi abuelo tiene uvas en el jardín.",
+     "en": "My grandfather has grapes in the garden.",
+     "key": "uvas"
+    }
+   ]
+  },
+  {
+   "id": "fresa",
+   "w": "la fresa",
+   "pos": "noun",
+   "level": "A1",
+   "en": "strawberry",
+   "s": [
+    {
+     "es": "Las fresas son rojas.",
+     "en": "Strawberries are red.",
+     "key": "fresas"
+    },
+    {
+     "es": "Hay fresas en el pastel.",
+     "en": "There are strawberries on the cake.",
+     "key": "fresas"
+    }
+   ]
+  },
+  {
+   "id": "limon",
+   "w": "el limón",
+   "pos": "noun",
+   "level": "A1",
+   "en": "lemon",
+   "s": [
+    {
+     "es": "El limón es amarillo.",
+     "en": "The lemon is yellow.",
+     "key": "limón"
+    },
+    {
+     "es": "Pongo limón en el té.",
+     "en": "I put lemon in the tea.",
+     "key": "limón"
+    }
+   ]
+  },
+  {
+   "id": "aceite",
+   "w": "el aceite",
+   "pos": "noun",
+   "level": "A2",
+   "en": "oil",
+   "s": [
+    {
+     "es": "Pongo aceite en la sartén.",
+     "en": "I put oil in the frying pan.",
+     "key": "aceite"
+    },
+    {
+     "es": "El aceite de oliva es verde.",
+     "en": "Olive oil is green.",
+     "key": "aceite"
+    }
+   ]
+  },
+  {
+   "id": "chocolate",
+   "w": "el chocolate",
+   "pos": "noun",
+   "level": "A1",
+   "en": "chocolate",
+   "s": [
+    {
+     "es": "Al niño le gusta el chocolate.",
+     "en": "The boy likes chocolate.",
+     "key": "chocolate"
+    },
+    {
+     "es": "Bebo chocolate caliente en invierno.",
+     "en": "I drink hot chocolate in winter.",
+     "key": "chocolate"
+    }
+   ]
+  },
+  {
+   "id": "pastel",
+   "w": "el pastel",
+   "pos": "noun",
+   "level": "A1",
+   "en": "cake",
+   "s": [
+    {
+     "es": "Hay un pastel de cumpleaños.",
+     "en": "There is a birthday cake.",
+     "key": "pastel"
+    },
+    {
+     "es": "Mi madre hace un pastel.",
+     "en": "My mother makes a cake.",
+     "key": "pastel"
+    }
+   ]
+  },
+  {
+   "id": "helado",
+   "w": "el helado",
+   "pos": "noun",
+   "level": "A1",
+   "en": "ice cream",
+   "s": [
+    {
+     "es": "El niño come un helado en la playa.",
+     "en": "The boy eats an ice cream at the beach.",
+     "key": "helado"
+    },
+    {
+     "es": "¡Mi helado se cae!",
+     "en": "My ice cream is falling!",
+     "key": "helado"
+    }
+   ]
+  },
+  {
+   "id": "postre",
+   "w": "el postre",
+   "pos": "noun",
+   "level": "A1",
+   "en": "dessert",
+   "s": [
+    {
+     "es": "El postre es un flan.",
+     "en": "The dessert is a flan.",
+     "key": "postre"
+    },
+    {
+     "es": "Comemos el postre después de la cena.",
+     "en": "We eat dessert after dinner.",
+     "key": "postre"
+    }
+   ]
+  },
+  {
+   "id": "bocadillo",
+   "w": "el bocadillo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "sandwich (on a roll)",
+   "s": [
+    {
+     "es": "Llevo un bocadillo a la escuela.",
+     "en": "I take a sandwich to school.",
+     "key": "bocadillo"
+    },
+    {
+     "es": "Mi bocadillo tiene queso y tomate.",
+     "en": "My sandwich has cheese and tomato.",
+     "key": "bocadillo"
+    }
+   ]
+  },
+  {
+   "id": "docena",
+   "w": "la docena",
+   "pos": "noun",
+   "level": "A2",
+   "en": "dozen",
+   "s": [
+    {
+     "es": "Compro una docena de huevos.",
+     "en": "I buy a dozen eggs.",
+     "key": "docena"
+    },
+    {
+     "es": "Hay una docena de galletas.",
+     "en": "There are a dozen cookies.",
+     "key": "docena"
+    }
+   ]
+  },
+  {
+   "id": "trozo",
+   "w": "el trozo",
+   "pos": "noun",
+   "level": "A2",
+   "en": "piece, slice",
+   "s": [
+    {
+     "es": "Quiero un trozo de pastel.",
+     "en": "I want a piece of cake.",
+     "key": "trozo"
+    },
+    {
+     "es": "Mi hermano come un trozo de pizza.",
+     "en": "My brother eats a slice of pizza.",
+     "key": "trozo"
+    }
+   ]
+  },
+  {
+   "id": "comer",
+   "w": "comer",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to eat",
+   "s": [
+    {
+     "es": "Comemos en la cocina.",
+     "en": "We eat in the kitchen.",
+     "key": "Comemos"
+    },
+    {
+     "es": "Los pájaros comen pan en el parque.",
+     "en": "The birds eat bread in the park.",
+     "key": "comen"
+    }
+   ]
+  },
+  {
+   "id": "cocinar",
+   "w": "cocinar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to cook",
+   "s": [
+    {
+     "es": "Mi padre cocina la cena.",
+     "en": "My father cooks dinner.",
+     "key": "cocina"
+    },
+    {
+     "es": "Me gusta cocinar con mi abuela.",
+     "en": "I like to cook with my grandmother.",
+     "key": "cocinar"
+    }
+   ]
+  },
+  {
+   "id": "beber",
+   "w": "beber",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to drink",
+   "s": [
+    {
+     "es": "Bebo agua cuando hace calor.",
+     "en": "I drink water when it's hot.",
+     "key": "Bebo"
+    },
+    {
+     "es": "El bebé bebe leche.",
+     "en": "The baby drinks milk.",
+     "key": "bebe"
+    }
+   ]
+  },
+  {
+   "id": "cortar",
+   "w": "cortar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to cut",
+   "s": [
+    {
+     "es": "Corto el pan con un cuchillo.",
+     "en": "I cut the bread with a knife.",
+     "key": "Corto"
+    },
+    {
+     "es": "Mi tío corta la sandía en el jardín.",
+     "en": "My uncle cuts the watermelon in the garden.",
+     "key": "corta"
+    }
+   ]
+  },
+  {
+   "id": "freir",
+   "w": "freír",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to fry",
+   "s": [
+    {
+     "es": "Mi padre fríe un huevo.",
+     "en": "My father fries an egg.",
+     "key": "fríe"
+    },
+    {
+     "es": "La abuela fríe pescado.",
+     "en": "Grandma fries fish.",
+     "key": "fríe"
+    }
+   ]
+  },
+  {
+   "id": "probar",
+   "w": "probar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to taste, to try",
+   "s": [
+    {
+     "es": "Mi madre prueba la sopa.",
+     "en": "My mother tastes the soup.",
+     "key": "prueba"
+    },
+    {
+     "es": "¿Quieres probar mi helado?",
+     "en": "Do you want to try my ice cream?",
+     "key": "probar"
+    }
+   ]
+  },
+  {
+   "id": "cenar",
+   "w": "cenar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to have dinner",
+   "s": [
+    {
+     "es": "Cenamos a las nueve.",
+     "en": "We have dinner at nine.",
+     "key": "Cenamos"
+    },
+    {
+     "es": "Hoy cenamos en el jardín.",
+     "en": "Today we have dinner in the garden.",
+     "key": "cenamos"
+    }
+   ]
+  },
+  {
+   "id": "pelar",
+   "w": "pelar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to peel",
+   "s": [
+    {
+     "es": "Pelo una naranja en la cocina.",
+     "en": "I peel an orange in the kitchen.",
+     "key": "Pelo"
+    },
+    {
+     "es": "Pelo las patatas para la cena.",
+     "en": "I peel the potatoes for dinner.",
+     "key": "Pelo"
+    }
+   ]
+  },
+  {
+   "id": "tener_hambre",
+   "w": "tener hambre",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "to be hungry",
+   "s": [
+    {
+     "es": "¡Tengo mucha hambre, mamá!",
+     "en": "I am very hungry, Mom!",
+     "key": "Tengo mucha hambre"
+    },
+    {
+     "es": "El perro tiene hambre.",
+     "en": "The dog is hungry.",
+     "key": "tiene hambre"
+    }
+   ]
+  },
+  {
+   "id": "tener_sed",
+   "w": "tener sed",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "to be thirsty",
+   "s": [
+    {
+     "es": "Tengo sed después de correr.",
+     "en": "I'm thirsty after running.",
+     "key": "Tengo sed"
+    },
+    {
+     "es": "Las plantas tienen sed.",
+     "en": "The plants are thirsty.",
+     "key": "tienen sed"
+    }
+   ]
+  },
+  {
+   "id": "buen_provecho",
+   "w": "¡buen provecho!",
+   "pos": "interjection",
+   "level": "A2",
+   "en": "enjoy your meal!",
+   "s": [
+    {
+     "es": "¡Buen provecho a todos!",
+     "en": "Enjoy your meal, everyone!",
+     "key": "¡Buen provecho"
+    },
+    {
+     "es": "El camarero dice: «¡Buen provecho!»",
+     "en": "The waiter says: \"Enjoy your meal!\"",
+     "key": "¡Buen provecho!"
+    }
+   ]
+  },
+  {
+   "id": "que_asco",
+   "w": "¡qué asco!",
+   "pos": "interjection",
+   "level": "A2",
+   "en": "how gross! yuck!",
+   "s": [
+    {
+     "es": "¡Qué asco! La leche está mala.",
+     "en": "Yuck! The milk has gone bad.",
+     "key": "¡Qué asco!"
+    },
+    {
+     "es": "¡Qué asco! Hay una mosca en la sopa.",
+     "en": "Gross! There's a fly in the soup.",
+     "key": "¡Qué asco!"
+    }
+   ]
+  },
+  {
+   "id": "rico",
+   "w": "rico",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "tasty, delicious",
+   "s": [
+    {
+     "es": "Este pastel está muy rico.",
+     "en": "This cake is very tasty.",
+     "key": "rico"
+    },
+    {
+     "es": "La paella está rica.",
+     "en": "The paella is tasty.",
+     "key": "rica"
+    }
+   ]
+  },
+  {
+   "id": "dulce",
+   "w": "dulce",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "sweet",
+   "s": [
+    {
+     "es": "La miel es dulce.",
+     "en": "Honey is sweet.",
+     "key": "dulce"
+    },
+    {
+     "es": "Los caramelos son dulces.",
+     "en": "Candies are sweet.",
+     "key": "dulces"
+    }
+   ]
+  },
+  {
+   "id": "caliente",
+   "w": "caliente",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "hot (temperature)",
+   "s": [
+    {
+     "es": "La sopa está caliente.",
+     "en": "The soup is hot.",
+     "key": "caliente"
+    },
+    {
+     "es": "No toques la olla, está caliente.",
+     "en": "Don't touch the pot, it's hot.",
+     "key": "caliente"
+    }
+   ]
+  },
+  {
+   "id": "frio",
+   "w": "frío",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "cold",
+   "s": [
+    {
+     "es": "El zumo está frío.",
+     "en": "The juice is cold.",
+     "key": "frío"
+    },
+    {
+     "es": "Las bebidas están frías en la nevera.",
+     "en": "The drinks are cold in the fridge.",
+     "key": "frías"
+    }
+   ]
+  },
+  {
+   "id": "salado",
+   "w": "salado",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "salty",
+   "s": [
+    {
+     "es": "Las patatas fritas están saladas.",
+     "en": "The fries are salty.",
+     "key": "saladas"
+    },
+    {
+     "es": "El agua del mar es salada.",
+     "en": "Sea water is salty.",
+     "key": "salada"
+    }
+   ]
+  },
+  {
+   "id": "picante",
+   "w": "picante",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "spicy, hot",
+   "s": [
+    {
+     "es": "La salsa es muy picante.",
+     "en": "The sauce is very spicy.",
+     "key": "picante"
+    },
+    {
+     "es": "Los chiles rojos son picantes.",
+     "en": "Red chilies are spicy.",
+     "key": "picantes"
+    }
+   ]
+  },
+  {
+   "id": "fresco",
+   "w": "fresco",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "fresh",
+   "s": [
+    {
+     "es": "El pescado está fresco.",
+     "en": "The fish is fresh.",
+     "key": "fresco"
+    },
+    {
+     "es": "Compro pan fresco por la mañana.",
+     "en": "I buy fresh bread in the morning.",
+     "key": "fresco"
+    }
+   ]
+  },
+  {
+   "id": "crudo",
+   "w": "crudo",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "raw",
+   "s": [
+    {
+     "es": "La carne está cruda.",
+     "en": "The meat is raw.",
+     "key": "cruda"
+    },
+    {
+     "es": "El huevo está crudo.",
+     "en": "The egg is raw.",
+     "key": "crudo"
+    }
+   ]
+  },
+  {
+   "id": "maduro",
+   "w": "maduro",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "ripe",
+   "s": [
+    {
+     "es": "El plátano amarillo está maduro.",
+     "en": "The yellow banana is ripe.",
+     "key": "maduro"
+    },
+    {
+     "es": "Los tomates verdes no están maduros.",
+     "en": "The green tomatoes are not ripe.",
+     "key": "maduros"
+    }
+   ]
+  },
+  {
+   "id": "delicioso",
+   "w": "delicioso",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "delicious",
+   "s": [
+    {
+     "es": "La pizza está deliciosa.",
+     "en": "The pizza is delicious.",
+     "key": "deliciosa"
+    },
+    {
+     "es": "Las galletas de la abuela son deliciosas.",
+     "en": "Grandma's cookies are delicious.",
+     "key": "deliciosas"
+    }
+   ]
+  },
+  {
+   "id": "ya",
+   "w": "ya",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "already, now",
+   "s": [
+    {
+     "es": "La pizza ya está lista.",
+     "en": "The pizza is ready now.",
+     "key": "ya"
+    },
+    {
+     "es": "El bebé ya come solo.",
+     "en": "The baby already eats by himself.",
+     "key": "ya"
+    }
+   ]
+  },
+  {
+   "id": "todavia",
+   "w": "todavía",
+   "pos": "adverb",
+   "level": "A2",
+   "en": "still, yet",
+   "s": [
+    {
+     "es": "El pastel todavía está en el horno.",
+     "en": "The cake is still in the oven.",
+     "key": "todavía"
+    },
+    {
+     "es": "Todavía tengo mucha hambre.",
+     "en": "I am still very hungry.",
+     "key": "Todavía"
+    }
+   ]
+  }
+ ]
+}
