@@ -1,0 +1,669 @@
+{
+ "words": [
+  {
+   "id": "la_madre",
+   "w": "la madre",
+   "pos": "noun",
+   "level": "A1",
+   "en": "mother",
+   "s": [
+    {
+     "es": "Mi madre cocina la cena.",
+     "en": "My mother cooks dinner.",
+     "key": "madre"
+    },
+    {
+     "es": "La madre lleva a su bebé en brazos.",
+     "en": "The mother carries her baby in her arms.",
+     "key": "madre"
+    }
+   ]
+  },
+  {
+   "id": "el_padre",
+   "w": "el padre",
+   "pos": "noun",
+   "level": "A1",
+   "en": "father",
+   "s": [
+    {
+     "es": "Mi padre juega al fútbol conmigo.",
+     "en": "My father plays soccer with me.",
+     "key": "padre"
+    },
+    {
+     "es": "El padre lee un cuento a su hijo.",
+     "en": "The father reads a story to his son.",
+     "key": "padre"
+    }
+   ]
+  },
+  {
+   "id": "los_padres",
+   "w": "los padres",
+   "pos": "noun",
+   "level": "A1",
+   "en": "parents",
+   "s": [
+    {
+     "es": "Mis padres ven la tele en el sofá.",
+     "en": "My parents watch TV on the sofa.",
+     "key": "padres"
+    },
+    {
+     "es": "Mis padres viven en el campo.",
+     "en": "My parents live in the countryside.",
+     "key": "padres"
+    }
+   ]
+  },
+  {
+   "id": "el_hermano",
+   "w": "el hermano",
+   "pos": "noun",
+   "level": "A1",
+   "en": "brother",
+   "s": [
+    {
+     "es": "Mi hermano es más alto que yo.",
+     "en": "My brother is taller than me.",
+     "key": "hermano"
+    },
+    {
+     "es": "Mi hermano duerme en la cama de arriba.",
+     "en": "My brother sleeps in the top bunk.",
+     "key": "hermano"
+    }
+   ]
+  },
+  {
+   "id": "la_hermana",
+   "w": "la hermana",
+   "pos": "noun",
+   "level": "A1",
+   "en": "sister",
+   "s": [
+    {
+     "es": "Mi hermana tiene el pelo largo.",
+     "en": "My sister has long hair.",
+     "key": "hermana"
+    },
+    {
+     "es": "Mi hermana toca la guitarra.",
+     "en": "My sister plays the guitar.",
+     "key": "hermana"
+    }
+   ]
+  },
+  {
+   "id": "el_hijo",
+   "w": "el hijo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "son",
+   "s": [
+    {
+     "es": "Mi hijo tiene cinco años.",
+     "en": "My son is five years old.",
+     "key": "hijo"
+    },
+    {
+     "es": "El hijo ayuda a su padre a lavar el coche.",
+     "en": "The son helps his father wash the car.",
+     "key": "hijo"
+    }
+   ]
+  },
+  {
+   "id": "la_hija",
+   "w": "la hija",
+   "pos": "noun",
+   "level": "A1",
+   "en": "daughter",
+   "s": [
+    {
+     "es": "Mi hija dibuja un sol.",
+     "en": "My daughter draws a sun.",
+     "key": "hija"
+    },
+    {
+     "es": "La hija come una manzana con su madre.",
+     "en": "The daughter eats an apple with her mother.",
+     "key": "hija"
+    }
+   ]
+  },
+  {
+   "id": "el_abuelo",
+   "w": "el abuelo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "grandfather",
+   "s": [
+    {
+     "es": "Mi abuelo tiene el pelo blanco.",
+     "en": "My grandfather has white hair.",
+     "key": "abuelo"
+    },
+    {
+     "es": "El abuelo pasea con el perro.",
+     "en": "Grandpa walks the dog.",
+     "key": "abuelo"
+    }
+   ]
+  },
+  {
+   "id": "la_abuela",
+   "w": "la abuela",
+   "pos": "noun",
+   "level": "A1",
+   "en": "grandmother",
+   "s": [
+    {
+     "es": "Mi abuela hace un pastel.",
+     "en": "My grandmother makes a cake.",
+     "key": "abuela"
+    },
+    {
+     "es": "La abuela duerme en el sofá.",
+     "en": "Grandma sleeps on the sofa.",
+     "key": "abuela"
+    }
+   ]
+  },
+  {
+   "id": "el_tio",
+   "w": "el tío",
+   "pos": "noun",
+   "level": "A1",
+   "en": "uncle",
+   "s": [
+    {
+     "es": "Mi tío trae regalos.",
+     "en": "My uncle brings presents.",
+     "key": "tío"
+    },
+    {
+     "es": "Mi tío tiene un coche rojo.",
+     "en": "My uncle has a red car.",
+     "key": "tío"
+    }
+   ]
+  },
+  {
+   "id": "la_tia",
+   "w": "la tía",
+   "pos": "noun",
+   "level": "A1",
+   "en": "aunt",
+   "s": [
+    {
+     "es": "Mi tía vive cerca de la playa.",
+     "en": "My aunt lives near the beach.",
+     "key": "tía"
+    },
+    {
+     "es": "Mi tía me regala un libro.",
+     "en": "My aunt gives me a book.",
+     "key": "tía"
+    }
+   ]
+  },
+  {
+   "id": "el_primo",
+   "w": "el primo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "cousin (male)",
+   "s": [
+    {
+     "es": "Mi primo y yo jugamos al fútbol.",
+     "en": "My cousin and I play soccer.",
+     "key": "primo"
+    },
+    {
+     "es": "Mi primo tiene un perro grande.",
+     "en": "My cousin has a big dog.",
+     "key": "primo"
+    }
+   ]
+  },
+  {
+   "id": "la_prima",
+   "w": "la prima",
+   "pos": "noun",
+   "level": "A1",
+   "en": "cousin (female)",
+   "s": [
+    {
+     "es": "Mi prima lleva gafas.",
+     "en": "My cousin wears glasses.",
+     "key": "prima"
+    },
+    {
+     "es": "Mi prima canta en la fiesta.",
+     "en": "My cousin sings at the party.",
+     "key": "prima"
+    }
+   ]
+  },
+  {
+   "id": "el_esposo",
+   "w": "el esposo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "husband",
+   "s": [
+    {
+     "es": "Mi esposo cocina los domingos.",
+     "en": "My husband cooks on Sundays.",
+     "key": "esposo"
+    },
+    {
+     "es": "Ella baila con su esposo.",
+     "en": "She dances with her husband.",
+     "key": "esposo"
+    }
+   ]
+  },
+  {
+   "id": "la_esposa",
+   "w": "la esposa",
+   "pos": "noun",
+   "level": "A1",
+   "en": "wife",
+   "s": [
+    {
+     "es": "Él da flores a su esposa.",
+     "en": "He gives flowers to his wife.",
+     "key": "esposa"
+    },
+    {
+     "es": "Mi esposa y yo tenemos dos hijos.",
+     "en": "My wife and I have two children.",
+     "key": "esposa"
+    }
+   ]
+  },
+  {
+   "id": "el_novio",
+   "w": "el novio",
+   "pos": "noun",
+   "level": "A1",
+   "en": "boyfriend; groom",
+   "s": [
+    {
+     "es": "Ana y su novio van al cine.",
+     "en": "Ana and her boyfriend go to the cinema.",
+     "key": "novio"
+    },
+    {
+     "es": "Su novio es muy alto.",
+     "en": "Her boyfriend is very tall.",
+     "key": "novio"
+    }
+   ]
+  },
+  {
+   "id": "la_novia",
+   "w": "la novia",
+   "pos": "noun",
+   "level": "A1",
+   "en": "girlfriend; bride",
+   "s": [
+    {
+     "es": "La novia lleva un vestido blanco.",
+     "en": "The bride wears a white dress.",
+     "key": "novia"
+    },
+    {
+     "es": "Pedro pasea con su novia por el parque.",
+     "en": "Pedro walks with his girlfriend in the park.",
+     "key": "novia"
+    }
+   ]
+  },
+  {
+   "id": "el_nieto",
+   "w": "el nieto",
+   "pos": "noun",
+   "level": "A2",
+   "en": "grandson",
+   "s": [
+    {
+     "es": "El abuelo juega con su nieto.",
+     "en": "Grandpa plays with his grandson.",
+     "key": "nieto"
+    },
+    {
+     "es": "La abuela da un beso a su nieto.",
+     "en": "Grandma gives her grandson a kiss.",
+     "key": "nieto"
+    }
+   ]
+  },
+  {
+   "id": "la_nieta",
+   "w": "la nieta",
+   "pos": "noun",
+   "level": "A2",
+   "en": "granddaughter",
+   "s": [
+    {
+     "es": "La abuela peina a su nieta.",
+     "en": "Grandma combs her granddaughter's hair.",
+     "key": "nieta"
+    },
+    {
+     "es": "El abuelo y su nieta plantan un árbol.",
+     "en": "Grandpa and his granddaughter plant a tree.",
+     "key": "nieta"
+    }
+   ]
+  },
+  {
+   "id": "la_familia",
+   "w": "la familia",
+   "pos": "noun",
+   "level": "A1",
+   "en": "family",
+   "s": [
+    {
+     "es": "Mi familia es muy grande.",
+     "en": "My family is very big.",
+     "key": "familia"
+    },
+    {
+     "es": "La familia cena en la mesa.",
+     "en": "The family has dinner at the table.",
+     "key": "familia"
+    }
+   ]
+  },
+  {
+   "id": "la_boda",
+   "w": "la boda",
+   "pos": "noun",
+   "level": "A2",
+   "en": "wedding",
+   "s": [
+    {
+     "es": "La boda es en la iglesia.",
+     "en": "The wedding is at the church.",
+     "key": "boda"
+    },
+    {
+     "es": "Bailamos mucho en la boda.",
+     "en": "We dance a lot at the wedding.",
+     "key": "boda"
+    }
+   ]
+  },
+  {
+   "id": "el_sobrino",
+   "w": "el sobrino",
+   "pos": "noun",
+   "level": "A2",
+   "en": "nephew",
+   "s": [
+    {
+     "es": "Mi sobrino es un bebé.",
+     "en": "My nephew is a baby.",
+     "key": "sobrino"
+    },
+    {
+     "es": "Mi sobrino juega con mi perro.",
+     "en": "My nephew plays with my dog.",
+     "key": "sobrino"
+    }
+   ]
+  },
+  {
+   "id": "casarse",
+   "w": "casarse",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to get married",
+   "s": [
+    {
+     "es": "Ana y Luis se casan hoy.",
+     "en": "Ana and Luis get married today.",
+     "key": "se casan"
+    },
+    {
+     "es": "Mi hermana se casa en la playa.",
+     "en": "My sister gets married on the beach.",
+     "key": "se casa"
+    }
+   ]
+  },
+  {
+   "id": "nacer",
+   "w": "nacer",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to be born",
+   "s": [
+    {
+     "es": "El bebé nace en el hospital.",
+     "en": "The baby is born in the hospital.",
+     "key": "nace"
+    },
+    {
+     "es": "Los pollitos nacen de los huevos.",
+     "en": "The chicks hatch from the eggs.",
+     "key": "nacen"
+    }
+   ]
+  },
+  {
+   "id": "abrazar",
+   "w": "abrazar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to hug",
+   "s": [
+    {
+     "es": "El niño abraza a su madre.",
+     "en": "The boy hugs his mother.",
+     "key": "abraza"
+    },
+    {
+     "es": "Mi hermana abraza a su gato.",
+     "en": "My sister hugs her cat.",
+     "key": "abraza"
+    }
+   ]
+  },
+  {
+   "id": "besar",
+   "w": "besar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to kiss",
+   "s": [
+    {
+     "es": "La madre besa a su bebé.",
+     "en": "The mother kisses her baby.",
+     "key": "besa"
+    },
+    {
+     "es": "Los novios se besan en la boda.",
+     "en": "The bride and groom kiss at the wedding.",
+     "key": "besan"
+    }
+   ]
+  },
+  {
+   "id": "cuidar",
+   "w": "cuidar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to look after, to take care of",
+   "s": [
+    {
+     "es": "La niña cuida a su hermano pequeño.",
+     "en": "The girl looks after her little brother.",
+     "key": "cuida"
+    },
+    {
+     "es": "Mi padre cuida las plantas.",
+     "en": "My father looks after the plants.",
+     "key": "cuida"
+    }
+   ]
+  },
+  {
+   "id": "parecerse",
+   "w": "parecerse",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to look like, to resemble",
+   "s": [
+    {
+     "es": "Me parezco a mi padre.",
+     "en": "I look like my father.",
+     "key": "parezco"
+    },
+    {
+     "es": "Las dos hermanas se parecen mucho.",
+     "en": "The two sisters look very alike.",
+     "key": "parecen"
+    }
+   ]
+  },
+  {
+   "id": "mayor",
+   "w": "mayor",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "older; elderly",
+   "s": [
+    {
+     "es": "Mi hermano mayor tiene quince años.",
+     "en": "My older brother is fifteen.",
+     "key": "mayor"
+    },
+    {
+     "es": "Laura es mayor que su hermano.",
+     "en": "Laura is older than her brother.",
+     "key": "mayor"
+    }
+   ]
+  },
+  {
+   "id": "menor",
+   "w": "menor",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "younger",
+   "s": [
+    {
+     "es": "Mi hermana menor tiene tres años.",
+     "en": "My younger sister is three.",
+     "key": "menor"
+    },
+    {
+     "es": "Pablo es el menor de los tres.",
+     "en": "Pablo is the youngest of the three.",
+     "key": "menor"
+    }
+   ]
+  },
+  {
+   "id": "joven",
+   "w": "joven",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "young",
+   "s": [
+    {
+     "es": "Mi abuela era joven en esta foto.",
+     "en": "My grandmother was young in this photo.",
+     "key": "joven"
+    },
+    {
+     "es": "El hombre joven corre en el parque.",
+     "en": "The young man runs in the park.",
+     "key": "joven"
+    }
+   ]
+  },
+  {
+   "id": "viejo",
+   "w": "viejo",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "old",
+   "s": [
+    {
+     "es": "El perro de mi abuelo es muy viejo.",
+     "en": "My grandfather's dog is very old.",
+     "key": "viejo"
+    },
+    {
+     "es": "Mi padre tiene un coche viejo.",
+     "en": "My father has an old car.",
+     "key": "viejo"
+    }
+   ]
+  },
+  {
+   "id": "casado",
+   "w": "casado",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "married",
+   "s": [
+    {
+     "es": "Mis padres están casados.",
+     "en": "My parents are married.",
+     "key": "casados"
+    },
+    {
+     "es": "Mi tío está casado y lleva un anillo.",
+     "en": "My uncle is married and wears a ring.",
+     "key": "casado"
+    }
+   ]
+  },
+  {
+   "id": "juntos",
+   "w": "juntos",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "together",
+   "s": [
+    {
+     "es": "Los hermanos van juntos a la escuela.",
+     "en": "The siblings go to school together.",
+     "key": "juntos"
+    },
+    {
+     "es": "Mis padres cocinan juntos.",
+     "en": "My parents cook together.",
+     "key": "juntos"
+    }
+   ]
+  },
+  {
+   "id": "hijo_unico",
+   "w": "hijo único",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "only child",
+   "s": [
+    {
+     "es": "Yo soy hijo único.",
+     "en": "I am an only child.",
+     "key": "hijo único"
+    },
+    {
+     "es": "Pedro es hijo único y tiene un perro.",
+     "en": "Pedro is an only child and has a dog.",
+     "key": "hijo único"
+    }
+   ]
+  }
+ ]
+}
