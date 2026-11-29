@@ -1,0 +1,878 @@
+{
+ "words": [
+  {
+   "id": "ropa",
+   "w": "la ropa",
+   "pos": "noun",
+   "level": "A1",
+   "en": "clothes",
+   "s": [
+    {
+     "es": "Mi ropa está en la maleta.",
+     "en": "My clothes are in the suitcase.",
+     "key": "ropa"
+    },
+    {
+     "es": "Hay mucha ropa en la cama.",
+     "en": "There are a lot of clothes on the bed.",
+     "key": "ropa"
+    }
+   ]
+  },
+  {
+   "id": "color",
+   "w": "el color",
+   "pos": "noun",
+   "level": "A1",
+   "en": "colour",
+   "s": [
+    {
+     "es": "El arcoíris tiene muchos colores.",
+     "en": "The rainbow has many colours.",
+     "key": "colores"
+    },
+    {
+     "es": "El niño pinta con muchos colores.",
+     "en": "The boy paints with many colours.",
+     "key": "colores"
+    }
+   ]
+  },
+  {
+   "id": "camisa",
+   "w": "la camisa",
+   "pos": "noun",
+   "level": "A1",
+   "en": "shirt",
+   "s": [
+    {
+     "es": "Mi padre lleva una camisa blanca.",
+     "en": "My father is wearing a white shirt.",
+     "key": "camisa"
+    },
+    {
+     "es": "La camisa azul está en la silla.",
+     "en": "The blue shirt is on the chair.",
+     "key": "camisa"
+    }
+   ]
+  },
+  {
+   "id": "camiseta",
+   "w": "la camiseta",
+   "pos": "noun",
+   "level": "A1",
+   "en": "T-shirt",
+   "s": [
+    {
+     "es": "El niño lleva una camiseta roja.",
+     "en": "The boy is wearing a red T-shirt.",
+     "key": "camiseta"
+    },
+    {
+     "es": "Mi camiseta tiene un perro.",
+     "en": "My T-shirt has a dog on it.",
+     "key": "camiseta"
+    }
+   ]
+  },
+  {
+   "id": "pantalones",
+   "w": "los pantalones",
+   "pos": "noun",
+   "level": "A1",
+   "en": "trousers, pants",
+   "s": [
+    {
+     "es": "Estos pantalones son muy largos.",
+     "en": "These trousers are very long.",
+     "key": "pantalones"
+    },
+    {
+     "es": "Mi abuelo lleva pantalones marrones.",
+     "en": "My grandfather is wearing brown trousers.",
+     "key": "pantalones"
+    }
+   ]
+  },
+  {
+   "id": "falda",
+   "w": "la falda",
+   "pos": "noun",
+   "level": "A1",
+   "en": "skirt",
+   "s": [
+    {
+     "es": "Mi hermana lleva una falda verde.",
+     "en": "My sister is wearing a green skirt.",
+     "key": "falda"
+    },
+    {
+     "es": "La falda tiene flores.",
+     "en": "The skirt has flowers on it.",
+     "key": "falda"
+    }
+   ]
+  },
+  {
+   "id": "vestido",
+   "w": "el vestido",
+   "pos": "noun",
+   "level": "A1",
+   "en": "dress",
+   "s": [
+    {
+     "es": "La novia lleva un vestido blanco.",
+     "en": "The bride is wearing a white dress.",
+     "key": "vestido"
+    },
+    {
+     "es": "Mi madre compra un vestido azul.",
+     "en": "My mother buys a blue dress.",
+     "key": "vestido"
+    }
+   ]
+  },
+  {
+   "id": "zapatos",
+   "w": "los zapatos",
+   "pos": "noun",
+   "level": "A1",
+   "en": "shoes",
+   "s": [
+    {
+     "es": "Hay muchos zapatos en la tienda.",
+     "en": "There are lots of shoes in the shop.",
+     "key": "zapatos"
+    },
+    {
+     "es": "El niño lleva los zapatos de su padre.",
+     "en": "The boy is wearing his father's shoes.",
+     "key": "zapatos"
+    }
+   ]
+  },
+  {
+   "id": "abrigo",
+   "w": "el abrigo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "coat",
+   "s": [
+    {
+     "es": "En invierno llevo un abrigo.",
+     "en": "In winter I wear a coat.",
+     "key": "abrigo"
+    },
+    {
+     "es": "El abrigo está en el sofá.",
+     "en": "The coat is on the sofa.",
+     "key": "abrigo"
+    }
+   ]
+  },
+  {
+   "id": "sombrero",
+   "w": "el sombrero",
+   "pos": "noun",
+   "level": "A1",
+   "en": "hat",
+   "s": [
+    {
+     "es": "El sombrero es muy grande.",
+     "en": "The hat is very big.",
+     "key": "sombrero"
+    },
+    {
+     "es": "Llevo un sombrero en la playa.",
+     "en": "I wear a hat at the beach.",
+     "key": "sombrero"
+    }
+   ]
+  },
+  {
+   "id": "bolso",
+   "w": "el bolso",
+   "pos": "noun",
+   "level": "A1",
+   "en": "handbag, bag",
+   "s": [
+    {
+     "es": "Su bolso es muy grande.",
+     "en": "Her bag is very big.",
+     "key": "bolso"
+    },
+    {
+     "es": "Las llaves están en el bolso.",
+     "en": "The keys are in the bag.",
+     "key": "bolso"
+    }
+   ]
+  },
+  {
+   "id": "chaqueta",
+   "w": "la chaqueta",
+   "pos": "noun",
+   "level": "A1",
+   "en": "jacket",
+   "s": [
+    {
+     "es": "Mi chaqueta tiene dos bolsillos.",
+     "en": "My jacket has two pockets.",
+     "key": "chaqueta"
+    },
+    {
+     "es": "El chico lleva una chaqueta verde.",
+     "en": "The young man is wearing a green jacket.",
+     "key": "chaqueta"
+    }
+   ]
+  },
+  {
+   "id": "calcetines",
+   "w": "los calcetines",
+   "pos": "noun",
+   "level": "A1",
+   "en": "socks",
+   "s": [
+    {
+     "es": "Mis calcetines están en el cajón.",
+     "en": "My socks are in the drawer.",
+     "key": "calcetines"
+    },
+    {
+     "es": "El perro tiene mi calcetín.",
+     "en": "The dog has my sock.",
+     "key": "calcetín"
+    }
+   ]
+  },
+  {
+   "id": "bufanda",
+   "w": "la bufanda",
+   "pos": "noun",
+   "level": "A1",
+   "en": "scarf",
+   "s": [
+    {
+     "es": "El niño lleva una bufanda muy larga.",
+     "en": "The boy is wearing a very long scarf.",
+     "key": "bufanda"
+    },
+    {
+     "es": "La abuela hace una bufanda.",
+     "en": "Grandma is making a scarf.",
+     "key": "bufanda"
+    }
+   ]
+  },
+  {
+   "id": "guantes",
+   "w": "los guantes",
+   "pos": "noun",
+   "level": "A1",
+   "en": "gloves",
+   "s": [
+    {
+     "es": "Hace frío y llevo guantes.",
+     "en": "It's cold and I'm wearing gloves.",
+     "key": "guantes"
+    },
+    {
+     "es": "Los guantes están en la mesa.",
+     "en": "The gloves are on the table.",
+     "key": "guantes"
+    }
+   ]
+  },
+  {
+   "id": "gorra",
+   "w": "la gorra",
+   "pos": "noun",
+   "level": "A1",
+   "en": "cap",
+   "s": [
+    {
+     "es": "El chico lleva una gorra roja.",
+     "en": "The boy is wearing a red cap.",
+     "key": "gorra"
+    },
+    {
+     "es": "El perro lleva mi gorra.",
+     "en": "The dog is wearing my cap.",
+     "key": "gorra"
+    }
+   ]
+  },
+  {
+   "id": "botas",
+   "w": "las botas",
+   "pos": "noun",
+   "level": "A1",
+   "en": "boots",
+   "s": [
+    {
+     "es": "Llevo botas cuando llueve.",
+     "en": "I wear boots when it rains.",
+     "key": "botas"
+    },
+    {
+     "es": "Las botas están al lado de la puerta.",
+     "en": "The boots are next to the door.",
+     "key": "botas"
+    }
+   ]
+  },
+  {
+   "id": "cinturon",
+   "w": "el cinturón",
+   "pos": "noun",
+   "level": "A2",
+   "en": "belt",
+   "s": [
+    {
+     "es": "Mi padre lleva un cinturón negro.",
+     "en": "My father is wearing a black belt.",
+     "key": "cinturón"
+    },
+    {
+     "es": "El cinturón está encima de la mesa.",
+     "en": "The belt is on the table.",
+     "key": "cinturón"
+    }
+   ]
+  },
+  {
+   "id": "corbata",
+   "w": "la corbata",
+   "pos": "noun",
+   "level": "A2",
+   "en": "tie",
+   "s": [
+    {
+     "es": "Mi jefe siempre lleva corbata.",
+     "en": "My boss always wears a tie.",
+     "key": "corbata"
+    },
+    {
+     "es": "El niño lleva una corbata grande.",
+     "en": "The boy is wearing a big tie.",
+     "key": "corbata"
+    }
+   ]
+  },
+  {
+   "id": "pijama",
+   "w": "el pijama",
+   "pos": "noun",
+   "level": "A1",
+   "en": "pyjamas",
+   "s": [
+    {
+     "es": "Por la noche llevo pijama.",
+     "en": "At night I wear pyjamas.",
+     "key": "pijama"
+    },
+    {
+     "es": "El pijama del niño tiene estrellas.",
+     "en": "The boy's pyjamas have stars.",
+     "key": "pijama"
+    }
+   ]
+  },
+  {
+   "id": "llevar",
+   "w": "llevar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to wear",
+   "s": [
+    {
+     "es": "Ana lleva un vestido amarillo.",
+     "en": "Ana is wearing a yellow dress.",
+     "key": "lleva"
+    },
+    {
+     "es": "Mi abuelo lleva gafas.",
+     "en": "My grandfather wears glasses.",
+     "key": "lleva"
+    }
+   ]
+  },
+  {
+   "id": "ponerse",
+   "w": "ponerse",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to put on (clothes)",
+   "s": [
+    {
+     "es": "Él se pone el sombrero.",
+     "en": "He puts on his hat.",
+     "key": "se pone"
+    },
+    {
+     "es": "La niña se pone los zapatos.",
+     "en": "The girl puts on her shoes.",
+     "key": "se pone"
+    }
+   ]
+  },
+  {
+   "id": "quitarse",
+   "w": "quitarse",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to take off (clothes)",
+   "s": [
+    {
+     "es": "Hace calor y me quito la chaqueta.",
+     "en": "It's hot and I take off my jacket.",
+     "key": "me quito"
+    },
+    {
+     "es": "Me quito los zapatos en casa.",
+     "en": "I take off my shoes at home.",
+     "key": "Me quito"
+    }
+   ]
+  },
+  {
+   "id": "planchar",
+   "w": "planchar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to iron",
+   "s": [
+    {
+     "es": "Mi padre plancha una camisa.",
+     "en": "My father is ironing a shirt.",
+     "key": "plancha"
+    },
+    {
+     "es": "No me gusta planchar.",
+     "en": "I don't like ironing.",
+     "key": "planchar"
+    }
+   ]
+  },
+  {
+   "id": "doblar",
+   "w": "doblar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to fold",
+   "s": [
+    {
+     "es": "Doblo la ropa en la cama.",
+     "en": "I fold the clothes on the bed.",
+     "key": "Doblo"
+    },
+    {
+     "es": "Ella dobla las camisetas en la tienda.",
+     "en": "She folds the T-shirts in the shop.",
+     "key": "dobla"
+    }
+   ]
+  },
+  {
+   "id": "colgar",
+   "w": "colgar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to hang (up)",
+   "s": [
+    {
+     "es": "Cuelgo la camisa en el armario.",
+     "en": "I hang the shirt in the wardrobe.",
+     "key": "Cuelgo"
+    },
+    {
+     "es": "Ella cuelga la ropa al sol.",
+     "en": "She hangs the washing out in the sun.",
+     "key": "cuelga"
+    }
+   ]
+  },
+  {
+   "id": "rojo",
+   "w": "rojo",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "red",
+   "s": [
+    {
+     "es": "Mi coche es rojo.",
+     "en": "My car is red.",
+     "key": "rojo"
+    },
+    {
+     "es": "Las manzanas son rojas.",
+     "en": "The apples are red.",
+     "key": "rojas"
+    }
+   ]
+  },
+  {
+   "id": "azul",
+   "w": "azul",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "blue",
+   "s": [
+    {
+     "es": "El mar es azul.",
+     "en": "The sea is blue.",
+     "key": "azul"
+    },
+    {
+     "es": "Llevo unos pantalones azules.",
+     "en": "I'm wearing blue trousers.",
+     "key": "azules"
+    }
+   ]
+  },
+  {
+   "id": "verde",
+   "w": "verde",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "green",
+   "s": [
+    {
+     "es": "El árbol es verde.",
+     "en": "The tree is green.",
+     "key": "verde"
+    },
+    {
+     "es": "Ella lleva un sombrero verde.",
+     "en": "She is wearing a green hat.",
+     "key": "verde"
+    }
+   ]
+  },
+  {
+   "id": "amarillo",
+   "w": "amarillo",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "yellow",
+   "s": [
+    {
+     "es": "El sol es amarillo.",
+     "en": "The sun is yellow.",
+     "key": "amarillo"
+    },
+    {
+     "es": "El plátano es amarillo.",
+     "en": "The banana is yellow.",
+     "key": "amarillo"
+    }
+   ]
+  },
+  {
+   "id": "negro",
+   "w": "negro",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "black",
+   "s": [
+    {
+     "es": "El gato es negro.",
+     "en": "The cat is black.",
+     "key": "negro"
+    },
+    {
+     "es": "Mis zapatos son negros.",
+     "en": "My shoes are black.",
+     "key": "negros"
+    }
+   ]
+  },
+  {
+   "id": "blanco",
+   "w": "blanco",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "white",
+   "s": [
+    {
+     "es": "La nieve es blanca.",
+     "en": "The snow is white.",
+     "key": "blanca"
+    },
+    {
+     "es": "Mi perro es blanco.",
+     "en": "My dog is white.",
+     "key": "blanco"
+    }
+   ]
+  },
+  {
+   "id": "gris",
+   "w": "gris",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "grey",
+   "s": [
+    {
+     "es": "Hoy el cielo está gris.",
+     "en": "Today the sky is grey.",
+     "key": "gris"
+    },
+    {
+     "es": "Mi abuelo tiene el pelo gris.",
+     "en": "My grandfather has grey hair.",
+     "key": "gris"
+    }
+   ]
+  },
+  {
+   "id": "marron",
+   "w": "marrón",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "brown",
+   "s": [
+    {
+     "es": "El perro es marrón.",
+     "en": "The dog is brown.",
+     "key": "marrón"
+    },
+    {
+     "es": "Mis botas son marrones.",
+     "en": "My boots are brown.",
+     "key": "marrones"
+    }
+   ]
+  },
+  {
+   "id": "rosa",
+   "w": "rosa",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "pink",
+   "s": [
+    {
+     "es": "La niña lleva un vestido rosa.",
+     "en": "The girl is wearing a pink dress.",
+     "key": "rosa"
+    },
+    {
+     "es": "Tengo una taza rosa.",
+     "en": "I have a pink cup.",
+     "key": "rosa"
+    }
+   ]
+  },
+  {
+   "id": "naranja_color",
+   "w": "naranja",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "orange (colour)",
+   "s": [
+    {
+     "es": "Mi gato es naranja.",
+     "en": "My cat is orange.",
+     "key": "naranja"
+    },
+    {
+     "es": "La pelota es naranja.",
+     "en": "The ball is orange.",
+     "key": "naranja"
+    }
+   ]
+  },
+  {
+   "id": "morado",
+   "w": "morado",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "purple",
+   "s": [
+    {
+     "es": "Las uvas son moradas.",
+     "en": "The grapes are purple.",
+     "key": "moradas"
+    },
+    {
+     "es": "Ella lleva una bufanda morada.",
+     "en": "She is wearing a purple scarf.",
+     "key": "morada"
+    }
+   ]
+  },
+  {
+   "id": "nuevo",
+   "w": "nuevo",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "new",
+   "s": [
+    {
+     "es": "Mis zapatos nuevos están en la caja.",
+     "en": "My new shoes are in the box.",
+     "key": "nuevos"
+    },
+    {
+     "es": "Compro una camisa nueva.",
+     "en": "I'm buying a new shirt.",
+     "key": "nueva"
+    }
+   ]
+  },
+  {
+   "id": "bonito",
+   "w": "bonito",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "pretty, nice",
+   "s": [
+    {
+     "es": "El jardín es muy bonito.",
+     "en": "The garden is very pretty.",
+     "key": "bonito"
+    },
+    {
+     "es": "Tu sombrero es muy bonito.",
+     "en": "Your hat is very nice.",
+     "key": "bonito"
+    }
+   ]
+  },
+  {
+   "id": "oscuro",
+   "w": "oscuro",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "dark",
+   "s": [
+    {
+     "es": "La habitación está muy oscura.",
+     "en": "The room is very dark.",
+     "key": "oscura"
+    },
+    {
+     "es": "Su abrigo es azul oscuro.",
+     "en": "His coat is dark blue.",
+     "key": "oscuro"
+    }
+   ]
+  },
+  {
+   "id": "comodo",
+   "w": "cómodo",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "comfortable",
+   "s": [
+    {
+     "es": "Este sofá es muy cómodo.",
+     "en": "This sofa is very comfortable.",
+     "key": "cómodo"
+    },
+    {
+     "es": "Mis zapatillas son cómodas.",
+     "en": "My slippers are comfortable.",
+     "key": "cómodas"
+    }
+   ]
+  },
+  {
+   "id": "a_rayas",
+   "w": "a rayas",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "striped",
+   "s": [
+    {
+     "es": "Llevo una camiseta a rayas.",
+     "en": "I'm wearing a striped T-shirt.",
+     "key": "a rayas"
+    },
+    {
+     "es": "Tengo unos calcetines a rayas.",
+     "en": "I have some striped socks.",
+     "key": "a rayas"
+    }
+   ]
+  },
+  {
+   "id": "quedar_bien",
+   "w": "quedar bien",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "to fit, to suit",
+   "s": [
+    {
+     "es": "Esa camisa te queda bien.",
+     "en": "That shirt suits you.",
+     "key": "queda bien"
+    },
+    {
+     "es": "Los zapatos no me quedan bien.",
+     "en": "The shoes don't fit me.",
+     "key": "quedan bien"
+    }
+   ]
+  },
+  {
+   "id": "de_que_color",
+   "w": "¿de qué color?",
+   "pos": "question",
+   "level": "A1",
+   "en": "what colour?",
+   "s": [
+    {
+     "es": "¿De qué color quieres la camiseta?",
+     "en": "What colour do you want the T-shirt in?",
+     "key": "De qué color"
+    },
+    {
+     "es": "¿De qué color pinto la pared?",
+     "en": "What colour shall I paint the wall?",
+     "key": "De qué color"
+    }
+   ]
+  },
+  {
+   "id": "ni",
+   "w": "ni... ni",
+   "pos": "conjunction",
+   "level": "A2",
+   "en": "neither... nor",
+   "s": [
+    {
+     "es": "No llevo ni abrigo ni bufanda.",
+     "en": "I'm wearing neither a coat nor a scarf.",
+     "key": "ni"
+    },
+    {
+     "es": "El niño no lleva ni zapatos ni calcetines.",
+     "en": "The boy is wearing neither shoes nor socks.",
+     "key": "ni"
+    }
+   ]
+  },
+  {
+   "id": "al_reves",
+   "w": "al revés",
+   "pos": "adverb",
+   "level": "A2",
+   "en": "upside down, the wrong way round",
+   "s": [
+    {
+     "es": "El cuadro está al revés.",
+     "en": "The picture is upside down.",
+     "key": "al revés"
+    },
+    {
+     "es": "Las sillas están al revés en la mesa.",
+     "en": "The chairs are upside down on the table.",
+     "key": "al revés"
+    }
+   ]
+  }
+ ]
+}
