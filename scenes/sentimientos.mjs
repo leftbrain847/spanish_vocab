@@ -902,22 +902,6 @@ export default {
       subj: k.R(50, 196, 84, 40, PAL.grayL, 8) + fig(k, c) + k.R(c.x - 16, c.y - 50, 14, 10, PAL.paper, 3) + k.D(`<path d="M${c.x - 14},${c.y - 45} h10" stroke="${PAL.red2}" stroke-width="3"/>`) + fig(k, m),
     };
   },
-  ay_1: (k) => {
-    const { PAL } = k, o = { x: 120, y: 236, s: 1.3, top: PAL.orange, hair: "short", hc: PAL.hair.black, skin: PAL.skin[2], legs: "hop", mood: "pain", arms: ["out", [26, 16]] };
-    const [fx, fy] = [o.x + 26 * o.s, o.y - 10 * o.s];
-    return {
-      bg: k.bg.living({ frame: true }),
-      subj: k.table(170, 160, 110, 64) + k.R(196, 116, 4, 44, PAL.grayD) + fig(k, o) + k.C(fx + 8, fy, 6, PAL.red2) + star(k, fx + 24, fy - 18, .8) + star(k, fx - 4, fy - 30, .6) + star(k, fx + 34, fy + 4, .6) + k.R(140, 226, 18, 12, PAL.blue2, 2),
-    };
-  },
-  ay_2: (k) => {
-    const { PAL } = k, o = { x: 150, y: 244, s: 1.35, top: PAL.blue, hair: "short", hc: PAL.hair.brown, hat: "beanie", mood: "cold", arms: ["hug", "hug"] };
-    const [hx, hy, r] = headAt(o);
-    return {
-      bg: `<rect width="300" height="300" fill="${PAL.grayL}"/>` + k.P("M0,200 C80,184 170,214 300,194 V300 H0Z", PAL.white) + k.tree(40, 206, .7) + k.C(40, 128, 20, PAL.white) + k.tree(266, 200, .55) + k.C(266, 140, 16, PAL.white),
-      subj: fig(k, o) + k.L(`M${o.x - 24},${o.y - 128} Q${o.x},${o.y - 116} ${o.x + 24},${o.y - 128} M${o.x + 12},${o.y - 124} l6,36`, PAL.red2, 10) + shake(k, hx, hy + 30, 50, r + 30) + flakes(k, [[40, 40], [100, 24], [210, 30], [262, 70], [30, 90], [250, 120], [90, 150], [210, 160]]),
-    };
-  },
   que_pena_1: (k) => {
     const { PAL } = k, o = { x: 140, y: 240, s: 1.35, age: "kid", hair: "kid", hc: PAL.hair.black, skin: PAL.skin[3], top: PAL.gold, bottom: PAL.blue, shoes: PAL.red2, mood: "sad", arms: ["down", [30, 76]] };
     const [bx, by] = handAt(o, 1);
@@ -946,22 +930,6 @@ export default {
     return {
       bg: k.bg.outdoor({ trees: false }) + k.D(`<path d="M0,226 C100,212 200,242 300,222" stroke="#fff" stroke-width="3" fill="none"/>`) + goal(k, 220, 200, 70, 40),
       subj: fig(k, t(60, 230, 1.1, { hc: PAL.hair.blond })) + fig(k, t(244, 230, 1.1, { hair: "pony", hc: PAL.hair.brown, skin: PAL.skin[1] })) + fig(k, c) + trophy(k, tx, ty + 6, .8) + confetti(k, 20, 20, 260, 80, 16),
-    };
-  },
-  mal_1: (k) => {
-    const { PAL } = k;
-    return {
-      bg: `<rect width="300" height="300" fill="${PAL.lilac}"/>` + k.R(0, 236, 300, 64, PAL.blue) + nightWin(k, 26, 30, 60, 52) + clockAt(k, 130, 50, 16, 2, 0) + k.R(268, 0, 32, 236, PAL.purple) + k.D(`<path d="M268,0 V236" stroke="${PAL.navy}" stroke-width="3"/>`),
-      subj: inBed(k, 20, 238, 200, { mood: "tired", hair: "kid", hc: PAL.hair.brown, r: 30, blanket: PAL.teal, look: 1 }) + note(k, 250, 100, 1.1, PAL.redD) + note(k, 216, 70, .9, PAL.redD) + note(k, 232, 140, .8, PAL.redD) + k.line("M282,90 l-8,8 l8,8 l-8,8 M282,140 l-8,8 l8,8", PAL.redD, 3),
-    };
-  },
-  mal_2: (k) => {
-    const { PAL } = k, b = { x: 96, y: 240, s: 1.3, top: PAL.orange, hair: "spiky", hc: PAL.hair.black, skin: PAL.skin[2], mood: "sing", arms: ["out", [30, 108, "e"]] },
-      s = { x: 228, y: 240, s: 1.2, top: PAL.teal, hair: "pony", hc: PAL.hair.black, skin: PAL.skin[2], mood: "pain", arms: ["ear", "ear"] };
-    const [mx, my] = handAt(b, 1);
-    return {
-      bg: k.bg.living({ frame: true }),
-      subj: fig(k, b) + k.R(mx - 4, my - 4, 8, 26, PAL.dark, 3) + k.C(mx, my - 8, 9, PAL.grayD) + fig(k, s) + k.g("rotate(-25 160 90)", note(k, 160, 90, 1, PAL.ink)) + k.g("rotate(30 190 60)", note(k, 190, 60, .9, PAL.ink)) + k.g("rotate(-40 150 40)", note(k, 150, 40, .8, PAL.ink)) + k.line("M140,120 l10,-6 l4,10 l10,-8", PAL.red2, 3),
     };
   },
 };
