@@ -1,0 +1,210 @@
+{ "words": [
+  { "id": "ciudad", "w": "la ciudad", "pos": "noun", "level": "A1", "en": "city",
+    "s": [
+      { "es": "La ciudad tiene edificios muy altos.", "en": "The city has very tall buildings.", "key": "ciudad" },
+      { "es": "Por la noche, la ciudad tiene muchas luces.", "en": "At night, the city has lots of lights.", "key": "ciudad" } ] },
+  { "id": "pueblo", "w": "el pueblo", "pos": "noun", "level": "A1", "en": "village, small town",
+    "s": [
+      { "es": "Mi abuela vive en un pueblo pequeño.", "en": "My grandmother lives in a small village.", "key": "pueblo" },
+      { "es": "El pueblo está en la montaña.", "en": "The village is in the mountains.", "key": "pueblo" } ] },
+  { "id": "calle", "w": "la calle", "pos": "noun", "level": "A1", "en": "street",
+    "s": [
+      { "es": "Hay muchos coches en la calle.", "en": "There are lots of cars on the street.", "key": "calle" },
+      { "es": "Los niños juegan al fútbol en la calle.", "en": "The children play football in the street.", "key": "calle" } ] },
+  { "id": "plaza", "w": "la plaza", "pos": "noun", "level": "A1", "en": "town square",
+    "s": [
+      { "es": "La gente pasea por la plaza.", "en": "People stroll around the square.", "key": "plaza" },
+      { "es": "Tomamos un café en la plaza.", "en": "We have a coffee in the square.", "key": "plaza" } ] },
+  { "id": "parque", "w": "el parque", "pos": "noun", "level": "A1", "en": "park",
+    "s": [
+      { "es": "El perro corre en el parque.", "en": "The dog runs in the park.", "key": "parque" },
+      { "es": "Leo un libro en el parque.", "en": "I read a book in the park.", "key": "parque" } ] },
+  { "id": "tienda", "w": "la tienda", "pos": "noun", "level": "A1", "en": "shop, store",
+    "s": [
+      { "es": "Compro una camiseta en la tienda.", "en": "I buy a T-shirt at the shop.", "key": "tienda" },
+      { "es": "La tienda está cerrada hoy.", "en": "The shop is closed today.", "key": "tienda" } ] },
+  { "id": "mercado", "w": "el mercado", "pos": "noun", "level": "A1", "en": "market",
+    "s": [
+      { "es": "Compramos fruta en el mercado.", "en": "We buy fruit at the market.", "key": "mercado" },
+      { "es": "En el mercado venden pescado fresco.", "en": "They sell fresh fish at the market.", "key": "mercado" } ] },
+  { "id": "banco", "w": "el banco", "pos": "noun", "level": "A1", "en": "bank",
+    "s": [
+      { "es": "Saco dinero en el banco.", "en": "I take out money at the bank.", "key": "banco" },
+      { "es": "Mi hermana trabaja en un banco.", "en": "My sister works at a bank.", "key": "banco" } ] },
+  { "id": "hospital", "w": "el hospital", "pos": "noun", "level": "A1", "en": "hospital",
+    "s": [
+      { "es": "La ambulancia llega al hospital.", "en": "The ambulance arrives at the hospital.", "key": "hospital" },
+      { "es": "Mi madre es enfermera en el hospital.", "en": "My mother is a nurse at the hospital.", "key": "hospital" } ] },
+  { "id": "farmacia", "w": "la farmacia", "pos": "noun", "level": "A1", "en": "pharmacy, chemist's",
+    "s": [
+      { "es": "Compro medicina en la farmacia.", "en": "I buy medicine at the pharmacy.", "key": "farmacia" },
+      { "es": "La farmacia está abierta toda la noche.", "en": "The pharmacy is open all night.", "key": "farmacia" } ] },
+  { "id": "iglesia", "w": "la iglesia", "pos": "noun", "level": "A1", "en": "church",
+    "s": [
+      { "es": "La boda es en la iglesia.", "en": "The wedding is at the church.", "key": "iglesia" },
+      { "es": "Hay una iglesia pequeña en mi pueblo.", "en": "There is a small church in my village.", "key": "iglesia" } ] },
+  { "id": "museo", "w": "el museo", "pos": "noun", "level": "A1", "en": "museum",
+    "s": [
+      { "es": "Vemos cuadros en el museo.", "en": "We look at paintings in the museum.", "key": "museo" },
+      { "es": "El museo tiene un dinosaurio enorme.", "en": "The museum has a huge dinosaur.", "key": "museo" } ] },
+  { "id": "biblioteca", "w": "la biblioteca", "pos": "noun", "level": "A1", "en": "library",
+    "s": [
+      { "es": "Estudio en la biblioteca por la tarde.", "en": "I study at the library in the afternoon.", "key": "biblioteca" },
+      { "es": "En la biblioteca hay mucho silencio.", "en": "It is very quiet in the library.", "key": "biblioteca" } ] },
+  { "id": "hotel", "w": "el hotel", "pos": "noun", "level": "A1", "en": "hotel",
+    "s": [
+      { "es": "Dormimos dos noches en el hotel.", "en": "We sleep two nights at the hotel.", "key": "hotel" },
+      { "es": "El hotel tiene una piscina azul.", "en": "The hotel has a blue swimming pool.", "key": "hotel" } ] },
+  { "id": "edificio", "w": "el edificio", "pos": "noun", "level": "A1", "en": "building",
+    "s": [
+      { "es": "Vivo en un edificio de diez pisos.", "en": "I live in a ten-storey building.", "key": "edificio" },
+      { "es": "Están construyendo un edificio nuevo.", "en": "They are building a new building.", "key": "edificio" } ] },
+  { "id": "esquina", "w": "la esquina", "pos": "noun", "level": "A1", "en": "corner (of a street)",
+    "s": [
+      { "es": "Te espero en la esquina.", "en": "I'll wait for you on the corner.", "key": "esquina" },
+      { "es": "Hay una cafetería en la esquina.", "en": "There is a café on the corner.", "key": "esquina" } ] },
+  { "id": "semaforo", "w": "el semáforo", "pos": "noun", "level": "A1", "en": "traffic light",
+    "s": [
+      { "es": "El semáforo está en rojo.", "en": "The traffic light is red.", "key": "semáforo" },
+      { "es": "Cruzamos cuando el semáforo está en verde.", "en": "We cross when the light is green.", "key": "semáforo" } ] },
+  { "id": "cerca", "w": "cerca", "pos": "adverb", "level": "A1", "en": "near, close by",
+    "s": [
+      { "es": "El hotel está muy cerca.", "en": "The hotel is very close.", "key": "cerca" },
+      { "es": "La playa está cerca, vamos andando.", "en": "The beach is close, let's walk.", "key": "cerca" } ] },
+  { "id": "lejos", "w": "lejos", "pos": "adverb", "level": "A1", "en": "far, far away",
+    "s": [
+      { "es": "La montaña está muy lejos.", "en": "The mountain is very far away.", "key": "lejos" },
+      { "es": "Mi oficina está lejos de casa.", "en": "My office is far from home.", "key": "lejos" } ] },
+  { "id": "a_la_derecha", "w": "a la derecha", "pos": "phrase", "level": "A1", "en": "on the right, to the right",
+    "s": [
+      { "es": "El banco está a la derecha.", "en": "The bank is on the right.", "key": "a la derecha" },
+      { "es": "Gira a la derecha en el semáforo.", "en": "Turn right at the traffic light.", "key": "a la derecha" } ] },
+  { "id": "a_la_izquierda", "w": "a la izquierda", "pos": "phrase", "level": "A1", "en": "on the left, to the left",
+    "s": [
+      { "es": "La farmacia está a la izquierda.", "en": "The pharmacy is on the left.", "key": "a la izquierda" },
+      { "es": "El coche gira a la izquierda.", "en": "The car turns left.", "key": "a la izquierda" } ] },
+  { "id": "todo_recto", "w": "todo recto", "pos": "adverb", "level": "A1", "en": "straight ahead",
+    "s": [
+      { "es": "Siga todo recto por esta calle.", "en": "Go straight ahead along this street.", "key": "todo recto" },
+      { "es": "El museo está todo recto.", "en": "The museum is straight ahead.", "key": "todo recto" } ] },
+  { "id": "buscar", "w": "buscar", "pos": "verb", "level": "A1", "en": "to look for",
+    "s": [
+      { "es": "Busco la parada del autobús.", "en": "I'm looking for the bus stop.", "key": "Busco" },
+      { "es": "El perro busca su pelota.", "en": "The dog is looking for its ball.", "key": "busca" } ] },
+  { "id": "encontrar", "w": "encontrar", "pos": "verb", "level": "A1", "en": "to find",
+    "s": [
+      { "es": "Encuentro una moneda en la calle.", "en": "I find a coin in the street.", "key": "Encuentro" },
+      { "es": "Por fin encontramos el hotel.", "en": "At last we find the hotel.", "key": "encontramos" } ] },
+  { "id": "supermercado", "w": "el supermercado", "pos": "noun", "level": "A1", "en": "supermarket",
+    "s": [
+      { "es": "Compro leche en el supermercado.", "en": "I buy milk at the supermarket.", "key": "supermercado" },
+      { "es": "El supermercado abre a las ocho.", "en": "The supermarket opens at eight.", "key": "supermercado" } ] },
+  { "id": "panaderia", "w": "la panadería", "pos": "noun", "level": "A1", "en": "bakery",
+    "s": [
+      { "es": "Compro pan en la panadería.", "en": "I buy bread at the bakery.", "key": "panadería" },
+      { "es": "La panadería huele muy bien.", "en": "The bakery smells very good.", "key": "panadería" } ] },
+  { "id": "puente", "w": "el puente", "pos": "noun", "level": "A2", "en": "bridge",
+    "s": [
+      { "es": "El puente cruza el río.", "en": "The bridge crosses the river.", "key": "puente" },
+      { "es": "Caminamos por un puente pequeño.", "en": "We walk across a small bridge.", "key": "puente" } ] },
+  { "id": "fuente", "w": "la fuente", "pos": "noun", "level": "A2", "en": "fountain",
+    "s": [
+      { "es": "Hay una fuente en la plaza.", "en": "There is a fountain in the square.", "key": "fuente" },
+      { "es": "El niño bebe agua de la fuente.", "en": "The boy drinks water from the fountain.", "key": "fuente" } ] },
+  { "id": "acera", "w": "la acera", "pos": "noun", "level": "A2", "en": "pavement, sidewalk",
+    "s": [
+      { "es": "Camina por la acera, no por la calle.", "en": "Walk on the pavement, not in the street.", "key": "acera" },
+      { "es": "El perro duerme en la acera.", "en": "The dog sleeps on the pavement.", "key": "acera" } ] },
+  { "id": "barrio", "w": "el barrio", "pos": "noun", "level": "A1", "en": "neighbourhood",
+    "s": [
+      { "es": "Mi barrio es muy tranquilo.", "en": "My neighbourhood is very quiet.", "key": "barrio" },
+      { "es": "En este barrio hay muchos restaurantes.", "en": "There are lots of restaurants in this neighbourhood.", "key": "barrio" } ] },
+  { "id": "centro", "w": "el centro", "pos": "noun", "level": "A1", "en": "town centre, downtown",
+    "s": [
+      { "es": "Vamos al centro de la ciudad.", "en": "Let's go to the city centre.", "key": "centro" },
+      { "es": "El centro está lleno de gente.", "en": "The centre is full of people.", "key": "centro" } ] },
+  { "id": "mapa", "w": "el mapa", "pos": "noun", "level": "A1", "en": "map",
+    "s": [
+      { "es": "Miro el mapa de la ciudad.", "en": "I look at the city map.", "key": "mapa" },
+      { "es": "Hay un mapa grande en la estación.", "en": "There is a big map in the station.", "key": "mapa" } ] },
+  { "id": "parada", "w": "la parada", "pos": "noun", "level": "A1", "en": "stop (bus stop)",
+    "s": [
+      { "es": "Espero el autobús en la parada.", "en": "I wait for the bus at the stop.", "key": "parada" },
+      { "es": "El autobús llega a la parada.", "en": "The bus arrives at the stop.", "key": "parada" } ] },
+  { "id": "paso_de_cebra", "w": "el paso de cebra", "pos": "noun", "level": "A2", "en": "zebra crossing, crosswalk",
+    "s": [
+      { "es": "Cruzo la calle por el paso de cebra.", "en": "I cross the street at the zebra crossing.", "key": "paso de cebra" },
+      { "es": "Hay un paso de cebra delante del colegio.", "en": "There is a zebra crossing in front of the school.", "key": "paso de cebra" } ] },
+  { "id": "direccion", "w": "la dirección", "pos": "noun", "level": "A2", "en": "address",
+    "s": [
+      { "es": "Escribo la dirección en la carta.", "en": "I write the address on the letter.", "key": "dirección" },
+      { "es": "Mi dirección es calle Mayor, ocho.", "en": "My address is 8 Mayor Street.", "key": "dirección" } ] },
+  { "id": "torre", "w": "la torre", "pos": "noun", "level": "A2", "en": "tower",
+    "s": [
+      { "es": "La torre es más alta que los árboles.", "en": "The tower is taller than the trees.", "key": "torre" },
+      { "es": "La torre del reloj está en la plaza.", "en": "The clock tower is in the square.", "key": "torre" } ] },
+  { "id": "estatua", "w": "la estatua", "pos": "noun", "level": "A2", "en": "statue",
+    "s": [
+      { "es": "Hay una estatua en el parque.", "en": "There is a statue in the park.", "key": "estatua" },
+      { "es": "Un pájaro descansa en la estatua.", "en": "A bird rests on the statue.", "key": "estatua" } ] },
+  { "id": "turista", "w": "el turista", "pos": "noun", "level": "A2", "en": "tourist",
+    "s": [
+      { "es": "El turista hace una foto de la torre.", "en": "The tourist takes a photo of the tower.", "key": "turista" },
+      { "es": "Hay muchos turistas en la plaza.", "en": "There are many tourists in the square.", "key": "turistas" } ] },
+  { "id": "cruzar", "w": "cruzar", "pos": "verb", "level": "A2", "en": "to cross",
+    "s": [
+      { "es": "La abuela cruza la calle despacio.", "en": "Grandma crosses the street slowly.", "key": "cruza" },
+      { "es": "Cruzamos el río en barco.", "en": "We cross the river by boat.", "key": "Cruzamos" } ] },
+  { "id": "seguir", "w": "seguir", "pos": "verb", "level": "A2", "en": "to follow, to keep going",
+    "s": [
+      { "es": "Los turistas siguen a la guía.", "en": "The tourists follow the guide.", "key": "siguen" },
+      { "es": "El perro sigue a su dueño.", "en": "The dog follows its owner.", "key": "sigue" } ] },
+  { "id": "visitar", "w": "visitar", "pos": "verb", "level": "A1", "en": "to visit",
+    "s": [
+      { "es": "Visito a mi abuela los domingos.", "en": "I visit my grandmother on Sundays.", "key": "Visito" },
+      { "es": "Visitamos un castillo en verano.", "en": "We visit a castle in summer.", "key": "Visitamos" } ] },
+  { "id": "aparcar", "w": "aparcar", "pos": "verb", "level": "A2", "en": "to park (a car)",
+    "s": [
+      { "es": "Aparco el coche delante del banco.", "en": "I park the car in front of the bank.", "key": "Aparco" },
+      { "es": "Aquí no se puede aparcar.", "en": "You can't park here.", "key": "aparcar" } ] },
+  { "id": "ruidoso", "w": "ruidoso", "pos": "adjective", "level": "A2", "en": "noisy, loud",
+    "s": [
+      { "es": "Esta calle es muy ruidosa.", "en": "This street is very noisy.", "key": "ruidosa" },
+      { "es": "Mi vecino es muy ruidoso.", "en": "My neighbour is very noisy.", "key": "ruidoso" } ] },
+  { "id": "moderno", "w": "moderno", "pos": "adjective", "level": "A2", "en": "modern",
+    "s": [
+      { "es": "El hotel nuevo es muy moderno.", "en": "The new hotel is very modern.", "key": "moderno" },
+      { "es": "Mi abuelo tiene un teléfono moderno.", "en": "My grandfather has a modern phone.", "key": "moderno" } ] },
+  { "id": "antiguo", "w": "antiguo", "pos": "adjective", "level": "A2", "en": "old, ancient, antique",
+    "s": [
+      { "es": "La iglesia es muy antigua.", "en": "The church is very old.", "key": "antigua" },
+      { "es": "Mi padre tiene un coche antiguo.", "en": "My father has an antique car.", "key": "antiguo" } ] },
+  { "id": "famoso", "w": "famoso", "pos": "adjective", "level": "A2", "en": "famous",
+    "s": [
+      { "es": "Una actriz famosa sale del hotel.", "en": "A famous actress comes out of the hotel.", "key": "famosa" },
+      { "es": "Este restaurante es muy famoso.", "en": "This restaurant is very famous.", "key": "famoso" } ] },
+  { "id": "enfrente_de", "w": "enfrente de", "pos": "preposition", "level": "A2", "en": "opposite, across from",
+    "s": [
+      { "es": "La farmacia está enfrente del banco.", "en": "The pharmacy is opposite the bank.", "key": "enfrente del" },
+      { "es": "Hay una cafetería enfrente de mi casa.", "en": "There is a café across from my house.", "key": "enfrente de" } ] },
+  { "id": "junto_a", "w": "junto a", "pos": "preposition", "level": "A2", "en": "next to, beside",
+    "s": [
+      { "es": "El perro duerme junto a la puerta.", "en": "The dog sleeps next to the door.", "key": "junto a" },
+      { "es": "Mi bici está junto al árbol.", "en": "My bike is next to the tree.", "key": "junto al" } ] },
+  { "id": "ahi", "w": "ahí", "pos": "adverb", "level": "A1", "en": "there (near you)",
+    "s": [
+      { "es": "La parada está ahí, mira.", "en": "The stop is there, look.", "key": "ahí" },
+      { "es": "Pon la bolsa ahí, en el suelo.", "en": "Put the bag there, on the floor.", "key": "ahí" } ] },
+  { "id": "algun", "w": "algún", "pos": "determiner", "level": "A2", "en": "any, some (one)",
+    "s": [
+      { "es": "¿Hay algún banco por aquí?", "en": "Is there a bank around here?", "key": "algún" },
+      { "es": "¿Tiene algún mapa de la ciudad?", "en": "Do you have a map of the city?", "key": "algún" } ] },
+  { "id": "cuidado", "w": "¡cuidado!", "pos": "interjection", "level": "A1", "en": "careful! watch out!",
+    "s": [
+      { "es": "¡Cuidado, viene un coche!", "en": "Watch out, a car is coming!", "key": "Cuidado" },
+      { "es": "¡Cuidado con el perro!", "en": "Beware of the dog!", "key": "Cuidado" } ] },
+  { "id": "por_donde_se_va", "w": "¿por dónde se va?", "pos": "phrase", "level": "A2", "en": "which way is it to...?",
+    "s": [
+      { "es": "Perdone, ¿por dónde se va al museo?", "en": "Excuse me, which way is the museum?", "key": "por dónde se va" },
+      { "es": "¿Por dónde se va a la playa?", "en": "Which way is it to the beach?", "key": "Por dónde se va" } ] }
+] }
