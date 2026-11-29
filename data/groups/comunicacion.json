@@ -343,25 +343,6 @@
    ]
   },
   {
-   "id": "repetir",
-   "w": "repetir",
-   "pos": "verb",
-   "level": "A2",
-   "en": "to repeat",
-   "s": [
-    {
-     "es": "¿Puede repetir, por favor?",
-     "en": "Can you repeat that, please?",
-     "key": "repetir"
-    },
-    {
-     "es": "El loro repite todo.",
-     "en": "The parrot repeats everything.",
-     "key": "repite"
-    }
-   ]
-  },
-  {
    "id": "mentir",
    "w": "mentir",
    "pos": "verb",
@@ -483,8 +464,8 @@
    "en": "lie",
    "s": [
     {
-     "es": "Con cada mentira, la nariz de Pinocho crece.",
-     "en": "With every lie, Pinocchio's nose grows.",
+     "es": "Cuando dice una mentira, le crece la nariz.",
+     "en": "When he tells a lie, his nose grows.",
      "key": "mentira"
     },
     {

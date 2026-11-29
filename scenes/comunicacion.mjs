@@ -549,25 +549,6 @@ export default {
     };
   },
   // ---------- repetir ----------
-  repetir_1: (k) => {
-    const h = X(k), P = k.PAL;
-    return {
-      bg: k.bg.store(),
-      subj: h.P({ x: 236, y: 236, hair: "short", hc: h.HC.black, skin: h.S[2], top: P.red2, bottom: P.dark, apron: true, mood: "laugh" }) + h.counter(176, 236, 120, 70)
-        + h.P({ x: 86, y: 236, hair: "bun", hc: h.HC.blond, top: P.green, bottom: P.navy, mood: "wow", arms: ["down", [112, 112]] })
-        + h.say(80, 46, 90, 58, 92, 86, h.repeat(66, 50, 13) + h.qmark(104, 46, .8)) + h.say(234, 54, 64, 40, 232, 86, h.dots(234, 54)),
-    };
-  },
-  repetir_2: (k) => {
-    const h = X(k), P = k.PAL;
-    return {
-      bg: k.bg.living({ frame: false }) + k.window(130, 30, 50, 44),
-      subj: h.P({ x: 76, y: 236, hair: "short", hc: h.HC.brown, glasses: true, top: P.blue2, bottom: P.dark, mood: "laugh", arms: ["down", "out"] })
-        + h.perch(222, 172) + h.parrot(222, 138, 1)
-        + h.say(70, 52, 80, 58, 80, 88, k.food.apple(70, 54, .52)) + h.say(236, 52, 80, 58, 232, 98, k.food.apple(236, 54, .52)),
-    };
-  },
-  // ---------- mentir ----------
   mentir_1: (k) => {
     const h = X(k), P = k.PAL;
     return {
@@ -685,12 +666,12 @@ export default {
   },
   // ---------- la mentira ----------
   la_mentira_1: (k) => {
-    const h = X(k), P = k.PAL, o = { x: 110, y: 236, age: "kid", s: 1.1, skin: P.woodLL, hair: "kid", hc: P.brownD, top: P.red2, bottom: P.gold, arms: ["down", "hip"] };
+    const h = X(k), P = k.PAL, o = { x: 110, y: 236, age: "kid", s: 1.1, skin: P.skin[1], hair: "short", hc: P.hair.black, top: P.teal, bottom: P.navy, arms: ["down", "hip"] };
     const { x, y, r } = h.head(o);
     return {
-      bg: k.bg.room({ wall: P.wall3 }) + h.shelf(200, 150, 90, 86, 3) + h.plank(20, 210, 70, 12, -10) + h.plank(30, 222, 60, 12, 4),
-      subj: h.P(o) + k.P(`M${x - r * .9},${y - r * .5} Q${x},${y - r * 2.2} ${x + r * .9},${y - r * .5}Z`, P.gold)
-        + k.P(`M${x + 2},${y - 2} L${x + 128},${y + 2} L${x + 2},${y + 8}Z`, P.woodLL) + k.E(x + 104, y - 6, 8, 4, P.leaf, -30) + k.L(`M${x + 100},${y + 1} l2,-6`, P.leafD, 2),
+      bg: k.bg.room({ wall: P.wall3 }) + h.shelf(200, 150, 90, 86, 3),
+      subj: h.P(o)
+        + k.P(`M${x + 2},${y - 2} L${x + 128},${y + 2} L${x + 2},${y + 8}Z`, P.skin[1]),
     };
   },
   la_mentira_2: (k) => {
