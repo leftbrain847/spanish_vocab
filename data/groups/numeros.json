@@ -571,44 +571,6 @@
    ]
   },
   {
-   "id": "nadie",
-   "w": "nadie",
-   "pos": "pronoun",
-   "level": "A1",
-   "en": "nobody, no one",
-   "s": [
-    {
-     "es": "No hay nadie en el parque.",
-     "en": "There is nobody in the park.",
-     "key": "nadie"
-    },
-    {
-     "es": "Nadie contesta el teléfono.",
-     "en": "Nobody answers the phone.",
-     "key": "Nadie"
-    }
-   ]
-  },
-  {
-   "id": "alguien",
-   "w": "alguien",
-   "pos": "pronoun",
-   "level": "A1",
-   "en": "somebody, someone",
-   "s": [
-    {
-     "es": "Alguien está en la puerta.",
-     "en": "Someone is at the door.",
-     "key": "Alguien"
-    },
-    {
-     "es": "Hay alguien detrás del árbol.",
-     "en": "There is someone behind the tree.",
-     "key": "alguien"
-    }
-   ]
-  },
-  {
    "id": "cada",
    "w": "cada",
    "pos": "determiner",

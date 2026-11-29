@@ -534,26 +534,6 @@ export default {
       + k.D(`<ellipse cx="108" cy="228" rx="7" ry="5" fill="${P.gold}"/><ellipse cx="128" cy="228" rx="7" ry="5" fill="${P.gold}"/><circle cx="108" cy="228" r="2.4" fill="${P.ink}"/><circle cx="128" cy="228" r="2.4" fill="${P.ink}"/>`)
       + k.person({ x: 258, y: 236, s: .95, age: "kid", hair: "kid", top: P.blueL, bottom: P.blueL, shoes: P.blueL, arms: ["point", "down"], mood: "wow" }),
   })),
-  nadie_1: S((k, H, P) => ({
-    bg: k.bg.park(),
-    subj: H.bench(40, 242, 120) + k.L("M196,246 L212,112 H268 L284,246", P.red2, 6) + k.line("M228,112 V200 M252,112 V200", P.grayD, 2) + k.R(222, 198, 36, 8, P.wood, 2)
-      + k.E(96, 250, 7, 4, P.orange, 30) + k.E(150, 270, 7, 4, P.gold, -20),
-  })),
-  nadie_2: S((k, H, P) => ({
-    bg: k.bg.living({ frame: true }),
-    subj: k.sofa(124, 236, 160, P.lilac) + k.R(16, 174, 84, 10, P.woodL, 3) + k.R(24, 184, 8, 52, P.wood, 2) + k.R(84, 184, 8, 52, P.wood, 2) + H.landline(58, 174, true),
-  })),
-  alguien_1: S((k, H, P) => ({
-    bg: k.bg.living({ frame: false }) + k.plant(140, 236, .7),
-    subj: k.door(24, 236, 88, 176, P.woodL) + k.R(36, 74, 64, 60, P.blueL, 3) + k.C(68, 100, 13, P.dark) + k.P("M44,134 Q46,114 68,114 Q90,114 92,134Z", P.dark)
-      + k.line("M118,120 q8,6 0,12 M126,114 q12,12 0,24", P.ink, 2.4)
-      + k.person({ x: 236, y: 236, s: .95, hair: "long", hc: P.hair.blond, top: P.red2, arms: ["point", "down"], mood: "wow" }),
-  })),
-  alguien_2: S((k, H, P) => ({
-    bg: k.bg.park({ trees: false }),
-    subj: k.person({ x: 186, y: 250, s: .85, hair: "short", hc: P.hair.black, top: P.gold, bottom: P.blue, arms: ["front", "down"], mood: "wink" }) + H.bigTree(150, 252, 66, 170)
-      + k.person({ x: 50, y: 262, s: .8, age: "kid", hair: "pony", hc: P.hair.red, top: P.teal, arms: ["head", "head"], mood: "sleep" }),
-  })),
   cada_1: S((k, H, P) => ({
     bg: k.bg.park({ trees: false }),
     subj: [[60, P.red2, P.red2], [150, P.blue2, P.blue2], [240, P.gold, P.gold]].map(([x, c], i) =>
