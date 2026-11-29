@@ -704,25 +704,6 @@
    ]
   },
   {
-   "id": "la_docena",
-   "w": "la docena",
-   "pos": "noun",
-   "level": "A2",
-   "en": "dozen",
-   "s": [
-    {
-     "es": "Compro una docena de huevos.",
-     "en": "I buy a dozen eggs.",
-     "key": "docena"
-    },
-    {
-     "es": "Hay una docena de galletas en la bandeja.",
-     "en": "There are a dozen cookies on the tray.",
-     "key": "docena"
-    }
-   ]
-  },
-  {
    "id": "el_numero",
    "w": "el número",
    "pos": "noun",

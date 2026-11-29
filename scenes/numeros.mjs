@@ -608,16 +608,6 @@ export default {
     subj: k.line("M30,90 Q150,112 280,88", P.grayD, 2) + H.sock(112, 100, P.red2, 1) + H.sock(168, 102, P.red2, 1) + H.peg(118, 100) + H.peg(174, 102)
       + k.R(220, 96, 48, 70, P.blue2, 4) + H.peg(244, 96),
   })),
-  la_docena_1: S((k, H, P) => ({
-    bg: k.bg.store() + H.counter(214),
-    subj: k.R(34, 66, 232, 46, P.gray, 6) + k.R(30, 108, 240, 100, P.grayL, 8)
-      + H.range(12).map(i => { const x = 58 + (i % 6) * 37, y = 140 + Math.floor(i / 6) * 40; return k.D(`<circle cx="${x}" cy="${y + 6}" r="15" fill="${P.gray}"/>`) + k.E(x, y, 13, 16, P.tan); }).join(""),
-  })),
-  la_docena_2: S((k, H, P) => ({
-    bg: k.bg.kitchen(),
-    subj: k.table(20, 196, 260, 20) + H.tray(36, 84, 228, 110) + H.range(12).map(i => H.cookie(72 + (i % 4) * 52, 108 + Math.floor(i / 4) * 32, 13)).join("")
-      + k.E(266, 112, 16, 26, P.red2, 20),
-  })),
   el_numero_1: S((k, H, P) => ({
     bg: k.bg.room({ wall: P.wall3, window: false }) + k.plant(274, 236, .6),
     subj: H.easelBoard(26, 46, 160, 116, "7", 84)

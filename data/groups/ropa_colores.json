@@ -742,44 +742,6 @@
    ]
   },
   {
-   "id": "oscuro",
-   "w": "oscuro",
-   "pos": "adjective",
-   "level": "A2",
-   "en": "dark",
-   "s": [
-    {
-     "es": "La habitación está muy oscura.",
-     "en": "The room is very dark.",
-     "key": "oscura"
-    },
-    {
-     "es": "Su abrigo es azul oscuro.",
-     "en": "His coat is dark blue.",
-     "key": "oscuro"
-    }
-   ]
-  },
-  {
-   "id": "comodo",
-   "w": "cómodo",
-   "pos": "adjective",
-   "level": "A2",
-   "en": "comfortable",
-   "s": [
-    {
-     "es": "Este sofá es muy cómodo.",
-     "en": "This sofa is very comfortable.",
-     "key": "cómodo"
-    },
-    {
-     "es": "Mis zapatillas son cómodas.",
-     "en": "My slippers are comfortable.",
-     "key": "cómodas"
-    }
-   ]
-  },
-  {
    "id": "a_rayas",
    "w": "a rayas",
    "pos": "phrase",
