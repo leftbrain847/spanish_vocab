@@ -455,43 +455,6 @@ export default {
       + k.line("M98,150 q-8,-8 -2,-16 M118,156 q8,-10 2,-18 M206,146 q-6,-10 2,-16 M226,146 q6,-10 -2,-16 M150,138 q10,-8 20,0", CFG.motion, 3),
   }),
   // parar: the bus stops at the bus stop
-  parar_1: (k) => ({
-    bg: k.bg.street(),
-    subj: bus(k, 14, 262, P.gold, { open: true, w: 210 }) + busStop(k, 256, 262)
-      + k.R(10, 120, 0, 0, P.white),
-  }),
-  // parar: the boy stops the ball with his foot
-  parar_2: (k) => ({
-    bg: fieldBg(k),
-    subj: goal(k, 10, 200, 90, 60) + k.person({ x: 170, y: 256, age: "kid", top: P.red2, bottom: P.white, hair: "kid", hc: P.hair.black, skin: P.skin[3], arms: ["out", "down"], mood: "happy" })
-      + k.ball(196, 246, 13, P.white) + dashes(k, "M290,240 Q250,236 214,244") + k.line("M184,226 l-6,-8 M196,224 v-10 M208,226 l6,-8", P.ink, 2.6),
-  }),
-  // cruzar: crossing the street on the zebra crossing
-  cruzar_1: (k) => ({
-    bg: k.bg.street(),
-    subj: k.flat([0, 1, 2, 3, 4, 5, 6].map(i => `<rect x="${30 + i * 32}" y="240" width="20" height="58" fill="#fff" opacity=".9"/>`).join("")) + trafficLight(k, 276, 232) + walker(k, { x: 102, y: 274, top: P.teal, bottom: P.navy, hair: "long", hc: P.hair.black, arms: ["down", "hold"] })
-      + walker(k, { x: 166, y: 274, age: "kid", s: .9, top: P.red2, bottom: P.blue, hair: "kid", hc: P.hair.black, arms: ["hold", "down"] }) + arr(k, 196, 170, 250, 170),
-  }),
-  // cruzar: crossing the river on stepping stones
-  cruzar_2: (k) => ({
-    bg: riverBg(k, 230),
-    subj: [[40, 250], [96, 240], [152, 250], [208, 240], [262, 250]].map(([x, y]) => k.E(x, y, 26, 10, P.gray)).join("")
-      + walker(k, { x: 96, y: 238, s: .75, age: "kid", top: P.gold, bottom: P.navy, hair: "kid", hc: P.hair.red, arms: ["out", "out"] })
-      + walker(k, { x: 200, y: 238, s: .75, age: "kid", top: P.purple, bottom: P.navy, hair: "pony", hc: P.hair.brown, arms: ["out", "out"], skin: P.skin[2] }) + arr(k, 120, 100, 180, 100),
-  }),
-  // seguir: the dog follows the boy
-  seguir_1: (k) => ({
-    bg: k.bg.park(),
-    subj: walker(k, { x: 204, y: 262, top: P.red2, bottom: P.blue, hair: "kid", hc: P.hair.brown, age: "kid" }) + dogSide(k, 90, 264, .9) + dashes(k, "M136,226 H170")
-      + arr(k, 30, 120, 80, 120),
-  }),
-  // seguir: a line of children follows the teacher
-  seguir_2: (k) => ({
-    bg: k.bg.street(),
-    subj: walker(k, { x: 238, y: 270, s: .9, top: P.purple, bottom: P.dark, hair: "bun", hc: P.hair.brown, arms: ["down", "up"] }) + k.P("M262,110 l32,8 l-32,10Z", P.gold)
-      + [[166, P.red2, "kid"], [114, P.teal, "pony"], [62, P.gold, "kid"], [14, P.blue2, "pony"]].map(([x, c, h], i) => walker(k, { x, y: 270, s: .62, age: "kid", top: c, bottom: P.navy, hair: h, hc: [P.hair.black, P.hair.brown, P.hair.red, P.hair.blond][i] })).join(""),
-  }),
-  // recoger: picking up toys from the floor into a box
   recoger_1: (k) => ({
     bg: k.bg.bedroom(),
     subj: box(k, 186, 186, 90, 54) + teddy(k, 70, 270, .8) + block(k, 118, 274, P.red2) + block(k, 140, 260, P.blue2, 22) + k.ball(36, 262, 12, P.gold)
@@ -553,18 +516,6 @@ export default {
       + runner(k, { x: 150, y: 196, top: P.purple, bottom: P.navy, hair: "pony", hc: P.hair.black, skin: P.skin[2], arms: ["up", "up"], lean: 0 }) + dashes(k, "M50,250 Q140,60 240,250"),
   }),
   // despacio: the tortoise walks slowly
-  despacio_1: (k) => ({
-    bg: k.bg.outdoor({ trees: false }),
-    subj: tortoise(k, 150, 250, 1.8) + k.D(`<path d="M30,250 h40" stroke="${P.grayD}" stroke-width="3" stroke-dasharray="4 8"/>`)
-      + k.P("M250,214 q10,-30 30,0 q-14,10 -30,0Z", P.leaf) + k.P("M262,214 q10,-24 24,0Z", P.leafD),
-  }),
-  // despacio: grandpa goes up the stairs slowly with a cane
-  despacio_2: (k) => ({
-    bg: roomBg(k, { wall: P.wallGreen, frame: true }),
-    subj: stairsUp(k, 70, 236, 6, 36, 26) + walker(k, { x: 150, y: 210, s: .9, top: P.brown, bottom: P.dark, hair: "bald", hc: P.hair.gray, glasses: true, must: true, arms: ["out", "down"], lean: -4 })
-      + k.L("M100,136 L96,212", P.wood, 5),
-  }),
-  // deprisa: running fast because I'm late
   deprisa_1: (k) => ({
     bg: k.bg.street() + k.clock(150, 60, 26),
     subj: runner(k, { x: 150, y: 262, top: P.red2, bottom: P.navy, hair: "short", hc: P.hair.brown, mood: "wow", arms: ["back", "front"] }) + speed(k, 80, 160, 1, 4, 40),
@@ -601,28 +552,6 @@ export default {
       + k.person({ x: 240, y: 300, top: P.red2, bottom: P.navy, hair: "long", hc: P.hair.blond, arms: ["up", "wave"], mood: "laugh" }),
   }),
   // ¡cuidado!: wet floor sign, a person stepping carefully
-  cuidado_1: (k) => ({
-    bg: k.bg.store(),
-    subj: puddle(k, 150, 262, 130) + wetSign(k, 70, 262) + rot(k, -12, 200, 262, k.person({ x: 200, y: 262, top: P.blue2, bottom: P.dark, hair: "short", hc: P.hair.brown, arms: ["up", "out"], mood: "wow" })),
-  }),
-  // ¡cuidado!: an adult stops the child, a car is coming
-  cuidado_2: (k) => ({
-    bg: k.bg.street(),
-    subj: k.person({ x: 60, y: 236, top: P.purple, bottom: P.navy, hair: "long", hc: P.hair.brown, arms: ["down", "out"], mood: "wow" }) + k.person({ x: 118, y: 236, s: .8, age: "kid", top: P.gold, bottom: P.blue, hair: "kid", hc: P.hair.black, mood: "wow" })
-      + k.car(236, 290, P.red2, .9) + arr(k, 290, 200, 196, 200),
-  }),
-  // a pie: going to school on foot
-  a_pie_1: (k) => ({
-    bg: k.bg.outdoor({ trees: false }) + k.flat(`<rect x="184" y="80" width="116" height="156" fill="${P.wall2}"/><path d="M178,84 L242,40 L306,84Z" fill="${P.red}"/>` + [0, 1].map(i => `<rect x="${196 + i * 54}" y="100" width="36" height="30" fill="${P.blueL}"/>`).join("") + `<rect x="222" y="170" width="40" height="66" fill="${P.wood}"/>`) + k.clock(242, 66, 14) + k.flat(`<rect y="236" width="300" height="64" fill="${P.grayL}"/>`),
-    subj: pack(k, 116, 270, .64, P.teal) + walker(k, { x: 116, y: 270, age: "kid", top: P.red2, bottom: P.navy, hair: "pony", hc: P.hair.brown, arms: ["down", "down"] }) + straps(k, 116, 270, .64, P.teal) + footprints(k, [[30, 280], [52, 272], [74, 280]], P.grayD, .8)
-      + arr(k, 150, 150, 196, 150),
-  }),
-  // a pie: dad walks to work and leaves the car parked
-  a_pie_2: (k) => ({
-    bg: k.bg.street(),
-    subj: k.car(80, 272, P.blue2, .9) + walker(k, { x: 206, y: 272, top: P.navy, bottom: P.navy, hair: "short", hc: P.hair.black, beard: true, arms: ["down", "down"] }) + briefcase(k, 242, 228) + arr(k, 240, 110, 290, 110),
-  }),
-  // de pie: standing on the bus holding the rail, others sit
   de_pie_1: (k) => ({
     bg: busInsideBg(k),
     subj: k.R(0, 30, 300, 6, P.grayD, 3) + k.person({ x: 150, y: 262, top: P.red2, bottom: P.navy, hair: "long", hc: P.hair.brown, arms: ["down", "up"] }) + k.L("M190,36 L190,104", P.grayD, 4) + k.D(`<circle cx="190" cy="112" r="9" fill="none" stroke="${P.dark}" stroke-width="4"/>`)
