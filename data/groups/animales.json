@@ -590,25 +590,6 @@
    ]
   },
   {
-   "id": "cuidar",
-   "w": "cuidar",
-   "pos": "verb",
-   "level": "A2",
-   "en": "to take care of, to look after",
-   "s": [
-    {
-     "es": "El niño cuida a su conejo.",
-     "en": "The boy takes care of his rabbit.",
-     "key": "cuida"
-    },
-    {
-     "es": "La abuela cuida a las gallinas.",
-     "en": "Grandma looks after the hens.",
-     "key": "cuida"
-    }
-   ]
-  },
-  {
    "id": "acariciar",
    "w": "acariciar",
    "pos": "verb",
@@ -795,25 +776,6 @@
      "es": "¡Guau, qué caballo tan grande!",
      "en": "Wow, what a big horse!",
      "key": "Guau"
-    }
-   ]
-  },
-  {
-   "id": "varios",
-   "w": "varios",
-   "pos": "determiner",
-   "level": "A2",
-   "en": "several",
-   "s": [
-    {
-     "es": "Hay varios pájaros en el árbol.",
-     "en": "There are several birds in the tree.",
-     "key": "varios"
-    },
-    {
-     "es": "Varios perros juegan en el parque.",
-     "en": "Several dogs play in the park.",
-     "key": "Varios"
     }
    ]
   }
