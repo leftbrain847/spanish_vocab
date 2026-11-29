@@ -1,0 +1,973 @@
+{
+ "words": [
+  {
+   "id": "hoy",
+   "w": "hoy",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "today",
+   "s": [
+    {
+     "es": "Hoy cocino pasta para todos.",
+     "en": "Today I'm cooking pasta for everyone.",
+     "key": "Hoy"
+    },
+    {
+     "es": "Hoy empiezo un trabajo nuevo.",
+     "en": "Today I start a new job.",
+     "key": "Hoy"
+    }
+   ]
+  },
+  {
+   "id": "ayer",
+   "w": "ayer",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "yesterday",
+   "s": [
+    {
+     "es": "Ayer jugué al fútbol.",
+     "en": "Yesterday I played football.",
+     "key": "Ayer"
+    },
+    {
+     "es": "Ayer llovió mucho en la ciudad.",
+     "en": "Yesterday it rained a lot in the city.",
+     "key": "Ayer"
+    }
+   ]
+  },
+  {
+   "id": "manana",
+   "w": "mañana",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "tomorrow",
+   "s": [
+    {
+     "es": "Mañana tengo un examen.",
+     "en": "Tomorrow I have an exam.",
+     "key": "Mañana"
+    },
+    {
+     "es": "Mañana pinto la habitación.",
+     "en": "Tomorrow I'm painting the room.",
+     "key": "Mañana"
+    }
+   ]
+  },
+  {
+   "id": "ahora",
+   "w": "ahora",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "now",
+   "s": [
+    {
+     "es": "Ahora empieza la carrera.",
+     "en": "Now the race starts.",
+     "key": "Ahora"
+    },
+    {
+     "es": "Ahora está lloviendo mucho.",
+     "en": "It's raining a lot now.",
+     "key": "Ahora"
+    }
+   ]
+  },
+  {
+   "id": "despues",
+   "w": "después",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "after, afterwards, later",
+   "s": [
+    {
+     "es": "Después de comer, duermo la siesta.",
+     "en": "After eating, I take a nap.",
+     "key": "Después"
+    },
+    {
+     "es": "Primero llueve y después sale el sol.",
+     "en": "First it rains and then the sun comes out.",
+     "key": "después"
+    }
+   ]
+  },
+  {
+   "id": "antes",
+   "w": "antes",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "before, earlier",
+   "s": [
+    {
+     "es": "Me lavo las manos antes de comer.",
+     "en": "I wash my hands before eating.",
+     "key": "antes"
+    },
+    {
+     "es": "Antes tenía el pelo largo.",
+     "en": "I used to have long hair.",
+     "key": "Antes"
+    }
+   ]
+  },
+  {
+   "id": "siempre",
+   "w": "siempre",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "always",
+   "s": [
+    {
+     "es": "Siempre bebo café por la mañana.",
+     "en": "I always drink coffee in the morning.",
+     "key": "Siempre"
+    },
+    {
+     "es": "El perro siempre duerme en el sofá.",
+     "en": "The dog always sleeps on the sofa.",
+     "key": "siempre"
+    }
+   ]
+  },
+  {
+   "id": "nunca",
+   "w": "nunca",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "never",
+   "s": [
+    {
+     "es": "Yo nunca como carne.",
+     "en": "I never eat meat.",
+     "key": "nunca"
+    },
+    {
+     "es": "El gato nunca se baña.",
+     "en": "The cat never takes a bath.",
+     "key": "nunca"
+    }
+   ]
+  },
+  {
+   "id": "a_veces",
+   "w": "a veces",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "sometimes",
+   "s": [
+    {
+     "es": "A veces voy al trabajo en bici.",
+     "en": "Sometimes I go to work by bike.",
+     "key": "A veces"
+    },
+    {
+     "es": "A veces mi hermano cocina.",
+     "en": "Sometimes my brother cooks.",
+     "key": "A veces"
+    }
+   ]
+  },
+  {
+   "id": "pronto",
+   "w": "pronto",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "soon",
+   "s": [
+    {
+     "es": "Pronto va a llover.",
+     "en": "It's going to rain soon.",
+     "key": "Pronto"
+    },
+    {
+     "es": "¡Adiós, amigo, hasta pronto!",
+     "en": "Bye, my friend, see you soon!",
+     "key": "pronto"
+    }
+   ]
+  },
+  {
+   "id": "tarde",
+   "w": "tarde",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "late",
+   "s": [
+    {
+     "es": "Llego tarde a clase.",
+     "en": "I'm late for class.",
+     "key": "tarde"
+    },
+    {
+     "es": "Mi padre trabaja hasta tarde.",
+     "en": "My father works until late.",
+     "key": "tarde"
+    }
+   ]
+  },
+  {
+   "id": "temprano",
+   "w": "temprano",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "early",
+   "s": [
+    {
+     "es": "Me levanto muy temprano.",
+     "en": "I get up very early.",
+     "key": "temprano"
+    },
+    {
+     "es": "La panadería abre temprano.",
+     "en": "The bakery opens early.",
+     "key": "temprano"
+    }
+   ]
+  },
+  {
+   "id": "dia",
+   "w": "el día",
+   "pos": "noun",
+   "level": "A1",
+   "en": "day",
+   "s": [
+    {
+     "es": "¡Qué día tan bonito!",
+     "en": "What a beautiful day!",
+     "key": "día"
+    },
+    {
+     "es": "Un día tiene veinticuatro horas.",
+     "en": "A day has twenty-four hours.",
+     "key": "día"
+    }
+   ]
+  },
+  {
+   "id": "semana",
+   "w": "la semana",
+   "pos": "noun",
+   "level": "A1",
+   "en": "week",
+   "s": [
+    {
+     "es": "La semana tiene siete días.",
+     "en": "The week has seven days.",
+     "key": "semana"
+    },
+    {
+     "es": "Voy al gimnasio tres veces por semana.",
+     "en": "I go to the gym three times a week.",
+     "key": "semana"
+    }
+   ]
+  },
+  {
+   "id": "mes",
+   "w": "el mes",
+   "pos": "noun",
+   "level": "A1",
+   "en": "month",
+   "s": [
+    {
+     "es": "Este mes tiene treinta días.",
+     "en": "This month has thirty days.",
+     "key": "mes"
+    },
+    {
+     "es": "Cada mes pago el alquiler.",
+     "en": "Every month I pay the rent.",
+     "key": "mes"
+    }
+   ]
+  },
+  {
+   "id": "ano",
+   "w": "el año",
+   "pos": "noun",
+   "level": "A1",
+   "en": "year",
+   "s": [
+    {
+     "es": "Mi hijo tiene cinco años.",
+     "en": "My son is five years old.",
+     "key": "años"
+    },
+    {
+     "es": "Un año tiene doce meses.",
+     "en": "A year has twelve months.",
+     "key": "año"
+    }
+   ]
+  },
+  {
+   "id": "hora",
+   "w": "la hora",
+   "pos": "noun",
+   "level": "A1",
+   "en": "hour; time (of day)",
+   "s": [
+    {
+     "es": "La película dura dos horas.",
+     "en": "The film lasts two hours.",
+     "key": "horas"
+    },
+    {
+     "es": "Es la hora de cenar.",
+     "en": "It's time for dinner.",
+     "key": "hora"
+    }
+   ]
+  },
+  {
+   "id": "minuto",
+   "w": "el minuto",
+   "pos": "noun",
+   "level": "A1",
+   "en": "minute",
+   "s": [
+    {
+     "es": "El huevo tarda tres minutos.",
+     "en": "The egg takes three minutes.",
+     "key": "minutos"
+    },
+    {
+     "es": "Corro diez minutos en el parque.",
+     "en": "I run for ten minutes in the park.",
+     "key": "minutos"
+    }
+   ]
+  },
+  {
+   "id": "lunes",
+   "w": "el lunes",
+   "pos": "noun",
+   "level": "A1",
+   "en": "Monday",
+   "s": [
+    {
+     "es": "El lunes voy a la oficina.",
+     "en": "On Monday I go to the office.",
+     "key": "lunes"
+    },
+    {
+     "es": "Los lunes tengo clase de inglés.",
+     "en": "On Mondays I have English class.",
+     "key": "lunes"
+    }
+   ]
+  },
+  {
+   "id": "martes",
+   "w": "el martes",
+   "pos": "noun",
+   "level": "A1",
+   "en": "Tuesday",
+   "s": [
+    {
+     "es": "El martes voy al mercado.",
+     "en": "On Tuesday I go to the market.",
+     "key": "martes"
+    },
+    {
+     "es": "Los martes juego al tenis.",
+     "en": "On Tuesdays I play tennis.",
+     "key": "martes"
+    }
+   ]
+  },
+  {
+   "id": "miercoles",
+   "w": "el miércoles",
+   "pos": "noun",
+   "level": "A1",
+   "en": "Wednesday",
+   "s": [
+    {
+     "es": "El miércoles lavo la ropa.",
+     "en": "On Wednesday I do the laundry.",
+     "key": "miércoles"
+    },
+    {
+     "es": "Los miércoles como con mis abuelos.",
+     "en": "On Wednesdays I eat with my grandparents.",
+     "key": "miércoles"
+    }
+   ]
+  },
+  {
+   "id": "jueves",
+   "w": "el jueves",
+   "pos": "noun",
+   "level": "A1",
+   "en": "Thursday",
+   "s": [
+    {
+     "es": "El jueves voy al médico.",
+     "en": "On Thursday I go to the doctor.",
+     "key": "jueves"
+    },
+    {
+     "es": "Los jueves riego las plantas.",
+     "en": "On Thursdays I water the plants.",
+     "key": "jueves"
+    }
+   ]
+  },
+  {
+   "id": "viernes",
+   "w": "el viernes",
+   "pos": "noun",
+   "level": "A1",
+   "en": "Friday",
+   "s": [
+    {
+     "es": "El viernes hay fiesta en casa.",
+     "en": "On Friday there's a party at home.",
+     "key": "viernes"
+    },
+    {
+     "es": "Los viernes comemos pizza.",
+     "en": "On Fridays we eat pizza.",
+     "key": "viernes"
+    }
+   ]
+  },
+  {
+   "id": "sabado",
+   "w": "el sábado",
+   "pos": "noun",
+   "level": "A1",
+   "en": "Saturday",
+   "s": [
+    {
+     "es": "El sábado voy a la piscina.",
+     "en": "On Saturday I go to the pool.",
+     "key": "sábado"
+    },
+    {
+     "es": "Los sábados limpio la casa.",
+     "en": "On Saturdays I clean the house.",
+     "key": "sábados"
+    }
+   ]
+  },
+  {
+   "id": "domingo",
+   "w": "el domingo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "Sunday",
+   "s": [
+    {
+     "es": "El domingo paseo con mi perro.",
+     "en": "On Sunday I go for a walk with my dog.",
+     "key": "domingo"
+    },
+    {
+     "es": "Los domingos leo el periódico.",
+     "en": "On Sundays I read the newspaper.",
+     "key": "domingos"
+    }
+   ]
+  },
+  {
+   "id": "enero",
+   "w": "enero",
+   "pos": "noun",
+   "level": "A1",
+   "en": "January",
+   "s": [
+    {
+     "es": "En enero hace mucho frío.",
+     "en": "In January it's very cold.",
+     "key": "enero"
+    },
+    {
+     "es": "Mi cumpleaños es en enero.",
+     "en": "My birthday is in January.",
+     "key": "enero"
+    }
+   ]
+  },
+  {
+   "id": "abril",
+   "w": "abril",
+   "pos": "noun",
+   "level": "A1",
+   "en": "April",
+   "s": [
+    {
+     "es": "En abril llueve mucho.",
+     "en": "In April it rains a lot.",
+     "key": "abril"
+    },
+    {
+     "es": "Mi hermana se casa en abril.",
+     "en": "My sister is getting married in April.",
+     "key": "abril"
+    }
+   ]
+  },
+  {
+   "id": "julio",
+   "w": "julio",
+   "pos": "noun",
+   "level": "A1",
+   "en": "July",
+   "s": [
+    {
+     "es": "En julio vamos a la playa.",
+     "en": "In July we go to the beach.",
+     "key": "julio"
+    },
+    {
+     "es": "En julio comemos mucho helado.",
+     "en": "In July we eat lots of ice cream.",
+     "key": "julio"
+    }
+   ]
+  },
+  {
+   "id": "diciembre",
+   "w": "diciembre",
+   "pos": "noun",
+   "level": "A1",
+   "en": "December",
+   "s": [
+    {
+     "es": "En diciembre compramos regalos.",
+     "en": "In December we buy presents.",
+     "key": "diciembre"
+    },
+    {
+     "es": "El año termina en diciembre.",
+     "en": "The year ends in December.",
+     "key": "diciembre"
+    }
+   ]
+  },
+  {
+   "id": "cumpleanos",
+   "w": "el cumpleaños",
+   "pos": "noun",
+   "level": "A1",
+   "en": "birthday",
+   "s": [
+    {
+     "es": "Es el cumpleaños de mi hija.",
+     "en": "It's my daughter's birthday.",
+     "key": "cumpleaños"
+    },
+    {
+     "es": "Mi perro tiene fiesta de cumpleaños.",
+     "en": "My dog is having a birthday party.",
+     "key": "cumpleaños"
+    }
+   ]
+  },
+  {
+   "id": "reloj",
+   "w": "el reloj",
+   "pos": "noun",
+   "level": "A1",
+   "en": "clock, watch",
+   "s": [
+    {
+     "es": "Hay un reloj en la pared.",
+     "en": "There's a clock on the wall.",
+     "key": "reloj"
+    },
+    {
+     "es": "Mi abuelo lleva un reloj de oro.",
+     "en": "My grandfather wears a gold watch.",
+     "key": "reloj"
+    }
+   ]
+  },
+  {
+   "id": "la_manana",
+   "w": "la mañana",
+   "pos": "noun",
+   "level": "A1",
+   "en": "morning",
+   "s": [
+    {
+     "es": "Por la mañana desayuno tostadas.",
+     "en": "In the morning I have toast for breakfast.",
+     "key": "mañana"
+    },
+    {
+     "es": "Los pájaros cantan por la mañana.",
+     "en": "The birds sing in the morning.",
+     "key": "mañana"
+    }
+   ]
+  },
+  {
+   "id": "la_tarde",
+   "w": "la tarde",
+   "pos": "noun",
+   "level": "A1",
+   "en": "afternoon, evening",
+   "s": [
+    {
+     "es": "Por la tarde juego con mis amigos.",
+     "en": "In the afternoon I play with my friends.",
+     "key": "tarde"
+    },
+    {
+     "es": "Tomo un té por la tarde.",
+     "en": "I have tea in the afternoon.",
+     "key": "tarde"
+    }
+   ]
+  },
+  {
+   "id": "noche",
+   "w": "la noche",
+   "pos": "noun",
+   "level": "A1",
+   "en": "night",
+   "s": [
+    {
+     "es": "Por la noche miro las estrellas.",
+     "en": "At night I look at the stars.",
+     "key": "noche"
+    },
+    {
+     "es": "Leo un libro por la noche.",
+     "en": "I read a book at night.",
+     "key": "noche"
+    }
+   ]
+  },
+  {
+   "id": "mediodia",
+   "w": "el mediodía",
+   "pos": "noun",
+   "level": "A1",
+   "en": "noon, midday",
+   "s": [
+    {
+     "es": "Comemos todos al mediodía.",
+     "en": "We all have lunch at noon.",
+     "key": "mediodía"
+    },
+    {
+     "es": "Al mediodía hace mucho calor.",
+     "en": "At noon it's very hot.",
+     "key": "mediodía"
+    }
+   ]
+  },
+  {
+   "id": "fin_de_semana",
+   "w": "el fin de semana",
+   "pos": "noun",
+   "level": "A1",
+   "en": "weekend",
+   "s": [
+    {
+     "es": "El fin de semana vamos al campo.",
+     "en": "At the weekend we go to the countryside.",
+     "key": "fin de semana"
+    },
+    {
+     "es": "El fin de semana no trabajo.",
+     "en": "I don't work at the weekend.",
+     "key": "fin de semana"
+    }
+   ]
+  },
+  {
+   "id": "calendario",
+   "w": "el calendario",
+   "pos": "noun",
+   "level": "A1",
+   "en": "calendar",
+   "s": [
+    {
+     "es": "Miro el calendario de la cocina.",
+     "en": "I look at the kitchen calendar.",
+     "key": "calendario"
+    },
+    {
+     "es": "Marco la fecha en el calendario.",
+     "en": "I mark the date on the calendar.",
+     "key": "calendario"
+    }
+   ]
+  },
+  {
+   "id": "despertador",
+   "w": "el despertador",
+   "pos": "noun",
+   "level": "A2",
+   "en": "alarm clock",
+   "s": [
+    {
+     "es": "El despertador suena a las siete.",
+     "en": "The alarm clock rings at seven.",
+     "key": "despertador"
+    },
+    {
+     "es": "Pongo el despertador a las seis.",
+     "en": "I set the alarm clock for six.",
+     "key": "despertador"
+    }
+   ]
+  },
+  {
+   "id": "anoche",
+   "w": "anoche",
+   "pos": "adverb",
+   "level": "A2",
+   "en": "last night",
+   "s": [
+    {
+     "es": "Anoche cenamos en la terraza.",
+     "en": "Last night we had dinner on the terrace.",
+     "key": "Anoche"
+    },
+    {
+     "es": "Anoche no dormí nada.",
+     "en": "I didn't sleep at all last night.",
+     "key": "Anoche"
+    }
+   ]
+  },
+  {
+   "id": "empezar",
+   "w": "empezar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to start, to begin",
+   "s": [
+    {
+     "es": "La clase empieza a las nueve.",
+     "en": "The class starts at nine.",
+     "key": "empieza"
+    },
+    {
+     "es": "El concierto empieza ahora.",
+     "en": "The concert is starting now.",
+     "key": "empieza"
+    }
+   ]
+  },
+  {
+   "id": "terminar",
+   "w": "terminar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to finish, to end",
+   "s": [
+    {
+     "es": "Termino mi trabajo a las cinco.",
+     "en": "I finish my work at five.",
+     "key": "Termino"
+    },
+    {
+     "es": "El niño termina la sopa.",
+     "en": "The boy finishes his soup.",
+     "key": "termina"
+    }
+   ]
+  },
+  {
+   "id": "celebrar",
+   "w": "celebrar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to celebrate",
+   "s": [
+    {
+     "es": "Celebramos la Navidad en familia.",
+     "en": "We celebrate Christmas as a family.",
+     "key": "Celebramos"
+    },
+    {
+     "es": "Celebramos la victoria del equipo.",
+     "en": "We celebrate the team's win.",
+     "key": "Celebramos"
+    }
+   ]
+  },
+  {
+   "id": "proximo",
+   "w": "próximo",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "next",
+   "s": [
+    {
+     "es": "El próximo autobús llega en cinco minutos.",
+     "en": "The next bus arrives in five minutes.",
+     "key": "próximo"
+    },
+    {
+     "es": "La próxima semana voy a Madrid.",
+     "en": "Next week I'm going to Madrid.",
+     "key": "próxima"
+    }
+   ]
+  },
+  {
+   "id": "pasado",
+   "w": "pasado",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "last, past",
+   "s": [
+    {
+     "es": "La semana pasada fui a la montaña.",
+     "en": "Last week I went to the mountains.",
+     "key": "pasada"
+    },
+    {
+     "es": "El mes pasado compré un coche.",
+     "en": "Last month I bought a car.",
+     "key": "pasado"
+    }
+   ]
+  },
+  {
+   "id": "mientras",
+   "w": "mientras",
+   "pos": "conjunction",
+   "level": "A2",
+   "en": "while",
+   "s": [
+    {
+     "es": "Canto mientras me ducho.",
+     "en": "I sing while I shower.",
+     "key": "mientras"
+    },
+    {
+     "es": "Mi madre lee mientras yo juego.",
+     "en": "My mother reads while I play.",
+     "key": "mientras"
+    }
+   ]
+  },
+  {
+   "id": "a_que_hora",
+   "w": "¿a qué hora?",
+   "pos": "question",
+   "level": "A1",
+   "en": "at what time?",
+   "s": [
+    {
+     "es": "¿A qué hora llega el tren?",
+     "en": "What time does the train arrive?",
+     "key": "A qué hora"
+    },
+    {
+     "es": "¿A qué hora cenamos, mamá?",
+     "en": "What time do we eat dinner, Mum?",
+     "key": "A qué hora"
+    }
+   ]
+  },
+  {
+   "id": "que_hora_es",
+   "w": "¿qué hora es?",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "what time is it?",
+   "s": [
+    {
+     "es": "Perdón, ¿qué hora es?",
+     "en": "Excuse me, what time is it?",
+     "key": "qué hora es"
+    },
+    {
+     "es": "¿Qué hora es? Son las tres.",
+     "en": "What time is it? It's three o'clock.",
+     "key": "Qué hora es"
+    }
+   ]
+  },
+  {
+   "id": "y_media",
+   "w": "y media",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "half past",
+   "s": [
+    {
+     "es": "Son las dos y media.",
+     "en": "It's half past two.",
+     "key": "y media"
+    },
+    {
+     "es": "El colegio abre a las ocho y media.",
+     "en": "The school opens at half past eight.",
+     "key": "y media"
+    }
+   ]
+  },
+  {
+   "id": "en_punto",
+   "w": "en punto",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "o'clock, sharp",
+   "s": [
+    {
+     "es": "Son las doce en punto.",
+     "en": "It's twelve o'clock sharp.",
+     "key": "en punto"
+    },
+    {
+     "es": "Llego a las seis en punto.",
+     "en": "I arrive at six on the dot.",
+     "key": "en punto"
+    }
+   ]
+  },
+  {
+   "id": "feliz_cumpleanos",
+   "w": "¡feliz cumpleaños!",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "happy birthday!",
+   "s": [
+    {
+     "es": "¡Feliz cumpleaños, querida abuela!",
+     "en": "Happy birthday, dear Grandma!",
+     "key": "Feliz cumpleaños"
+    },
+    {
+     "es": "¡Feliz cumpleaños! Aquí tienes tu regalo.",
+     "en": "Happy birthday! Here's your present.",
+     "key": "Feliz cumpleaños"
+    }
+   ]
+  },
+  {
+   "id": "por_fin",
+   "w": "¡por fin!",
+   "pos": "interjection",
+   "level": "A1",
+   "en": "at last!, finally!",
+   "s": [
+    {
+     "es": "¡Por fin es viernes!",
+     "en": "Finally, it's Friday!",
+     "key": "Por fin"
+    },
+    {
+     "es": "¡Por fin termino el examen!",
+     "en": "At last I'm finishing the exam!",
+     "key": "Por fin"
+    }
+   ]
+  }
+ ]
+}

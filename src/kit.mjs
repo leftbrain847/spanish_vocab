@@ -163,7 +163,7 @@ export function makeKit(pfx, mode = "scene") {
   return k;
 }
 
-export const defs = (p) => `<defs><filter id="${p}pf" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="${STYLE.shadow.dy}" stdDeviation="${STYLE.shadow.blur}" flood-opacity="${STYLE.shadow.opacity}"/></filter><filter id="${p}st"><feDropShadow dx="0" dy="${STYLE.sticker.dy}" stdDeviation="${STYLE.sticker.blur}" flood-opacity="${STYLE.sticker.opacity}"/></filter></defs>`;
+export const defs = (p) => `<defs><filter id="${p}pf" filterUnits="userSpaceOnUse" x="-60" y="-60" width="420" height="420"><feDropShadow dx="0" dy="${STYLE.shadow.dy}" stdDeviation="${STYLE.shadow.blur}" flood-opacity="${STYLE.shadow.opacity}"/></filter><filter id="${p}st"><feDropShadow dx="0" dy="${STYLE.sticker.dy}" stdDeviation="${STYLE.sticker.blur}" flood-opacity="${STYLE.sticker.opacity}"/></filter></defs>`;
 
 // A scene is a function (k) => ({ bg, subj }). bg: the setting. subj: what the sticker keeps.
 export function renderScene(fn, id) {

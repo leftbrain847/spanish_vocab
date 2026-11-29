@@ -1,0 +1,783 @@
+{
+ "words": [
+  {
+   "id": "el_perro",
+   "w": "el perro",
+   "pos": "noun",
+   "level": "A1",
+   "en": "dog",
+   "s": [
+    {
+     "es": "El perro juega con una pelota.",
+     "en": "The dog plays with a ball.",
+     "key": "perro"
+    },
+    {
+     "es": "Mi perro espera en la puerta.",
+     "en": "My dog waits at the door.",
+     "key": "perro"
+    }
+   ]
+  },
+  {
+   "id": "el_gato",
+   "w": "el gato",
+   "pos": "noun",
+   "level": "A1",
+   "en": "cat",
+   "s": [
+    {
+     "es": "El gato bebe leche.",
+     "en": "The cat drinks milk.",
+     "key": "gato"
+    },
+    {
+     "es": "Hay un gato en la ventana.",
+     "en": "There is a cat in the window.",
+     "key": "gato"
+    }
+   ]
+  },
+  {
+   "id": "el_pajaro",
+   "w": "el pájaro",
+   "pos": "noun",
+   "level": "A1",
+   "en": "bird",
+   "s": [
+    {
+     "es": "El pájaro canta en el árbol.",
+     "en": "The bird sings in the tree.",
+     "key": "pájaro"
+    },
+    {
+     "es": "Un pájaro vuela sobre el mar.",
+     "en": "A bird flies over the sea.",
+     "key": "pájaro"
+    }
+   ]
+  },
+  {
+   "id": "el_pez",
+   "w": "el pez",
+   "pos": "noun",
+   "level": "A1",
+   "en": "fish (live)",
+   "s": [
+    {
+     "es": "Tengo un pez en casa.",
+     "en": "I have a fish at home.",
+     "key": "pez"
+    },
+    {
+     "es": "Hay muchos peces en el mar.",
+     "en": "There are many fish in the sea.",
+     "key": "peces"
+    }
+   ]
+  },
+  {
+   "id": "el_caballo",
+   "w": "el caballo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "horse",
+   "s": [
+    {
+     "es": "La niña monta a caballo.",
+     "en": "The girl rides a horse.",
+     "key": "caballo"
+    },
+    {
+     "es": "El caballo bebe agua.",
+     "en": "The horse drinks water.",
+     "key": "caballo"
+    }
+   ]
+  },
+  {
+   "id": "la_vaca",
+   "w": "la vaca",
+   "pos": "noun",
+   "level": "A1",
+   "en": "cow",
+   "s": [
+    {
+     "es": "La vaca da leche.",
+     "en": "The cow gives milk.",
+     "key": "vaca"
+    },
+    {
+     "es": "La niña toca la vaca.",
+     "en": "The girl touches the cow.",
+     "key": "vaca"
+    }
+   ]
+  },
+  {
+   "id": "el_cerdo",
+   "w": "el cerdo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "pig",
+   "s": [
+    {
+     "es": "El cerdo está en el barro.",
+     "en": "The pig is in the mud.",
+     "key": "cerdo"
+    },
+    {
+     "es": "El cerdo come manzanas.",
+     "en": "The pig eats apples.",
+     "key": "cerdo"
+    }
+   ]
+  },
+  {
+   "id": "la_oveja",
+   "w": "la oveja",
+   "pos": "noun",
+   "level": "A1",
+   "en": "sheep",
+   "s": [
+    {
+     "es": "La oveja tiene mucha lana.",
+     "en": "The sheep has a lot of wool.",
+     "key": "oveja"
+    },
+    {
+     "es": "Hay una oveja negra.",
+     "en": "There is a black sheep.",
+     "key": "oveja"
+    }
+   ]
+  },
+  {
+   "id": "la_gallina",
+   "w": "la gallina",
+   "pos": "noun",
+   "level": "A1",
+   "en": "hen, chicken",
+   "s": [
+    {
+     "es": "La gallina pone huevos.",
+     "en": "The hen lays eggs.",
+     "key": "gallina"
+    },
+    {
+     "es": "La gallina come maíz.",
+     "en": "The hen eats corn.",
+     "key": "gallina"
+    }
+   ]
+  },
+  {
+   "id": "el_raton",
+   "w": "el ratón",
+   "pos": "noun",
+   "level": "A1",
+   "en": "mouse",
+   "s": [
+    {
+     "es": "El ratón come queso.",
+     "en": "The mouse eats cheese.",
+     "key": "ratón"
+    },
+    {
+     "es": "El gato mira al ratón.",
+     "en": "The cat looks at the mouse.",
+     "key": "ratón"
+    }
+   ]
+  },
+  {
+   "id": "el_conejo",
+   "w": "el conejo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "rabbit",
+   "s": [
+    {
+     "es": "El conejo come una zanahoria.",
+     "en": "The rabbit eats a carrot.",
+     "key": "conejo"
+    },
+    {
+     "es": "El conejo salta en el jardín.",
+     "en": "The rabbit jumps in the garden.",
+     "key": "conejo"
+    }
+   ]
+  },
+  {
+   "id": "el_leon",
+   "w": "el león",
+   "pos": "noun",
+   "level": "A1",
+   "en": "lion",
+   "s": [
+    {
+     "es": "El león vive en África.",
+     "en": "The lion lives in Africa.",
+     "key": "león"
+    },
+    {
+     "es": "El león abre la boca.",
+     "en": "The lion opens its mouth.",
+     "key": "león"
+    }
+   ]
+  },
+  {
+   "id": "el_elefante",
+   "w": "el elefante",
+   "pos": "noun",
+   "level": "A1",
+   "en": "elephant",
+   "s": [
+    {
+     "es": "El elefante tiene una trompa larga.",
+     "en": "The elephant has a long trunk.",
+     "key": "elefante"
+    },
+    {
+     "es": "El elefante bebe agua del río.",
+     "en": "The elephant drinks water from the river.",
+     "key": "elefante"
+    }
+   ]
+  },
+  {
+   "id": "el_mono",
+   "w": "el mono",
+   "pos": "noun",
+   "level": "A1",
+   "en": "monkey",
+   "s": [
+    {
+     "es": "El mono come un plátano.",
+     "en": "The monkey eats a banana.",
+     "key": "mono"
+    },
+    {
+     "es": "Hay tres monos en el árbol.",
+     "en": "There are three monkeys in the tree.",
+     "key": "monos"
+    }
+   ]
+  },
+  {
+   "id": "el_oso",
+   "w": "el oso",
+   "pos": "noun",
+   "level": "A1",
+   "en": "bear",
+   "s": [
+    {
+     "es": "El oso vive en el bosque.",
+     "en": "The bear lives in the forest.",
+     "key": "oso"
+    },
+    {
+     "es": "Al oso le gusta la miel.",
+     "en": "The bear likes honey.",
+     "key": "oso"
+    }
+   ]
+  },
+  {
+   "id": "la_serpiente",
+   "w": "la serpiente",
+   "pos": "noun",
+   "level": "A2",
+   "en": "snake",
+   "s": [
+    {
+     "es": "La serpiente es muy larga.",
+     "en": "The snake is very long.",
+     "key": "serpiente"
+    },
+    {
+     "es": "¡Hay una serpiente en el camino!",
+     "en": "There's a snake on the path!",
+     "key": "serpiente"
+    }
+   ]
+  },
+  {
+   "id": "la_mariposa",
+   "w": "la mariposa",
+   "pos": "noun",
+   "level": "A1",
+   "en": "butterfly",
+   "s": [
+    {
+     "es": "La mariposa está en la flor.",
+     "en": "The butterfly is on the flower.",
+     "key": "mariposa"
+    },
+    {
+     "es": "La niña mira una mariposa.",
+     "en": "The girl looks at a butterfly.",
+     "key": "mariposa"
+    }
+   ]
+  },
+  {
+   "id": "la_abeja",
+   "w": "la abeja",
+   "pos": "noun",
+   "level": "A2",
+   "en": "bee",
+   "s": [
+    {
+     "es": "La abeja es amarilla y negra.",
+     "en": "The bee is yellow and black.",
+     "key": "abeja"
+    },
+    {
+     "es": "Las abejas hacen miel.",
+     "en": "Bees make honey.",
+     "key": "abejas"
+    }
+   ]
+  },
+  {
+   "id": "el_animal",
+   "w": "el animal",
+   "pos": "noun",
+   "level": "A1",
+   "en": "animal",
+   "s": [
+    {
+     "es": "Me gustan los animales.",
+     "en": "I like animals.",
+     "key": "animales"
+    },
+    {
+     "es": "Hay muchos animales en la granja.",
+     "en": "There are many animals on the farm.",
+     "key": "animales"
+    }
+   ]
+  },
+  {
+   "id": "la_mascota",
+   "w": "la mascota",
+   "pos": "noun",
+   "level": "A1",
+   "en": "pet",
+   "s": [
+    {
+     "es": "Mi mascota es un gato.",
+     "en": "My pet is a cat.",
+     "key": "mascota"
+    },
+    {
+     "es": "Tenemos dos mascotas en casa.",
+     "en": "We have two pets at home.",
+     "key": "mascotas"
+    }
+   ]
+  },
+  {
+   "id": "la_tortuga",
+   "w": "la tortuga",
+   "pos": "noun",
+   "level": "A1",
+   "en": "turtle, tortoise",
+   "s": [
+    {
+     "es": "La tortuga come una hoja.",
+     "en": "The turtle eats a leaf.",
+     "key": "tortuga"
+    },
+    {
+     "es": "La tortuga nada en el mar.",
+     "en": "The turtle swims in the sea.",
+     "key": "tortuga"
+    }
+   ]
+  },
+  {
+   "id": "el_pato",
+   "w": "el pato",
+   "pos": "noun",
+   "level": "A1",
+   "en": "duck",
+   "s": [
+    {
+     "es": "El pato nada en el lago.",
+     "en": "The duck swims in the lake.",
+     "key": "pato"
+    },
+    {
+     "es": "Los patos siguen a su madre.",
+     "en": "The ducks follow their mother.",
+     "key": "patos"
+    }
+   ]
+  },
+  {
+   "id": "el_tigre",
+   "w": "el tigre",
+   "pos": "noun",
+   "level": "A1",
+   "en": "tiger",
+   "s": [
+    {
+     "es": "El tigre tiene rayas negras.",
+     "en": "The tiger has black stripes.",
+     "key": "tigre"
+    },
+    {
+     "es": "El tigre come carne.",
+     "en": "The tiger eats meat.",
+     "key": "tigre"
+    }
+   ]
+  },
+  {
+   "id": "la_jirafa",
+   "w": "la jirafa",
+   "pos": "noun",
+   "level": "A1",
+   "en": "giraffe",
+   "s": [
+    {
+     "es": "La jirafa tiene el cuello largo.",
+     "en": "The giraffe has a long neck.",
+     "key": "jirafa"
+    },
+    {
+     "es": "La jirafa come hojas del árbol.",
+     "en": "The giraffe eats leaves from the tree.",
+     "key": "jirafa"
+    }
+   ]
+  },
+  {
+   "id": "la_rana",
+   "w": "la rana",
+   "pos": "noun",
+   "level": "A2",
+   "en": "frog",
+   "s": [
+    {
+     "es": "La rana es verde.",
+     "en": "The frog is green.",
+     "key": "rana"
+    },
+    {
+     "es": "La rana salta al agua.",
+     "en": "The frog jumps into the water.",
+     "key": "rana"
+    }
+   ]
+  },
+  {
+   "id": "el_zoo",
+   "w": "el zoo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "zoo",
+   "s": [
+    {
+     "es": "Los niños van al zoo.",
+     "en": "The children go to the zoo.",
+     "key": "zoo"
+    },
+    {
+     "es": "Hay un elefante en el zoo.",
+     "en": "There is an elephant at the zoo.",
+     "key": "zoo"
+    }
+   ]
+  },
+  {
+   "id": "la_granja",
+   "w": "la granja",
+   "pos": "noun",
+   "level": "A2",
+   "en": "farm",
+   "s": [
+    {
+     "es": "Mi abuelo tiene una granja.",
+     "en": "My grandfather has a farm.",
+     "key": "granja"
+    },
+    {
+     "es": "Trabajamos en la granja.",
+     "en": "We work on the farm.",
+     "key": "granja"
+    }
+   ]
+  },
+  {
+   "id": "la_cola",
+   "w": "la cola",
+   "pos": "noun",
+   "level": "A2",
+   "en": "tail",
+   "s": [
+    {
+     "es": "El perro mueve la cola.",
+     "en": "The dog wags its tail.",
+     "key": "cola"
+    },
+    {
+     "es": "El mono tiene una cola larga.",
+     "en": "The monkey has a long tail.",
+     "key": "cola"
+    }
+   ]
+  },
+  {
+   "id": "la_pata",
+   "w": "la pata",
+   "pos": "noun",
+   "level": "A2",
+   "en": "paw, leg (of an animal)",
+   "s": [
+    {
+     "es": "El perro me da la pata.",
+     "en": "The dog gives me its paw.",
+     "key": "pata"
+    },
+    {
+     "es": "El pato tiene las patas naranjas.",
+     "en": "The duck has orange feet.",
+     "key": "patas"
+    }
+   ]
+  },
+  {
+   "id": "la_jaula",
+   "w": "la jaula",
+   "pos": "noun",
+   "level": "A2",
+   "en": "cage",
+   "s": [
+    {
+     "es": "El pájaro está en la jaula.",
+     "en": "The bird is in the cage.",
+     "key": "jaula"
+    },
+    {
+     "es": "El conejo come en su jaula.",
+     "en": "The rabbit eats in its cage.",
+     "key": "jaula"
+    }
+   ]
+  },
+  {
+   "id": "ladrar",
+   "w": "ladrar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to bark",
+   "s": [
+    {
+     "es": "El perro le ladra al gato.",
+     "en": "The dog barks at the cat.",
+     "key": "ladra"
+    },
+    {
+     "es": "El perro ladra por la noche.",
+     "en": "The dog barks at night.",
+     "key": "ladra"
+    }
+   ]
+  },
+  {
+   "id": "acariciar",
+   "w": "acariciar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to pet, to stroke",
+   "s": [
+    {
+     "es": "La niña acaricia al gato.",
+     "en": "The girl pets the cat.",
+     "key": "acaricia"
+    },
+    {
+     "es": "Él acaricia a su caballo.",
+     "en": "He strokes his horse.",
+     "key": "acaricia"
+    }
+   ]
+  },
+  {
+   "id": "morder",
+   "w": "morder",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to bite",
+   "s": [
+    {
+     "es": "El perro muerde un hueso.",
+     "en": "The dog bites a bone.",
+     "key": "muerde"
+    },
+    {
+     "es": "El caballo muerde una manzana.",
+     "en": "The horse bites an apple.",
+     "key": "muerde"
+    }
+   ]
+  },
+  {
+   "id": "picar",
+   "w": "picar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to sting; to peck",
+   "s": [
+    {
+     "es": "Una abeja me picó en el brazo.",
+     "en": "A bee stung me on the arm.",
+     "key": "picó"
+    },
+    {
+     "es": "El pájaro pica el pan.",
+     "en": "The bird pecks at the bread.",
+     "key": "pica"
+    }
+   ]
+  },
+  {
+   "id": "dar_de_comer",
+   "w": "dar de comer",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "to feed",
+   "s": [
+    {
+     "es": "Doy de comer a los patos.",
+     "en": "I feed the ducks.",
+     "key": "Doy de comer"
+    },
+    {
+     "es": "Ella da de comer a su perro.",
+     "en": "She feeds her dog.",
+     "key": "da de comer"
+    }
+   ]
+  },
+  {
+   "id": "tener_cuidado",
+   "w": "tener cuidado",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "to be careful",
+   "s": [
+    {
+     "es": "¡Ten cuidado con el perro!",
+     "en": "Be careful with the dog!",
+     "key": "Ten cuidado"
+    },
+    {
+     "es": "Los niños tienen cuidado con las abejas.",
+     "en": "The children are careful with the bees.",
+     "key": "tienen cuidado"
+    }
+   ]
+  },
+  {
+   "id": "salvaje",
+   "w": "salvaje",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "wild",
+   "s": [
+    {
+     "es": "El león es un animal salvaje.",
+     "en": "The lion is a wild animal.",
+     "key": "salvaje"
+    },
+    {
+     "es": "Hay caballos salvajes en las montañas.",
+     "en": "There are wild horses in the mountains.",
+     "key": "salvajes"
+    }
+   ]
+  },
+  {
+   "id": "peligroso",
+   "w": "peligroso",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "dangerous",
+   "s": [
+    {
+     "es": "El tigre es peligroso.",
+     "en": "The tiger is dangerous.",
+     "key": "peligroso"
+    },
+    {
+     "es": "Esa serpiente es peligrosa.",
+     "en": "That snake is dangerous.",
+     "key": "peligrosa"
+    }
+   ]
+  },
+  {
+   "id": "suave",
+   "w": "suave",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "soft",
+   "s": [
+    {
+     "es": "El conejo es muy suave.",
+     "en": "The rabbit is very soft.",
+     "key": "suave"
+    },
+    {
+     "es": "Mi perro tiene el pelo suave.",
+     "en": "My dog has soft fur.",
+     "key": "suave"
+    }
+   ]
+  },
+  {
+   "id": "despacio",
+   "w": "despacio",
+   "pos": "adverb",
+   "level": "A1",
+   "en": "slowly",
+   "s": [
+    {
+     "es": "La tortuga camina despacio.",
+     "en": "The turtle walks slowly.",
+     "key": "despacio"
+    },
+    {
+     "es": "El abuelo camina despacio con su perro.",
+     "en": "Grandpa walks slowly with his dog.",
+     "key": "despacio"
+    }
+   ]
+  },
+  {
+   "id": "guau",
+   "w": "¡guau!",
+   "pos": "interjection",
+   "level": "A1",
+   "en": "woof!; wow!",
+   "s": [
+    {
+     "es": "El perro dice: ¡guau, guau!",
+     "en": "The dog says: woof, woof!",
+     "key": "guau"
+    },
+    {
+     "es": "¡Guau, qué caballo tan grande!",
+     "en": "Wow, what a big horse!",
+     "key": "Guau"
+    }
+   ]
+  }
+ ]
+}
