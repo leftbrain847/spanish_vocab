@@ -405,16 +405,6 @@ export default {
     return { bg: h.cls({ board: [40, 24, 200, 80], chalk: h.chalk(140, 74, "Lengua", 22), window: false }),
       subj: h.kid({ x: 90, y: 262, arms: ["down", "out"], ...ANA }) + h.desk(30, 204, 116) + h.kid({ x: 210, y: 262, arms: ["out", "down"], mood: "laugh", ...LUIS }) + h.desk(154, 204, 116) + h.pen(128, 186, 46, 0, P.blue, 9) + h.paper(184, 204, 40, 14, { lines: false }) };
   },
-  mochila_1: (k) => { const h = H(k), P = k.PAL, o = { x: 150, y: 240, legs: "walk", arms: ["down", "down"], face: "back", ...LUIS };
-    return { bg: k.bg.street(),
-      subj: h.kid(o) + k.R(110, 34, 26, 40, P.blue, 2) + k.R(138, 26, 24, 48, P.gold, 2) + k.R(164, 38, 24, 36, P.teal, 2) + k.R(94, 66, 112, 150, P.red2, 26) + k.R(94, 66, 112, 30, P.redD, 20)
-        + k.R(116, 168, 68, 40, P.redD, 12) + k.D(`<path d="M120,178 h60" stroke="${P.gold}" stroke-width="3"/>`) + k.head({ x: 150, y: 141, r: 20, face: "back", hair: "short", hc: LUIS.hc, skin: LUIS.skin }) + h.drop(84, 120, 1.3) + h.drop(214, 110, 1.3) + h.drop(222, 140, 1) + k.line("M70,170 q-8,10 0,20 M230,170 q8,10 0,20", P.ink, 2.6) };
-  },
-  mochila_2: (k) => { const h = H(k), P = k.PAL;
-    return { bg: k.bg.bedroom() + k.bed(206, 236, 100, P.purple),
-      subj: h.kid({ x: 84, y: 236, arms: ["down", "out"], ...ANA }) + k.R(118, 146, 50, 11, P.blue, 2) + k.R(120, 135, 46, 11, P.gold, 2) + k.R(116, 157, 54, 11, P.red2, 2)
-        + h.backpack(160, 238, .85, P.teal, true) + k.line("M184,152 q14,6 8,26 m-8,-6 l8,6 l4,-9", P.ink, 2.6) };
-  },
   goma_1: (k) => { const h = H(k), P = k.PAL;
     return { bg: h.tableTop(),
       subj: h.eraser(140, 220, 2.2) + h.pencil(40, 270, 200, -4, P.gold, 12) + h.paper(20, 110, 80, 70, { rot: -8 }) + k.D(`<circle cx="230" cy="240" r="3" fill="${P.rose}"/><circle cx="242" cy="232" r="2.4" fill="${P.rose}"/><circle cx="250" cy="244" r="2.6" fill="${P.rose}"/>`) };
@@ -625,14 +615,6 @@ export default {
     return { bg: k.bg.park(),
       subj: k.person(o) + k.R(174, 112, 22, 50, P.blueL, 6) + k.R(178, 104, 14, 10, P.blue, 2) + k.R(176, 128, 18, 32, P.blue2, 4) + h.drop(96, 100) + h.drop(150, 96)
         + k.food.water(240, 236, 1) + k.text(240, 150, "!", 30, P.red2) };
-  },
-  despacio_1: (k) => { const h = H(k), P = k.PAL;
-    return { bg: k.bg.park(),
-      subj: h.tortoise(100, 236, 1.15) + k.line("M10,226 h12 M28,226 h8", P.grayD, 3) + h.rabbit(240, 220, 1) + h.motion(200, 190, 3, 30) };
-  },
-  despacio_2: (k) => { const h = H(k), P = k.PAL, g = { x: 96, y: 236, legs: "walk", arms: ["down", "down"], mood: "happy", skin: P.skin[0], hair: "bald", hc: P.hair.white, beard: true, glasses: true, top: P.brown, bottom: P.grayD };
-    return { bg: k.bg.park(),
-      subj: k.person(g) + k.L("M126,184 V236 M126,184 q0,-10 -10,-8", P.wood, 5) + h.kid({ x: 236, y: 236, legs: "run", arms: ["out", "up"], mood: "laugh", ...LUIS }) + h.motion(196, 140, 3, 26) };
   },
   mal_1: (k) => { const h = H(k), P = k.PAL;
     return { bg: h.tableTop({ ty: 60 }),

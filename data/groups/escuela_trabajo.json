@@ -343,25 +343,6 @@
    ]
   },
   {
-   "id": "mochila",
-   "w": "la mochila",
-   "pos": "noun",
-   "level": "A1",
-   "en": "backpack, school bag",
-   "s": [
-    {
-     "es": "Mi mochila pesa mucho.",
-     "en": "My backpack is very heavy.",
-     "key": "mochila"
-    },
-    {
-     "es": "Pongo los libros en la mochila.",
-     "en": "I put the books in the backpack.",
-     "key": "mochila"
-    }
-   ]
-  },
-  {
    "id": "goma",
    "w": "la goma",
    "pos": "noun",
@@ -795,25 +776,6 @@
      "es": "Es importante beber agua.",
      "en": "It is important to drink water.",
      "key": "importante"
-    }
-   ]
-  },
-  {
-   "id": "despacio",
-   "w": "despacio",
-   "pos": "adverb",
-   "level": "A1",
-   "en": "slowly",
-   "s": [
-    {
-     "es": "La tortuga camina despacio.",
-     "en": "The tortoise walks slowly.",
-     "key": "despacio"
-    },
-    {
-     "es": "El abuelo camina despacio.",
-     "en": "Grandpa walks slowly.",
-     "key": "despacio"
     }
    ]
   },
