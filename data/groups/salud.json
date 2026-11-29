@@ -1,0 +1,142 @@
+{ "words": [
+  { "id": "la_enfermera", "w": "la enfermera", "pos": "noun", "level": "A1", "en": "the nurse",
+    "s": [
+      { "es": "La enfermera toma la temperatura al niño.", "en": "The nurse takes the boy's temperature.", "key": "enfermera" },
+      { "es": "La enfermera empuja una silla de ruedas.", "en": "The nurse pushes a wheelchair.", "key": "enfermera" } ] },
+  { "id": "la_medicina", "w": "la medicina", "pos": "noun", "level": "A1", "en": "the medicine",
+    "s": [
+      { "es": "La medicina está en el armario del baño.", "en": "The medicine is in the bathroom cabinet.", "key": "medicina" },
+      { "es": "El médico me da una medicina.", "en": "The doctor gives me a medicine.", "key": "medicina" } ] },
+  { "id": "la_pastilla", "w": "la pastilla", "pos": "noun", "level": "A2", "en": "the pill, the tablet",
+    "s": [
+      { "es": "Tomo una pastilla con un vaso de agua.", "en": "I take a pill with a glass of water.", "key": "pastilla" },
+      { "es": "Hay tres pastillas en la mesa.", "en": "There are three pills on the table.", "key": "pastillas" } ] },
+  { "id": "el_dolor", "w": "el dolor", "pos": "noun", "level": "A2", "en": "the pain, the ache",
+    "s": [
+      { "es": "Tengo dolor de cabeza.", "en": "I have a headache.", "key": "dolor" },
+      { "es": "Mi padre tiene dolor de espalda.", "en": "My father has back pain.", "key": "dolor" } ] },
+  { "id": "la_fiebre", "w": "la fiebre", "pos": "noun", "level": "A2", "en": "the fever",
+    "s": [
+      { "es": "El niño tiene fiebre y está en la cama.", "en": "The boy has a fever and is in bed.", "key": "fiebre" },
+      { "es": "Mi hija tiene fiebre y está en el sofá.", "en": "My daughter has a fever and is on the sofa.", "key": "fiebre" } ] },
+  { "id": "la_tos", "w": "la tos", "pos": "noun", "level": "A2", "en": "the cough",
+    "s": [
+      { "es": "Tengo tos y bebo té con miel.", "en": "I have a cough and I drink tea with honey.", "key": "tos" },
+      { "es": "El profesor tiene mucha tos en clase.", "en": "The teacher has a bad cough in class.", "key": "tos" } ] },
+  { "id": "el_resfriado", "w": "el resfriado", "pos": "noun", "level": "A2", "en": "the cold (illness)",
+    "s": [
+      { "es": "Tengo un resfriado y estoy en casa.", "en": "I have a cold and I am at home.", "key": "resfriado" },
+      { "es": "En invierno, mi hermano tiene un resfriado.", "en": "In winter, my brother has a cold.", "key": "resfriado" } ] },
+  { "id": "la_herida", "w": "la herida", "pos": "noun", "level": "A2", "en": "the wound, the cut",
+    "s": [
+      { "es": "Tengo una herida pequeña en la rodilla.", "en": "I have a small cut on my knee.", "key": "herida" },
+      { "es": "La enfermera limpia la herida del brazo.", "en": "The nurse cleans the cut on the arm.", "key": "herida" } ] },
+  { "id": "la_sangre", "w": "la sangre", "pos": "noun", "level": "A2", "en": "the blood",
+    "s": [
+      { "es": "Hay un poco de sangre en mi dedo.", "en": "There is a little blood on my finger.", "key": "sangre" },
+      { "es": "La enfermera me saca sangre.", "en": "The nurse takes a blood sample from me.", "key": "sangre" } ] },
+  { "id": "la_ambulancia", "w": "la ambulancia", "pos": "noun", "level": "A2", "en": "the ambulance",
+    "s": [
+      { "es": "La ambulancia llega al hospital.", "en": "The ambulance arrives at the hospital.", "key": "ambulancia" },
+      { "es": "Llamo a la ambulancia por teléfono.", "en": "I call the ambulance on the phone.", "key": "ambulancia" } ] },
+  { "id": "la_cita", "w": "la cita", "pos": "noun", "level": "A2", "en": "the appointment",
+    "s": [
+      { "es": "Tengo cita con el médico el lunes.", "en": "I have an appointment with the doctor on Monday.", "key": "cita" },
+      { "es": "Mi cita es a las diez.", "en": "My appointment is at ten.", "key": "cita" } ] },
+  { "id": "la_receta", "w": "la receta", "pos": "noun", "level": "A2", "en": "the prescription",
+    "s": [
+      { "es": "El médico escribe una receta.", "en": "The doctor writes a prescription.", "key": "receta" },
+      { "es": "Doy la receta en la farmacia.", "en": "I hand in the prescription at the pharmacy.", "key": "receta" } ] },
+  { "id": "el_dentista", "w": "el dentista", "pos": "noun", "level": "A1", "en": "the dentist",
+    "s": [
+      { "es": "El dentista mira mis dientes.", "en": "The dentist looks at my teeth.", "key": "dentista" },
+      { "es": "Mi hijo tiene miedo del dentista.", "en": "My son is afraid of the dentist.", "key": "dentista" } ] },
+  { "id": "el_termometro", "w": "el termómetro", "pos": "noun", "level": "A2", "en": "the thermometer",
+    "s": [
+      { "es": "El termómetro marca treinta y nueve.", "en": "The thermometer shows thirty-nine.", "key": "termómetro" },
+      { "es": "La abuela tiene el termómetro en la boca.", "en": "Grandma has the thermometer in her mouth.", "key": "termómetro" } ] },
+  { "id": "la_tirita", "w": "la tirita", "pos": "noun", "level": "A2", "en": "the plaster, the band-aid",
+    "s": [
+      { "es": "Mi madre me pone una tirita.", "en": "My mother puts a plaster on me.", "key": "tirita" },
+      { "es": "El futbolista lleva una tirita en la frente.", "en": "The footballer has a plaster on his forehead.", "key": "tirita" } ] },
+  { "id": "la_salud", "w": "la salud", "pos": "noun", "level": "A1", "en": "health",
+    "s": [
+      { "es": "La fruta es buena para la salud.", "en": "Fruit is good for your health.", "key": "salud" },
+      { "es": "El médico habla de la salud del corazón.", "en": "The doctor talks about heart health.", "key": "salud" } ] },
+  { "id": "el_jarabe", "w": "el jarabe", "pos": "noun", "level": "A2", "en": "the syrup (medicine)",
+    "s": [
+      { "es": "Mamá me da una cuchara de jarabe.", "en": "Mum gives me a spoonful of syrup.", "key": "jarabe" },
+      { "es": "Este jarabe sabe a fresa.", "en": "This syrup tastes of strawberry.", "key": "jarabe" } ] },
+  { "id": "el_paciente", "w": "el paciente", "pos": "noun", "level": "A2", "en": "the patient",
+    "s": [
+      { "es": "El paciente está en la cama del hospital.", "en": "The patient is in the hospital bed.", "key": "paciente" },
+      { "es": "Hay tres pacientes en la sala de espera.", "en": "There are three patients in the waiting room.", "key": "pacientes" } ] },
+  { "id": "la_gripe", "w": "la gripe", "pos": "noun", "level": "A2", "en": "the flu",
+    "s": [
+      { "es": "Tengo gripe y me duele todo.", "en": "I have the flu and everything hurts.", "key": "gripe" },
+      { "es": "Mucha gente tiene gripe en invierno.", "en": "Many people get the flu in winter.", "key": "gripe" } ] },
+  { "id": "la_vacuna", "w": "la vacuna", "pos": "noun", "level": "A2", "en": "the vaccine, the shot",
+    "s": [
+      { "es": "El niño recibe una vacuna en el brazo.", "en": "The boy gets a shot in his arm.", "key": "vacuna" },
+      { "es": "Mi perro necesita una vacuna.", "en": "My dog needs a vaccine.", "key": "vacuna" } ] },
+  { "id": "doler", "w": "doler", "pos": "verb", "level": "A1", "en": "to hurt, to ache",
+    "s": [
+      { "es": "Me duele el estómago.", "en": "My stomach hurts.", "key": "duele" },
+      { "es": "Le duelen los pies después de correr.", "en": "Her feet hurt after running.", "key": "duelen" } ] },
+  { "id": "cuidarse", "w": "cuidarse", "pos": "verb", "level": "A2", "en": "to take care of yourself",
+    "s": [
+      { "es": "La abuela se cuida y camina cada día.", "en": "Grandma looks after herself and walks every day.", "key": "se cuida" },
+      { "es": "¡Cuídate! Hace mucho frío.", "en": "Take care! It's very cold.", "key": "Cuídate" } ] },
+  { "id": "descansar", "w": "descansar", "pos": "verb", "level": "A1", "en": "to rest",
+    "s": [
+      { "es": "Estoy enfermo y necesito descansar.", "en": "I'm ill and I need to rest.", "key": "descansar" },
+      { "es": "Los ciclistas descansan debajo de un árbol.", "en": "The cyclists rest under a tree.", "key": "descansan" } ] },
+  { "id": "toser", "w": "toser", "pos": "verb", "level": "A2", "en": "to cough",
+    "s": [
+      { "es": "El abuelo tose en la parada del autobús.", "en": "Grandpa coughs at the bus stop.", "key": "tose" },
+      { "es": "Me tapo la boca cuando toso.", "en": "I cover my mouth when I cough.", "key": "toso" } ] },
+  { "id": "estornudar", "w": "estornudar", "pos": "verb", "level": "A2", "en": "to sneeze",
+    "s": [
+      { "es": "Las flores me hacen estornudar.", "en": "Flowers make me sneeze.", "key": "estornudar" },
+      { "es": "Mi hermana estornuda en un pañuelo.", "en": "My sister sneezes into a tissue.", "key": "estornuda" } ] },
+  { "id": "respirar", "w": "respirar", "pos": "verb", "level": "A2", "en": "to breathe",
+    "s": [
+      { "es": "Respiro el aire fresco del bosque.", "en": "I breathe the fresh forest air.", "key": "Respiro" },
+      { "es": "El médico dice: «Respira hondo».", "en": "The doctor says: \"Breathe deeply.\"", "key": "Respira" } ] },
+  { "id": "curar", "w": "curar", "pos": "verb", "level": "A2", "en": "to heal, to treat",
+    "s": [
+      { "es": "El veterinario cura al pájaro.", "en": "The vet treats the bird.", "key": "cura" },
+      { "es": "El médico cura la pierna del futbolista.", "en": "The doctor treats the footballer's leg.", "key": "cura" } ] },
+  { "id": "sentirse", "w": "sentirse", "pos": "verb", "level": "A2", "en": "to feel",
+    "s": [
+      { "es": "Hoy me siento muy bien.", "en": "Today I feel very well.", "key": "me siento" },
+      { "es": "Mi padre no se siente bien.", "en": "My father doesn't feel well.", "key": "se siente" } ] },
+  { "id": "sano", "w": "sano", "pos": "adjective", "level": "A1", "en": "healthy",
+    "s": [
+      { "es": "Mi abuelo está sano y corre mucho.", "en": "My grandpa is healthy and runs a lot.", "key": "sano" },
+      { "es": "Este desayuno es muy sano.", "en": "This breakfast is very healthy.", "key": "sano" } ] },
+  { "id": "mareado", "w": "mareado", "pos": "adjective", "level": "A2", "en": "dizzy, seasick",
+    "s": [
+      { "es": "Estoy mareado en el barco.", "en": "I feel seasick on the boat.", "key": "mareado" },
+      { "es": "Me levanto rápido y estoy mareada.", "en": "I get up fast and I feel dizzy.", "key": "mareada" } ] },
+  { "id": "roto", "w": "roto", "pos": "adjective", "level": "A2", "en": "broken",
+    "s": [
+      { "es": "Tiene el brazo roto.", "en": "He has a broken arm.", "key": "roto" },
+      { "es": "Mi hermana tiene la pierna rota.", "en": "My sister has a broken leg.", "key": "rota" } ] },
+  { "id": "mal", "w": "mal", "pos": "adverb", "level": "A1", "en": "badly, unwell",
+    "s": [
+      { "es": "Hoy me encuentro mal.", "en": "Today I feel unwell.", "key": "mal" },
+      { "es": "El niño duerme mal por la tos.", "en": "The boy sleeps badly because of his cough.", "key": "mal" } ] },
+  { "id": "socorro", "w": "¡socorro!", "pos": "interjection", "level": "A2", "en": "help!",
+    "s": [
+      { "es": "¡Socorro! Mi amigo no sabe nadar.", "en": "Help! My friend can't swim.", "key": "¡Socorro!" },
+      { "es": "¡Socorro! El gato está en el árbol.", "en": "Help! The cat is up the tree.", "key": "¡Socorro!" } ] },
+  { "id": "que_te_pasa", "w": "¿qué te pasa?", "pos": "phrase", "level": "A1", "en": "what's wrong?",
+    "s": [
+      { "es": "¿Qué te pasa? ¿Te duele algo?", "en": "What's wrong? Does something hurt?", "key": "¿Qué te pasa?" },
+      { "es": "¿Qué te pasa? Tienes mala cara.", "en": "What's wrong? You look unwell.", "key": "¿Qué te pasa?" } ] },
+  { "id": "que_te_mejores", "w": "¡que te mejores!", "pos": "phrase", "level": "A2", "en": "get well soon!",
+    "s": [
+      { "es": "¡Que te mejores pronto!", "en": "Get well soon!", "key": "Que te mejores" },
+      { "es": "La tarjeta dice: «¡Que te mejores!»", "en": "The card says: \"Get well soon!\"", "key": "Que te mejores" } ] }
+] }
