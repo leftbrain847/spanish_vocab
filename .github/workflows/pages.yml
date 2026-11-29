@@ -40,7 +40,9 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - run: pip install -q -r scripts/audio_requirements.txt && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: pip install -q -r scripts/audio_requirements.txt
+      - name: ffmpeg (preinstalled on GitHub runners; install only if missing, after refreshing the package index)
+        run: command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
       - name: Voice model (pinned by hash in scripts/audio.py)
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
@@ -82,7 +84,9 @@ jobs:
           path: dist
 
   deploy:
+    # explicit: the default success() also looks at audio (build's dependency), so one failed group would skip deploy
     needs: build
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
     permissions:
       pages: write

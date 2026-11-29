@@ -5,4 +5,4 @@ what: "Every A1-A2 Spanish word as paper-cut picture scenes in practical groups,
 next: "Fill all 26 groups (~1,065 words); then a second pass on any scene the blind review flags"              # the next step
 active: true         # true pulls this repo's tasks into J's queue
 public: true         # informational; each sprint day's snapshot decides publishing
-settings_done: false  # J sets the repo settings listed in CLAUDE.md, then this flips to true
+settings_done: true  # J sets the repo settings listed in CLAUDE.md, then this flips to true
