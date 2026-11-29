@@ -1,0 +1,859 @@
+{
+ "words": [
+  {
+   "id": "sol",
+   "w": "el sol",
+   "pos": "noun",
+   "level": "A1",
+   "en": "sun",
+   "s": [
+    {
+     "es": "El sol sale detrás de la montaña.",
+     "en": "The sun comes up behind the mountain.",
+     "key": "sol"
+    },
+    {
+     "es": "Mi gato duerme al sol.",
+     "en": "My cat sleeps in the sun.",
+     "key": "sol"
+    }
+   ]
+  },
+  {
+   "id": "lluvia",
+   "w": "la lluvia",
+   "pos": "noun",
+   "level": "A1",
+   "en": "rain",
+   "s": [
+    {
+     "es": "La lluvia cae sobre la ciudad.",
+     "en": "The rain falls on the city.",
+     "key": "lluvia"
+    },
+    {
+     "es": "Miro la lluvia desde la ventana.",
+     "en": "I watch the rain from the window.",
+     "key": "lluvia"
+    }
+   ]
+  },
+  {
+   "id": "llover",
+   "w": "llover",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to rain",
+   "s": [
+    {
+     "es": "Hoy llueve mucho en el parque.",
+     "en": "It's raining a lot in the park today.",
+     "key": "llueve"
+    },
+    {
+     "es": "Va a llover esta tarde.",
+     "en": "It's going to rain this afternoon.",
+     "key": "llover"
+    }
+   ]
+  },
+  {
+   "id": "nieve",
+   "w": "la nieve",
+   "pos": "noun",
+   "level": "A1",
+   "en": "snow",
+   "s": [
+    {
+     "es": "Los niños juegan en la nieve.",
+     "en": "The children play in the snow.",
+     "key": "nieve"
+    },
+    {
+     "es": "Hay nieve en la montaña.",
+     "en": "There is snow on the mountain.",
+     "key": "nieve"
+    }
+   ]
+  },
+  {
+   "id": "viento",
+   "w": "el viento",
+   "pos": "noun",
+   "level": "A1",
+   "en": "wind",
+   "s": [
+    {
+     "es": "El viento mueve los árboles.",
+     "en": "The wind moves the trees.",
+     "key": "viento"
+    },
+    {
+     "es": "El viento se lleva mi sombrero.",
+     "en": "The wind blows my hat away.",
+     "key": "viento"
+    }
+   ]
+  },
+  {
+   "id": "nube",
+   "w": "la nube",
+   "pos": "noun",
+   "level": "A1",
+   "en": "cloud",
+   "s": [
+    {
+     "es": "Hay una nube blanca en el cielo.",
+     "en": "There is a white cloud in the sky.",
+     "key": "nube"
+    },
+    {
+     "es": "Una nube tapa el sol.",
+     "en": "A cloud covers the sun.",
+     "key": "nube"
+    }
+   ]
+  },
+  {
+   "id": "calor",
+   "w": "el calor",
+   "pos": "noun",
+   "level": "A1",
+   "en": "heat; (tener calor) to be hot",
+   "s": [
+    {
+     "es": "Tengo mucho calor con este sol.",
+     "en": "I'm very hot in this sun.",
+     "key": "calor"
+    },
+    {
+     "es": "El perro tiene calor y bebe agua.",
+     "en": "The dog is hot and drinks water.",
+     "key": "calor"
+    }
+   ]
+  },
+  {
+   "id": "cielo",
+   "w": "el cielo",
+   "pos": "noun",
+   "level": "A1",
+   "en": "sky",
+   "s": [
+    {
+     "es": "El cielo está azul hoy.",
+     "en": "The sky is blue today.",
+     "key": "cielo"
+    },
+    {
+     "es": "El cielo está gris y oscuro.",
+     "en": "The sky is grey and dark.",
+     "key": "cielo"
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "w": "el mar",
+   "pos": "noun",
+   "level": "A1",
+   "en": "sea",
+   "s": [
+    {
+     "es": "El mar está tranquilo hoy.",
+     "en": "The sea is calm today.",
+     "key": "mar"
+    },
+    {
+     "es": "Me gusta nadar en el mar.",
+     "en": "I like swimming in the sea.",
+     "key": "mar"
+    }
+   ]
+  },
+  {
+   "id": "rio",
+   "w": "el río",
+   "pos": "noun",
+   "level": "A1",
+   "en": "river",
+   "s": [
+    {
+     "es": "Un río pasa por el pueblo.",
+     "en": "A river runs through the town.",
+     "key": "río"
+    },
+    {
+     "es": "Mi abuelo pesca en el río.",
+     "en": "My grandfather fishes in the river.",
+     "key": "río"
+    }
+   ]
+  },
+  {
+   "id": "montana",
+   "w": "la montaña",
+   "pos": "noun",
+   "level": "A1",
+   "en": "mountain",
+   "s": [
+    {
+     "es": "Subimos a la montaña en julio.",
+     "en": "We climb the mountain in July.",
+     "key": "montaña"
+    },
+    {
+     "es": "La casa está cerca de la montaña.",
+     "en": "The house is near the mountain.",
+     "key": "montaña"
+    }
+   ]
+  },
+  {
+   "id": "playa",
+   "w": "la playa",
+   "pos": "noun",
+   "level": "A1",
+   "en": "beach",
+   "s": [
+    {
+     "es": "Vamos a la playa en verano.",
+     "en": "We go to the beach in summer.",
+     "key": "playa"
+    },
+    {
+     "es": "El niño hace un castillo en la playa.",
+     "en": "The boy makes a castle on the beach.",
+     "key": "playa"
+    }
+   ]
+  },
+  {
+   "id": "arbol",
+   "w": "el árbol",
+   "pos": "noun",
+   "level": "A1",
+   "en": "tree",
+   "s": [
+    {
+     "es": "El pájaro está en el árbol.",
+     "en": "The bird is in the tree.",
+     "key": "árbol"
+    },
+    {
+     "es": "Leo un libro debajo del árbol.",
+     "en": "I read a book under the tree.",
+     "key": "árbol"
+    }
+   ]
+  },
+  {
+   "id": "flor",
+   "w": "la flor",
+   "pos": "noun",
+   "level": "A1",
+   "en": "flower",
+   "s": [
+    {
+     "es": "La flor es roja y bonita.",
+     "en": "The flower is red and pretty.",
+     "key": "flor"
+    },
+    {
+     "es": "Le doy una flor a mi madre.",
+     "en": "I give a flower to my mother.",
+     "key": "flor"
+    }
+   ]
+  },
+  {
+   "id": "bosque",
+   "w": "el bosque",
+   "pos": "noun",
+   "level": "A1",
+   "en": "forest, woods",
+   "s": [
+    {
+     "es": "Hay muchos árboles en el bosque.",
+     "en": "There are many trees in the forest.",
+     "key": "bosque"
+    },
+    {
+     "es": "Caminamos por el bosque con el perro.",
+     "en": "We walk through the woods with the dog.",
+     "key": "bosque"
+    }
+   ]
+  },
+  {
+   "id": "estacion",
+   "w": "la estación",
+   "pos": "noun",
+   "level": "A1",
+   "en": "season",
+   "s": [
+    {
+     "es": "El año tiene cuatro estaciones.",
+     "en": "The year has four seasons.",
+     "key": "estaciones"
+    },
+    {
+     "es": "Mi estación favorita es el otoño.",
+     "en": "My favourite season is autumn.",
+     "key": "estación"
+    }
+   ]
+  },
+  {
+   "id": "verano",
+   "w": "el verano",
+   "pos": "noun",
+   "level": "A1",
+   "en": "summer",
+   "s": [
+    {
+     "es": "En verano comemos helado.",
+     "en": "In summer we eat ice cream.",
+     "key": "verano"
+    },
+    {
+     "es": "En verano vamos a la piscina.",
+     "en": "In summer we go to the pool.",
+     "key": "verano"
+    }
+   ]
+  },
+  {
+   "id": "invierno",
+   "w": "el invierno",
+   "pos": "noun",
+   "level": "A1",
+   "en": "winter",
+   "s": [
+    {
+     "es": "En invierno llevo abrigo y bufanda.",
+     "en": "In winter I wear a coat and scarf.",
+     "key": "invierno"
+    },
+    {
+     "es": "En invierno esquiamos en la montaña.",
+     "en": "In winter we ski in the mountains.",
+     "key": "invierno"
+    }
+   ]
+  },
+  {
+   "id": "primavera",
+   "w": "la primavera",
+   "pos": "noun",
+   "level": "A1",
+   "en": "spring",
+   "s": [
+    {
+     "es": "En primavera hay muchas flores.",
+     "en": "In spring there are lots of flowers.",
+     "key": "primavera"
+    },
+    {
+     "es": "Los pájaros cantan en primavera.",
+     "en": "Birds sing in spring.",
+     "key": "primavera"
+    }
+   ]
+  },
+  {
+   "id": "otono",
+   "w": "el otoño",
+   "pos": "noun",
+   "level": "A1",
+   "en": "autumn, fall",
+   "s": [
+    {
+     "es": "En otoño las hojas caen.",
+     "en": "In autumn the leaves fall.",
+     "key": "otoño"
+    },
+    {
+     "es": "En otoño recogemos hojas en el parque.",
+     "en": "In autumn we rake up leaves in the park.",
+     "key": "otoño"
+    }
+   ]
+  },
+  {
+   "id": "hace_buen_tiempo",
+   "w": "hace buen tiempo",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "the weather is nice",
+   "s": [
+    {
+     "es": "Hoy hace buen tiempo para un pícnic.",
+     "en": "The weather is nice for a picnic today.",
+     "key": "hace buen tiempo"
+    },
+    {
+     "es": "Hace buen tiempo y salimos a pasear.",
+     "en": "The weather is nice and we go out for a walk.",
+     "key": "Hace buen tiempo"
+    }
+   ]
+  },
+  {
+   "id": "hace_mal_tiempo",
+   "w": "hace mal tiempo",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "the weather is bad",
+   "s": [
+    {
+     "es": "Hace mal tiempo y no salimos.",
+     "en": "The weather is bad and we don't go out.",
+     "key": "Hace mal tiempo"
+    },
+    {
+     "es": "Hoy hace mal tiempo en el mar.",
+     "en": "The weather is bad at sea today.",
+     "key": "hace mal tiempo"
+    }
+   ]
+  },
+  {
+   "id": "hace_calor",
+   "w": "hace calor",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "it's hot (weather)",
+   "s": [
+    {
+     "es": "Hace calor y bebo agua fría.",
+     "en": "It's hot and I drink cold water.",
+     "key": "Hace calor"
+    },
+    {
+     "es": "Hace calor en la oficina.",
+     "en": "It's hot in the office.",
+     "key": "Hace calor"
+    }
+   ]
+  },
+  {
+   "id": "hace_frio",
+   "w": "hace frío",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "it's cold (weather)",
+   "s": [
+    {
+     "es": "Hace frío en la calle.",
+     "en": "It's cold outside in the street.",
+     "key": "Hace frío"
+    },
+    {
+     "es": "Hace frío y tomo una sopa caliente.",
+     "en": "It's cold and I have a hot soup.",
+     "key": "Hace frío"
+    }
+   ]
+  },
+  {
+   "id": "que_tiempo_hace",
+   "w": "¿qué tiempo hace?",
+   "pos": "question",
+   "level": "A1",
+   "en": "what's the weather like?",
+   "s": [
+    {
+     "es": "¿Qué tiempo hace hoy?",
+     "en": "What's the weather like today?",
+     "key": "Qué tiempo hace"
+    },
+    {
+     "es": "Miro el móvil para ver qué tiempo hace.",
+     "en": "I check my phone to see what the weather is like.",
+     "key": "qué tiempo hace"
+    }
+   ]
+  },
+  {
+   "id": "nevar",
+   "w": "nevar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to snow",
+   "s": [
+    {
+     "es": "Nieva mucho en mi pueblo.",
+     "en": "It snows a lot in my town.",
+     "key": "Nieva"
+    },
+    {
+     "es": "Empieza a nevar y el niño sonríe.",
+     "en": "It starts to snow and the boy smiles.",
+     "key": "nevar"
+    }
+   ]
+  },
+  {
+   "id": "tormenta",
+   "w": "la tormenta",
+   "pos": "noun",
+   "level": "A2",
+   "en": "storm",
+   "s": [
+    {
+     "es": "Hay una tormenta con muchos rayos.",
+     "en": "There is a storm with lots of lightning.",
+     "key": "tormenta"
+    },
+    {
+     "es": "El perro tiene miedo de la tormenta.",
+     "en": "The dog is afraid of the storm.",
+     "key": "tormenta"
+    }
+   ]
+  },
+  {
+   "id": "luna",
+   "w": "la luna",
+   "pos": "noun",
+   "level": "A1",
+   "en": "moon",
+   "s": [
+    {
+     "es": "La luna está llena esta noche.",
+     "en": "The moon is full tonight.",
+     "key": "luna"
+    },
+    {
+     "es": "El gato mira la luna desde el tejado.",
+     "en": "The cat looks at the moon from the roof.",
+     "key": "luna"
+    }
+   ]
+  },
+  {
+   "id": "estrella",
+   "w": "la estrella",
+   "pos": "noun",
+   "level": "A1",
+   "en": "star",
+   "s": [
+    {
+     "es": "Hay muchas estrellas en el cielo.",
+     "en": "There are many stars in the sky.",
+     "key": "estrellas"
+    },
+    {
+     "es": "Miramos las estrellas en el campo.",
+     "en": "We look at the stars in the countryside.",
+     "key": "estrellas"
+    }
+   ]
+  },
+  {
+   "id": "lago",
+   "w": "el lago",
+   "pos": "noun",
+   "level": "A1",
+   "en": "lake",
+   "s": [
+    {
+     "es": "Hay patos en el lago.",
+     "en": "There are ducks on the lake.",
+     "key": "lago"
+    },
+    {
+     "es": "Paseamos en barca por el lago.",
+     "en": "We go out in a boat on the lake.",
+     "key": "lago"
+    }
+   ]
+  },
+  {
+   "id": "hoja",
+   "w": "la hoja",
+   "pos": "noun",
+   "level": "A1",
+   "en": "leaf",
+   "s": [
+    {
+     "es": "El niño tiene una hoja muy grande.",
+     "en": "The boy has a very big leaf.",
+     "key": "hoja"
+    },
+    {
+     "es": "La oruga come una hoja.",
+     "en": "The caterpillar eats a leaf.",
+     "key": "hoja"
+    }
+   ]
+  },
+  {
+   "id": "hierba",
+   "w": "la hierba",
+   "pos": "noun",
+   "level": "A2",
+   "en": "grass",
+   "s": [
+    {
+     "es": "La vaca come hierba en el campo.",
+     "en": "The cow eats grass in the field.",
+     "key": "hierba"
+    },
+    {
+     "es": "Me siento en la hierba del parque.",
+     "en": "I sit on the grass in the park.",
+     "key": "hierba"
+    }
+   ]
+  },
+  {
+   "id": "piedra",
+   "w": "la piedra",
+   "pos": "noun",
+   "level": "A1",
+   "en": "stone, rock",
+   "s": [
+    {
+     "es": "El niño tira una piedra al río.",
+     "en": "The boy throws a stone into the river.",
+     "key": "piedra"
+    },
+    {
+     "es": "Hay una piedra grande en el camino.",
+     "en": "There is a big rock on the path.",
+     "key": "piedra"
+    }
+   ]
+  },
+  {
+   "id": "arena",
+   "w": "la arena",
+   "pos": "noun",
+   "level": "A2",
+   "en": "sand",
+   "s": [
+    {
+     "es": "La arena de la playa está caliente.",
+     "en": "The sand on the beach is hot.",
+     "key": "arena"
+    },
+    {
+     "es": "Tengo arena en los zapatos.",
+     "en": "I have sand in my shoes.",
+     "key": "arena"
+    }
+   ]
+  },
+  {
+   "id": "arcoiris",
+   "w": "el arcoíris",
+   "pos": "noun",
+   "level": "A2",
+   "en": "rainbow",
+   "s": [
+    {
+     "es": "Hay un arcoíris después de la lluvia.",
+     "en": "There is a rainbow after the rain.",
+     "key": "arcoíris"
+    },
+    {
+     "es": "El niño pinta un arcoíris.",
+     "en": "The boy paints a rainbow.",
+     "key": "arcoíris"
+    }
+   ]
+  },
+  {
+   "id": "paraguas",
+   "w": "el paraguas",
+   "pos": "noun",
+   "level": "A1",
+   "en": "umbrella",
+   "s": [
+    {
+     "es": "Llevo un paraguas porque llueve.",
+     "en": "I carry an umbrella because it's raining.",
+     "key": "paraguas"
+    },
+    {
+     "es": "El paraguas rojo está en la puerta.",
+     "en": "The red umbrella is by the door.",
+     "key": "paraguas"
+    }
+   ]
+  },
+  {
+   "id": "naturaleza",
+   "w": "la naturaleza",
+   "pos": "noun",
+   "level": "A2",
+   "en": "nature",
+   "s": [
+    {
+     "es": "Me gusta pasear por la naturaleza.",
+     "en": "I like walking in nature.",
+     "key": "naturaleza"
+    },
+    {
+     "es": "Cuidamos la naturaleza y no tiramos basura.",
+     "en": "We look after nature and don't drop litter.",
+     "key": "naturaleza"
+    }
+   ]
+  },
+  {
+   "id": "temperatura",
+   "w": "la temperatura",
+   "pos": "noun",
+   "level": "A2",
+   "en": "temperature",
+   "s": [
+    {
+     "es": "La temperatura hoy es de treinta grados.",
+     "en": "The temperature today is thirty degrees.",
+     "key": "temperatura"
+    },
+    {
+     "es": "La temperatura baja por la noche.",
+     "en": "The temperature drops at night.",
+     "key": "temperatura"
+    }
+   ]
+  },
+  {
+   "id": "soleado",
+   "w": "soleado",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "sunny",
+   "s": [
+    {
+     "es": "Hoy es un día soleado.",
+     "en": "Today is a sunny day.",
+     "key": "soleado"
+    },
+    {
+     "es": "La casa tiene un jardín soleado.",
+     "en": "The house has a sunny garden.",
+     "key": "soleado"
+    }
+   ]
+  },
+  {
+   "id": "nublado",
+   "w": "nublado",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "cloudy",
+   "s": [
+    {
+     "es": "El cielo está muy nublado.",
+     "en": "The sky is very cloudy.",
+     "key": "nublado"
+    },
+    {
+     "es": "Es un día nublado en la playa.",
+     "en": "It's a cloudy day at the beach.",
+     "key": "nublado"
+    }
+   ]
+  },
+  {
+   "id": "mojado",
+   "w": "mojado",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "wet",
+   "s": [
+    {
+     "es": "El perro está muy mojado.",
+     "en": "The dog is very wet.",
+     "key": "mojado"
+    },
+    {
+     "es": "Mi ropa está mojada por la lluvia.",
+     "en": "My clothes are wet from the rain.",
+     "key": "mojada"
+    }
+   ]
+  },
+  {
+   "id": "seco",
+   "w": "seco",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "dry",
+   "s": [
+    {
+     "es": "El suelo está muy seco.",
+     "en": "The ground is very dry.",
+     "key": "seco"
+    },
+    {
+     "es": "La ropa ya está seca.",
+     "en": "The washing is dry now.",
+     "key": "seca"
+    }
+   ]
+  },
+  {
+   "id": "brillar",
+   "w": "brillar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to shine",
+   "s": [
+    {
+     "es": "El sol brilla sobre el mar.",
+     "en": "The sun shines on the sea.",
+     "key": "brilla"
+    },
+    {
+     "es": "La luna brilla sobre el pueblo.",
+     "en": "The moon shines over the town.",
+     "key": "brilla"
+    }
+   ]
+  },
+  {
+   "id": "soplar",
+   "w": "soplar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to blow",
+   "s": [
+    {
+     "es": "El viento sopla y la cometa vuela.",
+     "en": "The wind blows and the kite flies.",
+     "key": "sopla"
+    },
+    {
+     "es": "El niño sopla las velas.",
+     "en": "The boy blows out the candles.",
+     "key": "sopla"
+    }
+   ]
+  },
+  {
+   "id": "plantar",
+   "w": "plantar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to plant",
+   "s": [
+    {
+     "es": "Plantamos un árbol en el jardín.",
+     "en": "We plant a tree in the garden.",
+     "key": "Plantamos"
+    },
+    {
+     "es": "Mi abuela planta flores en primavera.",
+     "en": "My grandmother plants flowers in spring.",
+     "key": "planta"
+    }
+   ]
+  }
+ ]
+}
