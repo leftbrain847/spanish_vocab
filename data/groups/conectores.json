@@ -1,0 +1,166 @@
+{ "words": [
+  { "id": "y", "w": "y", "pos": "conjunction", "level": "A1", "en": "and",
+    "s": [
+      { "es": "Para cenar quiero pan y queso.", "en": "For dinner I want bread and cheese.", "key": "y" },
+      { "es": "Mi perro y mi gato duermen juntos.", "en": "My dog and my cat sleep together.", "key": "y" } ] },
+  { "id": "o", "w": "o", "pos": "conjunction", "level": "A1", "en": "or",
+    "s": [
+      { "es": "¿Quieres té o café?", "en": "Do you want tea or coffee?", "key": "o" },
+      { "es": "¿Me pongo la camisa roja o la azul?", "en": "Do I put on the red shirt or the blue one?", "key": "o" } ] },
+  { "id": "pero", "w": "pero", "pos": "conjunction", "level": "A1", "en": "but",
+    "s": [
+      { "es": "Hace sol, pero llevo paraguas.", "en": "It's sunny, but I'm carrying an umbrella.", "key": "pero" },
+      { "es": "Tengo hambre, pero la nevera está vacía.", "en": "I'm hungry, but the fridge is empty.", "key": "pero" } ] },
+  { "id": "porque", "w": "porque", "pos": "conjunction", "level": "A1", "en": "because",
+    "s": [
+      { "es": "Llevo abrigo porque hace frío.", "en": "I'm wearing a coat because it's cold.", "key": "porque" },
+      { "es": "El niño llora porque su helado está en el suelo.", "en": "The boy is crying because his ice cream is on the floor.", "key": "porque" } ] },
+  { "id": "si_cond", "w": "si", "pos": "conjunction", "level": "A1", "en": "if",
+    "s": [
+      { "es": "Si llueve, no salgo de casa.", "en": "If it rains, I don't leave the house.", "key": "Si" },
+      { "es": "Si hace sol, vamos a la playa.", "en": "If it's sunny, we go to the beach.", "key": "Si" } ] },
+  { "id": "cuando", "w": "cuando", "pos": "conjunction", "level": "A1", "en": "when",
+    "s": [
+      { "es": "Bailo cuando escucho música.", "en": "I dance when I listen to music.", "key": "cuando" },
+      { "es": "Cuando hace frío, bebo té caliente.", "en": "When it's cold, I drink hot tea.", "key": "Cuando" } ] },
+  { "id": "como", "w": "como", "pos": "conjunction", "level": "A1", "en": "like, as",
+    "s": [
+      { "es": "Ella canta como un pájaro.", "en": "She sings like a bird.", "key": "como" },
+      { "es": "Tu perro es grande como un caballo.", "en": "Your dog is as big as a horse.", "key": "como" } ] },
+  { "id": "que", "w": "que", "pos": "conjunction", "level": "A1", "en": "that, who, which",
+    "s": [
+      { "es": "El chico que corre es mi hermano.", "en": "The boy who is running is my brother.", "key": "que" },
+      { "es": "Creo que va a llover.", "en": "I think that it's going to rain.", "key": "que" } ] },
+  { "id": "aunque", "w": "aunque", "pos": "conjunction", "level": "A2", "en": "although, even though",
+    "s": [
+      { "es": "Corro en el parque aunque llueve.", "en": "I run in the park even though it's raining.", "key": "aunque" },
+      { "es": "Como helado aunque hace frío.", "en": "I eat ice cream even though it's cold.", "key": "aunque" } ] },
+  { "id": "tambien", "w": "también", "pos": "adverb", "level": "A1", "en": "also, too",
+    "s": [
+      { "es": "Yo llevo gafas y mi amigo también.", "en": "I wear glasses and my friend does too.", "key": "también" },
+      { "es": "El perro come y el gato también.", "en": "The dog is eating and the cat is too.", "key": "también" } ] },
+  { "id": "tampoco", "w": "tampoco", "pos": "adverb", "level": "A1", "en": "neither, not either",
+    "s": [
+      { "es": "No tengo paraguas y tú tampoco.", "en": "I don't have an umbrella and you don't either.", "key": "tampoco" },
+      { "es": "A mí no me gusta la sopa, y a ella tampoco.", "en": "I don't like the soup, and she doesn't either.", "key": "tampoco" } ] },
+  { "id": "entonces", "w": "entonces", "pos": "adverb", "level": "A1", "en": "so, then",
+    "s": [
+      { "es": "Está oscuro, entonces enciendo la lámpara.", "en": "It's dark, so I turn on the lamp.", "key": "entonces" },
+      { "es": "Tengo sueño, entonces me voy a la cama.", "en": "I'm sleepy, so I'm going to bed.", "key": "entonces" } ] },
+  { "id": "ademas", "w": "además", "pos": "adverb", "level": "A2", "en": "besides, also, in addition",
+    "s": [
+      { "es": "Hace frío y además llueve.", "en": "It's cold and it's also raining.", "key": "además" },
+      { "es": "Compro pan y, además, un poco de leche.", "en": "I buy bread and, besides that, a little milk.", "key": "además" } ] },
+  { "id": "asi", "w": "así", "pos": "adverb", "level": "A2", "en": "like this, this way",
+    "s": [
+      { "es": "Mira, se baila así.", "en": "Look, you dance like this.", "key": "así" },
+      { "es": "Corta el pan así, con cuidado.", "en": "Cut the bread like this, carefully.", "key": "así" } ] },
+  { "id": "por_eso", "w": "por eso", "pos": "phrase", "level": "A2", "en": "that's why, so",
+    "s": [
+      { "es": "Llueve, por eso llevo paraguas.", "en": "It's raining, that's why I have an umbrella.", "key": "por eso" },
+      { "es": "No tengo coche, por eso voy en bici.", "en": "I don't have a car, that's why I go by bike.", "key": "por eso" } ] },
+  { "id": "el_art", "w": "el", "pos": "article", "level": "A1", "en": "the (masculine)",
+    "s": [
+      { "es": "El coche es rojo.", "en": "The car is red.", "key": "El" },
+      { "es": "El libro está en la mesa.", "en": "The book is on the table.", "key": "El" } ] },
+  { "id": "la_art", "w": "la", "pos": "article", "level": "A1", "en": "the (feminine)",
+    "s": [
+      { "es": "La puerta está abierta.", "en": "The door is open.", "key": "La" },
+      { "es": "La manzana es muy verde.", "en": "The apple is very green.", "key": "La" } ] },
+  { "id": "los_art", "w": "los", "pos": "article", "level": "A1", "en": "the (masculine plural)",
+    "s": [
+      { "es": "Los niños juegan en el parque.", "en": "The children are playing in the park.", "key": "Los" },
+      { "es": "Los zapatos están debajo de la cama.", "en": "The shoes are under the bed.", "key": "Los" } ] },
+  { "id": "las_art", "w": "las", "pos": "article", "level": "A1", "en": "the (feminine plural)",
+    "s": [
+      { "es": "Las flores son amarillas.", "en": "The flowers are yellow.", "key": "Las" },
+      { "es": "Las naranjas están en la mesa.", "en": "The oranges are on the table.", "key": "Las" } ] },
+  { "id": "un", "w": "un", "pos": "article", "level": "A1", "en": "a, an (masculine)",
+    "s": [
+      { "es": "Tengo un perro muy grande.", "en": "I have a very big dog.", "key": "un" },
+      { "es": "Hay un pájaro en el árbol.", "en": "There is a bird in the tree.", "key": "un" } ] },
+  { "id": "una", "w": "una", "pos": "article", "level": "A1", "en": "a, an (feminine)",
+    "s": [
+      { "es": "Quiero una manzana, por favor.", "en": "I'd like an apple, please.", "key": "una" },
+      { "es": "Hay una casa en la montaña.", "en": "There is a house on the mountain.", "key": "una" } ] },
+  { "id": "unos", "w": "unos", "pos": "article", "level": "A1", "en": "some (masculine)",
+    "s": [
+      { "es": "Hay unos libros en la mesa.", "en": "There are some books on the table.", "key": "unos" },
+      { "es": "Unos niños juegan al fútbol.", "en": "Some children are playing football.", "key": "Unos" } ] },
+  { "id": "unas", "w": "unas", "pos": "article", "level": "A1", "en": "some (feminine)",
+    "s": [
+      { "es": "Compro unas flores para mi madre.", "en": "I'm buying some flowers for my mother.", "key": "unas" },
+      { "es": "Hay unas nubes en el cielo.", "en": "There are some clouds in the sky.", "key": "unas" } ] },
+  { "id": "al", "w": "al", "pos": "article", "level": "A1", "en": "to the (a + el)",
+    "s": [
+      { "es": "Los domingos vamos al parque.", "en": "On Sundays we go to the park.", "key": "al" },
+      { "es": "Voy al mercado con mi madre.", "en": "I'm going to the market with my mother.", "key": "al" } ] },
+  { "id": "del", "w": "del", "pos": "article", "level": "A1", "en": "of the, from the (de + el)",
+    "s": [
+      { "es": "Esta es la casa del perro.", "en": "This is the dog's house.", "key": "del" },
+      { "es": "La puerta del coche está abierta.", "en": "The car door is open.", "key": "del" } ] },
+  { "id": "este", "w": "este", "pos": "determiner", "level": "A1", "en": "this (near me)",
+    "s": [
+      { "es": "Quiero este pastel, por favor.", "en": "I'd like this cake, please.", "key": "este" },
+      { "es": "Este coche es de mi padre.", "en": "This car is my father's.", "key": "Este" } ] },
+  { "id": "ese", "w": "ese", "pos": "determiner", "level": "A1", "en": "that (near you)",
+    "s": [
+      { "es": "Ese libro es mío.", "en": "That book is mine.", "key": "Ese" },
+      { "es": "Me gusta ese sombrero.", "en": "I like that hat.", "key": "ese" } ] },
+  { "id": "aquel", "w": "aquel", "pos": "determiner", "level": "A1", "en": "that (over there, far away)",
+    "s": [
+      { "es": "Aquel barco es muy grande.", "en": "That boat over there is very big.", "key": "Aquel" },
+      { "es": "Vivo en aquella casa de allí.", "en": "I live in that house over there.", "key": "aquella" } ] },
+  { "id": "esto", "w": "esto", "pos": "pronoun", "level": "A1", "en": "this (thing)",
+    "s": [
+      { "es": "¿Qué es esto en mi plato?", "en": "What is this on my plate?", "key": "esto" },
+      { "es": "Esto es para ti.", "en": "This is for you.", "key": "Esto" } ] },
+  { "id": "eso", "w": "eso", "pos": "pronoun", "level": "A1", "en": "that (thing)",
+    "s": [
+      { "es": "¿Qué es eso en el cielo?", "en": "What is that in the sky?", "key": "eso" },
+      { "es": "No toques eso, está caliente.", "en": "Don't touch that, it's hot.", "key": "eso" } ] },
+  { "id": "que_q", "w": "¿qué?", "pos": "question", "level": "A1", "en": "what?",
+    "s": [
+      { "es": "¿Qué comes para desayunar?", "en": "What do you eat for breakfast?", "key": "¿Qué" },
+      { "es": "¿Qué hay en la caja?", "en": "What is in the box?", "key": "¿Qué" } ] },
+  { "id": "quien", "w": "¿quién?", "pos": "question", "level": "A1", "en": "who?",
+    "s": [
+      { "es": "¿Quién está en la puerta?", "en": "Who is at the door?", "key": "¿Quién" },
+      { "es": "¿Quién tiene la pelota?", "en": "Who has the ball?", "key": "¿Quién" } ] },
+  { "id": "donde", "w": "¿dónde?", "pos": "question", "level": "A1", "en": "where?",
+    "s": [
+      { "es": "Perdón, ¿dónde está el hotel?", "en": "Excuse me, where is the hotel?", "key": "¿dónde" },
+      { "es": "¿Dónde están mis llaves?", "en": "Where are my keys?", "key": "¿Dónde" } ] },
+  { "id": "cuando_q", "w": "¿cuándo?", "pos": "question", "level": "A1", "en": "when?",
+    "s": [
+      { "es": "¿Cuándo es tu cumpleaños?", "en": "When is your birthday?", "key": "¿Cuándo" },
+      { "es": "¿Cuándo llega el tren?", "en": "When does the train arrive?", "key": "¿Cuándo" } ] },
+  { "id": "como_q", "w": "¿cómo?", "pos": "question", "level": "A1", "en": "how?",
+    "s": [
+      { "es": "¿Cómo estás hoy, abuela?", "en": "How are you today, Grandma?", "key": "¿Cómo" },
+      { "es": "¿Cómo se abre este bote?", "en": "How do you open this jar?", "key": "¿Cómo" } ] },
+  { "id": "por_que", "w": "¿por qué?", "pos": "question", "level": "A1", "en": "why?",
+    "s": [
+      { "es": "¿Por qué lloras, cariño?", "en": "Why are you crying, sweetheart?", "key": "¿Por qué" },
+      { "es": "¿Por qué está mojado el perro?", "en": "Why is the dog wet?", "key": "¿Por qué" } ] },
+  { "id": "cuanto", "w": "¿cuánto?", "pos": "question", "level": "A1", "en": "how much?",
+    "s": [
+      { "es": "¿Cuánto es el pan?", "en": "How much is the bread?", "key": "¿Cuánto" },
+      { "es": "¿Cuánta agua bebes al día?", "en": "How much water do you drink a day?", "key": "¿Cuánta" } ] },
+  { "id": "cuantos", "w": "¿cuántos?", "pos": "question", "level": "A1", "en": "how many?",
+    "s": [
+      { "es": "¿Cuántos años tienes hoy?", "en": "How old are you today?", "key": "¿Cuántos" },
+      { "es": "¿Cuántos gatos hay en el sofá?", "en": "How many cats are on the sofa?", "key": "¿Cuántos" } ] },
+  { "id": "cual", "w": "¿cuál?", "pos": "question", "level": "A1", "en": "which?, which one?",
+    "s": [
+      { "es": "¿Cuál es tu maleta?", "en": "Which one is your suitcase?", "key": "¿Cuál" },
+      { "es": "¿Cuál es tu perro?", "en": "Which one is your dog?", "key": "¿Cuál" } ] },
+  { "id": "adonde", "w": "¿adónde?", "pos": "question", "level": "A1", "en": "where to?",
+    "s": [
+      { "es": "¿Adónde vas con esa maleta?", "en": "Where are you going with that suitcase?", "key": "¿Adónde" },
+      { "es": "¿Adónde va este autobús?", "en": "Where does this bus go?", "key": "¿Adónde" } ] },
+  { "id": "de_donde", "w": "¿de dónde?", "pos": "question", "level": "A1", "en": "where from?",
+    "s": [
+      { "es": "¿De dónde eres tú?", "en": "Where are you from?", "key": "¿De dónde" },
+      { "es": "¿De dónde viene esta agua?", "en": "Where is this water coming from?", "key": "¿De dónde" } ] }
+] }
