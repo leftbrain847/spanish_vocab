@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Español por imágenes</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7efe6,#1a1614);--fg:light-dark(#2a201b,#f6ede4);--muted:light-dark(#7a6a5f,#b7a79b);--card:light-dark(#fffaf4,#241e1b);--line:light-dark(#ead9c8,#3a302b);--red:#d1495b;--ok:#2f8f5b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:0 14px;min-height:44px;display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:15px}
+.btn:focus-visible,.gcard:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
+.btn.done{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.sm{min-height:36px;padding:0 10px;font-size:13px}
+.view{position:absolute;inset:0;display:none;flex-direction:column}
+.view.on{display:flex}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px}
+.bar h1{font-size:20px;margin:0;letter-spacing:-.01em}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.seg button{border:0;background:transparent;min-height:36px;padding:0 12px;font-size:13px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.scroll{overflow-y:auto;flex:1;padding:4px 14px 28px}
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:10px}
+.gcard{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:0;text-align:left;cursor:pointer;overflow:hidden;display:flex;flex-direction:column}
+.gcard img{width:100%;aspect-ratio:1;display:block}
+.gcard div{padding:8px 10px 10px}
+.gcard b{display:block;font-size:15px;line-height:1.2}
+.gcard small{color:var(--muted);font-size:12px}
+.meter{height:5px;border-radius:9px;background:var(--line);margin-top:6px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--ok)}
+.review{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--line);background:var(--card);border-radius:18px;padding:12px 14px;margin:6px 0 14px}
+.feed{flex:1;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain}
+.slide{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px 16px 18px;gap:10px}
+.art{width:min(92vw,50vh,440px);aspect-ratio:1;border-radius:22px;overflow:hidden;background:var(--card);box-shadow:0 8px 24px #0002;position:relative}
+.art img{width:100%;height:100%;display:block}
+.art.got{background:radial-gradient(circle at 50% 40%,#fff6e6,#f3dcc2)}
+.art.pop img{animation:pop .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{0%{transform:scale(.7) rotate(-6deg)}100%{transform:none}}
+@media (prefers-reduced-motion:reduce){.art.pop img{animation:none}}
+.dots{position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:center;gap:8px}
+.dots button{width:36px;height:24px;border-radius:99px;border:0;background:#0004;color:#fff;font-size:12px;font-weight:700;cursor:pointer}
+.dots button[aria-pressed=true]{background:#000a}
+.chip{font-size:13px;color:var(--muted);text-align:center}.chip b{color:var(--fg)}
+.es{font-size:clamp(21px,5.8vw,29px);font-weight:700;text-align:center;line-height:1.22;max-width:440px;text-wrap:balance}
+.es mark{background:var(--red);color:#fff;border-radius:6px;padding:0 6px}
+.en{font-size:16px;color:var(--muted);min-height:22px;text-align:center}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.album h2{font-size:15px;margin:14px 0 8px;color:var(--muted);font-weight:600}
+.stickers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.st{aspect-ratio:1;border-radius:14px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;color:var(--muted);overflow:hidden;text-align:center}
+.st img{width:100%;height:76%;object-fit:contain}
+.empty{color:var(--muted);padding:30px 6px;text-align:center}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:8px 14px;border-radius:99px;font-size:14px;display:none;z-index:9}
+</style>
+</head>
+<body>
+<section class="view on" id="home">
+  <div class="bar"><h1>Español por imágenes</h1><div class="seg" role="group" aria-label="Voz"><button data-voice="f">Dora</button><button data-voice="m">Santa</button></div></div>
+  <div class="scroll"><div id="reviewBox"></div><div class="row" style="justify-content:space-between;margin:0 0 10px"><b id="total"></b><button class="btn sm" id="openAlbum">Álbum de stickers</button></div><div class="groups" id="groups"></div></div>
+</section>
+<section class="view" id="learn">
+  <div class="bar"><button class="btn sm" data-home>‹ Grupos</button><b id="learnTitle"></b><span class="chip" id="learnCount"></span></div>
+  <main class="feed" id="feed"></main>
+</section>
+<section class="view" id="album">
+  <div class="bar"><button class="btn sm" data-home>‹ Grupos</button><div class="seg" role="group" aria-label="Ordenar"><button data-sort="level">Nivel</button><button data-sort="pos">Categoría</button><button data-sort="group">Grupo</button></div></div>
+  <div class="scroll album" id="albumBody"></div>
+</section>
+<div class="toast" id="toast"></div>
+<script>
+{
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const DAY = 864e5;
+let DATA, CFG, WORDS = {};
+// state, kept in this browser only
+const store = { load() { try { return JSON.parse(localStorage.getItem("sv1") || "{}"); } catch { return {}; } }, save(s) { try { localStorage.setItem("sv1", JSON.stringify(s)); } catch {} } };
+const S = Object.assign({ voice: null, got: {}, sort: "level" }, store.load());
+const save = () => store.save(S);
+const toast = (t) => { const el = $("toast"); el.textContent = t; el.style.display = "block"; clearTimeout(toast.t); toast.t = setTimeout(() => el.style.display = "none", 1800); };
+
+// audio: one element, so iOS lets later plays through after the first tap
+const audio = new Audio(); let unlocked = false;
+const play = (wid, n) => { audio.src = `audio/${CFG.voices[S.voice].id}/${wid}_${n}.mp3`; audio.play().catch(() => {}); };
+audio.addEventListener("error", () => toast("Audio coming soon for this word"));
+
+const mark = (es, key) => { const i = es.indexOf(key); return i < 0 ? esc(es) : esc(es.slice(0, i)) + "<mark>" + esc(key) + "</mark>" + esc(es.slice(i + key.length)); };
+const due = () => Object.entries(S.got).filter(([, g]) => g.due <= Date.now()).map(([id]) => id).filter((id) => WORDS[id]);
+
+function setVoice(v) { S.voice = v; save(); document.querySelectorAll("[data-voice]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.voice === v)); }
+function show(id) { document.querySelectorAll(".view").forEach((v) => v.classList.toggle("on", v.id === id)); }
+
+function home() {
+  const all = DATA.groups.reduce((n, g) => n + g.words.length, 0), got = Object.keys(S.got).filter((id) => WORDS[id]).length;
+  $("total").textContent = `${got} / ${all} palabras`;
+  const d = due();
+  $("reviewBox").innerHTML = d.length ? `<div class="review"><span><b>Repaso</b><br><small>${d.length} sticker${d.length > 1 ? "s" : ""} to check today</small></span><button class="btn primary" id="startReview">Repasar</button></div>` : "";
+  if (d.length) $("startReview").onclick = () => openFeed("review");
+  $("groups").innerHTML = DATA.groups.filter((g) => g.words.length).map((g) => { const n = g.words.filter((w) => S.got[w.id]).length;
+    return `<button class="gcard" data-g="${esc(g.id)}"><img src="svg/${esc(g.words[0].id)}_1.svg" alt="" loading="lazy"><div><b>${esc(g.title)}</b><small>${esc(g.en)} · ${esc(g.level)} · ${g.words.length} palabras</small><div class="meter"><i style="width:${Math.round(100 * n / g.words.length)}%"></i></div></div></button>`; }).join("");
+  show("home");
+}
+
+let list = [], mode = "learn";
+function slide(w, i) {
+  const has = S.got[w.id] && mode === "learn";
+  return `<section class="slide" data-i="${i}">
+  <div class="chip"><b>${esc(w.w)}</b> · ${esc(CFG.pos[w.pos] || w.pos)} · ${esc(w.level)}</div>
+  <div class="art${has ? " got" : ""}" id="art${i}">${has ? `<img src="sticker/${esc(w.id)}.svg" alt="${esc(w.w)} sticker">` : `<img src="svg/${esc(w.id)}_1.svg" alt="">`}
+    <div class="dots"><button data-n="1" aria-pressed="true" aria-label="Frase 1">1</button><button data-n="2" aria-pressed="false" aria-label="Frase 2">2</button></div></div>
+  <div class="es" id="es${i}">${mark(w.s[0].es, w.s[0].key)}</div><div class="en" id="en${i}"></div>
+  <div class="row"><button class="btn" data-act="play">▶ Escuchar</button><button class="btn" data-act="hint" aria-label="Translation">?</button>
+  ${mode === "review" ? `<button class="btn" data-act="again">Otra vez</button><button class="btn primary" data-act="ok">Lo recuerdo</button>` : `<button class="btn ${has ? "done" : "primary"}" data-act="got">${has ? "Sticker ✓" : "¡Lo sé!"}</button>`}</div></section>`;
+}
+function openFeed(gid) {
+  mode = gid === "review" ? "review" : "learn";
+  list = mode === "review" ? due().map((id) => WORDS[id]) : DATA.groups.find((g) => g.id === gid).words;
+  const g = DATA.groups.find((x) => x.id === gid);
+  $("learnTitle").textContent = mode === "review" ? "Repaso" : g.title;
+  $("learnCount").textContent = `${list.length}`;
+  $("feed").innerHTML = list.map(slide).join("");
+  $("feed").scrollTop = 0; show("learn");
+  if (mode === "review") list.forEach((_, i) => setSentence(i, 2));
+}
+function setSentence(i, n) {
+  const w = list[i], sl = document.querySelector(`.slide[data-i="${i}"]`); sl.dataset.n = n;
+  sl.querySelectorAll(".dots button").forEach((b) => b.setAttribute("aria-pressed", +b.dataset.n === n));
+  const art = $("art" + i), img = art.querySelector("img");
+  img.src = S.got[w.id] && mode === "learn" && n === 1 ? `sticker/${w.id}.svg` : `svg/${w.id}_${n}.svg`;
+  $("es" + i).innerHTML = mark(w.s[n - 1].es, w.s[n - 1].key); $("en" + i).textContent = "";
+}
+$("feed").addEventListener("click", (e) => {
+  const sl = e.target.closest(".slide"); if (!sl) return; const i = +sl.dataset.i, w = list[i], n = +(sl.dataset.n || 1);
+  const dot = e.target.closest(".dots button"); if (dot) { setSentence(i, +dot.dataset.n); if (unlocked) play(w.id, +dot.dataset.n); return; }
+  const b = e.target.closest("button[data-act]"); if (!b) return; unlocked = true;
+  const a = b.dataset.act, step = CFG.review.intervalsDays;
+  if (a === "play") play(w.id, n);
+  if (a === "hint") { const en = $("en" + i); en.textContent = en.textContent ? "" : `${w.en} — ${w.s[n - 1].en}`; }
+  if (a === "got" && !S.got[w.id]) { S.got[w.id] = { at: Date.now(), step: 0, due: Date.now() + step[0] * DAY }; save();
+    const art = $("art" + i); art.classList.add("got", "pop"); art.querySelector("img").src = `sticker/${w.id}.svg`; b.className = "btn done"; b.textContent = "Sticker ✓"; setSentence(i, 1); }
+  if (a === "ok" || a === "again") { const g = S.got[w.id]; g.step = a === "ok" ? Math.min(g.step + 1, step.length - 1) : 0; g.due = Date.now() + step[g.step] * DAY; save();
+    b.parentNode.innerHTML = `<span class="chip">${a === "ok" ? "Next check in " + step[g.step] + " d" : "Back tomorrow"}</span>`; }
+});
+let lastPlayed = -1;
+const io = new IntersectionObserver((es) => es.forEach((en) => { const i = +en.target.dataset.i; if (en.isIntersecting && unlocked && i !== lastPlayed) { lastPlayed = i; play(list[i].id, +(en.target.dataset.n || 1)); } }), { threshold: .7 });
+new MutationObserver(() => document.querySelectorAll(".slide:not([data-o])").forEach((s) => { s.dataset.o = 1; io.observe(s); })).observe($("feed"), { childList: true });
+
+function album() {
+  const got = DATA.groups.flatMap((g) => g.words.filter((w) => S.got[w.id]).map((w) => ({ ...w, group: g.title })));
+  document.querySelectorAll("[data-sort]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.sort === S.sort));
+  if (!got.length) { $("albumBody").innerHTML = `<p class="empty">No stickers yet. Tap <b>¡Lo sé!</b> on a word you know to earn it.</p>`; return show("album"); }
+  const key = S.sort === "pos" ? (w) => CFG.pos[w.pos] || w.pos : S.sort === "group" ? (w) => w.group : (w) => w.level;
+  const by = {}; got.forEach((w) => (by[key(w)] ||= []).push(w));
+  $("albumBody").innerHTML = Object.keys(by).sort().map((k) => `<h2>${esc(k)} · ${by[k].length}</h2><div class="stickers">${by[k].map((w) => `<div class="st"><img src="sticker/${esc(w.id)}.svg" alt="" loading="lazy"><span>${esc(w.w)}</span></div>`).join("")}</div>`).join("");
+  show("album");
+}
+
+document.addEventListener("click", (e) => {
+  const v = e.target.closest("[data-voice]"); if (v) { setVoice(v.dataset.voice); toast(`Voz: ${CFG.voices[S.voice].label}`); }
+  const g = e.target.closest(".gcard"); if (g) openFeed(g.dataset.g);
+  if (e.target.closest("[data-home]")) home();
+  if (e.target.closest("#openAlbum")) album();
+  const s = e.target.closest("[data-sort]"); if (s) { S.sort = s.dataset.sort; save(); album(); }
+});
+
+fetch("data.json").then((r) => r.json()).then((d) => {
+  DATA = d; CFG = d.config; d.groups.forEach((g) => g.words.forEach((w) => WORDS[w.id] = w));
+  setVoice(S.voice && CFG.voices[S.voice] ? S.voice : CFG.defaultVoice); home();
+}).catch(() => { document.body.innerHTML = "<p class='empty'>Could not load the word list.</p>"; });
+}
+</script>
+</body>
+</html>
