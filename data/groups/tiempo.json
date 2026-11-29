@@ -723,44 +723,6 @@
    ]
   },
   {
-   "id": "ya",
-   "w": "ya",
-   "pos": "adverb",
-   "level": "A1",
-   "en": "already; now",
-   "s": [
-    {
-     "es": "El autobús ya salió.",
-     "en": "The bus has already left.",
-     "key": "ya"
-    },
-    {
-     "es": "Mi hijo ya camina.",
-     "en": "My son can already walk.",
-     "key": "ya"
-    }
-   ]
-  },
-  {
-   "id": "todavia",
-   "w": "todavía",
-   "pos": "adverb",
-   "level": "A2",
-   "en": "still, yet",
-   "s": [
-    {
-     "es": "Todavía estoy en la cama.",
-     "en": "I'm still in bed.",
-     "key": "Todavía"
-    },
-    {
-     "es": "La tienda todavía está cerrada.",
-     "en": "The shop is still closed.",
-     "key": "todavía"
-    }
-   ]
-  },
-  {
    "id": "anoche",
    "w": "anoche",
    "pos": "adverb",
