@@ -1,0 +1,134 @@
+{ "words": [
+  { "id": "yo", "w": "yo", "pos": "pronoun", "level": "A1", "en": "I",
+    "s": [
+      { "es": "Yo tengo un perro.", "en": "I have a dog.", "key": "Yo" },
+      { "es": "Yo quiero ese pastel.", "en": "I want that cake.", "key": "Yo" } ] },
+  { "id": "tu", "w": "tú", "pos": "pronoun", "level": "A1", "en": "you (informal)",
+    "s": [
+      { "es": "Tú eres mi mejor amigo.", "en": "You are my best friend.", "key": "Tú" },
+      { "es": "¿Tú quieres un vaso de agua?", "en": "Do you want a glass of water?", "key": "Tú" } ] },
+  { "id": "el_pron", "w": "él", "pos": "pronoun", "level": "A1", "en": "he",
+    "s": [
+      { "es": "Él es mi hermano.", "en": "He is my brother.", "key": "Él" },
+      { "es": "Él trabaja en una tienda.", "en": "He works in a shop.", "key": "Él" } ] },
+  { "id": "ella", "w": "ella", "pos": "pronoun", "level": "A1", "en": "she",
+    "s": [
+      { "es": "Ella es mi amiga.", "en": "She is my friend.", "key": "Ella" },
+      { "es": "Ella canta muy bien.", "en": "She sings very well.", "key": "Ella" } ] },
+  { "id": "nosotros", "w": "nosotros", "pos": "pronoun", "level": "A1", "en": "we",
+    "s": [
+      { "es": "Nosotros comemos juntos en casa.", "en": "We eat together at home.", "key": "Nosotros" },
+      { "es": "Nosotros jugamos en la playa.", "en": "We play on the beach.", "key": "Nosotros" } ] },
+  { "id": "ellos", "w": "ellos", "pos": "pronoun", "level": "A1", "en": "they",
+    "s": [
+      { "es": "Ellos juegan al fútbol.", "en": "They play football.", "key": "Ellos" },
+      { "es": "Ellos cocinan la cena.", "en": "They cook dinner.", "key": "Ellos" } ] },
+  { "id": "usted", "w": "usted", "pos": "pronoun", "level": "A1", "en": "you (formal)",
+    "s": [
+      { "es": "¿Usted quiere un café, señor?", "en": "Would you like a coffee, sir?", "key": "Usted" },
+      { "es": "Señora, ¿usted vive aquí?", "en": "Madam, do you live here?", "key": "usted" } ] },
+  { "id": "ustedes", "w": "ustedes", "pos": "pronoun", "level": "A1", "en": "you (plural)",
+    "s": [
+      { "es": "¿Ustedes quieren el menú?", "en": "Would you all like the menu?", "key": "Ustedes" },
+      { "es": "Ustedes pueden entrar ahora.", "en": "You can all come in now.", "key": "Ustedes" } ] },
+  { "id": "me", "w": "me", "pos": "pronoun", "level": "A1", "en": "me, to me",
+    "s": [
+      { "es": "Mi amiga me da una flor.", "en": "My friend gives me a flower.", "key": "me" },
+      { "es": "Mi padre me lleva al colegio.", "en": "My dad takes me to school.", "key": "me" } ] },
+  { "id": "te", "w": "te", "pos": "pronoun", "level": "A1", "en": "you, to you (informal)",
+    "s": [
+      { "es": "Te quiero mucho, abuela.", "en": "I love you very much, grandma.", "key": "Te" },
+      { "es": "¿Te ayudo con la maleta?", "en": "Shall I help you with the suitcase?", "key": "Te" } ] },
+  { "id": "lo_pron", "w": "lo", "pos": "pronoun", "level": "A1", "en": "him, it (masculine)",
+    "s": [
+      { "es": "Tengo un regalo y lo abro.", "en": "I have a present and I open it.", "key": "lo" },
+      { "es": "Veo a mi vecino y lo saludo.", "en": "I see my neighbour and I greet him.", "key": "lo" } ] },
+  { "id": "la_pron", "w": "la", "pos": "pronoun", "level": "A1", "en": "her, it (feminine)",
+    "s": [
+      { "es": "Tengo una carta y la leo.", "en": "I have a letter and I read it.", "key": "la leo" },
+      { "es": "Veo a mi amiga y la abrazo.", "en": "I see my friend and I hug her.", "key": "la abrazo" } ] },
+  { "id": "mi", "w": "mi", "pos": "determiner", "level": "A1", "en": "my",
+    "s": [
+      { "es": "Esta es mi bicicleta.", "en": "This is my bike.", "key": "mi" },
+      { "es": "Mi gato es negro.", "en": "My cat is black.", "key": "Mi" } ] },
+  { "id": "tu_pos", "w": "tu", "pos": "determiner", "level": "A1", "en": "your (informal)",
+    "s": [
+      { "es": "¿Este es tu perro?", "en": "Is this your dog?", "key": "tu" },
+      { "es": "Tu café está en la mesa.", "en": "Your coffee is on the table.", "key": "Tu" } ] },
+  { "id": "su", "w": "su", "pos": "determiner", "level": "A1", "en": "his, her, their, your (formal)",
+    "s": [
+      { "es": "Ella lleva su paraguas.", "en": "She carries her umbrella.", "key": "su" },
+      { "es": "El niño juega con su perro.", "en": "The boy plays with his dog.", "key": "su" } ] },
+  { "id": "nuestro", "w": "nuestro", "pos": "determiner", "level": "A1", "en": "our",
+    "s": [
+      { "es": "Nuestro perro es muy grande.", "en": "Our dog is very big.", "key": "Nuestro" },
+      { "es": "Esta es nuestra casa.", "en": "This is our house.", "key": "nuestra" } ] },
+  { "id": "hombre", "w": "el hombre", "pos": "noun", "level": "A1", "en": "man",
+    "s": [
+      { "es": "El hombre lee el periódico.", "en": "The man reads the newspaper.", "key": "hombre" },
+      { "es": "Un hombre alto espera el autobús.", "en": "A tall man waits for the bus.", "key": "hombre" } ] },
+  { "id": "mujer", "w": "la mujer", "pos": "noun", "level": "A1", "en": "woman",
+    "s": [
+      { "es": "La mujer bebe un café.", "en": "The woman drinks a coffee.", "key": "mujer" },
+      { "es": "Una mujer corre en el parque.", "en": "A woman runs in the park.", "key": "mujer" } ] },
+  { "id": "nino", "w": "el niño", "pos": "noun", "level": "A1", "en": "boy, child",
+    "s": [
+      { "es": "El niño juega con una pelota.", "en": "The boy plays with a ball.", "key": "niño" },
+      { "es": "El niño duerme en su cama.", "en": "The boy sleeps in his bed.", "key": "niño" } ] },
+  { "id": "nina", "w": "la niña", "pos": "noun", "level": "A1", "en": "girl",
+    "s": [
+      { "es": "La niña come una manzana.", "en": "The girl eats an apple.", "key": "niña" },
+      { "es": "La niña lee un libro.", "en": "The girl reads a book.", "key": "niña" } ] },
+  { "id": "persona", "w": "la persona", "pos": "noun", "level": "A1", "en": "person",
+    "s": [
+      { "es": "Hay una persona en la puerta.", "en": "There is a person at the door.", "key": "persona" },
+      { "es": "Cada persona tiene un libro.", "en": "Each person has a book.", "key": "persona" } ] },
+  { "id": "gente", "w": "la gente", "pos": "noun", "level": "A1", "en": "people",
+    "s": [
+      { "es": "Hay mucha gente en la calle.", "en": "There are a lot of people in the street.", "key": "gente" },
+      { "es": "La gente baila en la fiesta.", "en": "People dance at the party.", "key": "gente" } ] },
+  { "id": "amigo", "w": "el amigo", "pos": "noun", "level": "A1", "en": "friend",
+    "s": [
+      { "es": "Camino con mi amigo por el parque.", "en": "I walk with my friend in the park.", "key": "amigo" },
+      { "es": "Tomo café con mi amigo.", "en": "I have coffee with my friend.", "key": "amigo" } ] },
+  { "id": "vecino", "w": "el vecino", "pos": "noun", "level": "A1", "en": "neighbour",
+    "s": [
+      { "es": "Mi vecino tiene un perro grande.", "en": "My neighbour has a big dog.", "key": "vecino" },
+      { "es": "La vecina riega las flores.", "en": "The neighbour (woman) waters the flowers.", "key": "vecina" } ] },
+  { "id": "senor", "w": "el señor", "pos": "noun", "level": "A1", "en": "gentleman, sir, Mr",
+    "s": [
+      { "es": "El señor tiene el pelo blanco.", "en": "The gentleman has white hair.", "key": "señor" },
+      { "es": "Un señor compra pan.", "en": "A gentleman buys bread.", "key": "señor" } ] },
+  { "id": "senora", "w": "la señora", "pos": "noun", "level": "A1", "en": "lady, madam, Mrs",
+    "s": [
+      { "es": "La señora lleva un bolso rojo.", "en": "The lady carries a red bag.", "key": "señora" },
+      { "es": "La señora prepara la sopa.", "en": "The lady makes the soup.", "key": "señora" } ] },
+  { "id": "bebe", "w": "el bebé", "pos": "noun", "level": "A1", "en": "baby",
+    "s": [
+      { "es": "El bebé duerme en la cuna.", "en": "The baby sleeps in the cot.", "key": "bebé" },
+      { "es": "El bebé bebe leche.", "en": "The baby drinks milk.", "key": "bebé" } ] },
+  { "id": "chico", "w": "el chico", "pos": "noun", "level": "A1", "en": "boy, young man",
+    "s": [
+      { "es": "El chico monta en bicicleta.", "en": "The boy rides a bike.", "key": "chico" },
+      { "es": "El chico escucha música.", "en": "The boy listens to music.", "key": "chico" } ] },
+  { "id": "chica", "w": "la chica", "pos": "noun", "level": "A1", "en": "girl, young woman",
+    "s": [
+      { "es": "La chica toca la guitarra.", "en": "The girl plays the guitar.", "key": "chica" },
+      { "es": "La chica habla por teléfono.", "en": "The girl talks on the phone.", "key": "chica" } ] },
+  { "id": "alguien", "w": "alguien", "pos": "pronoun", "level": "A1", "en": "someone",
+    "s": [
+      { "es": "Alguien llama a la puerta.", "en": "Someone is knocking at the door.", "key": "Alguien" },
+      { "es": "Hay alguien detrás del árbol.", "en": "There is someone behind the tree.", "key": "alguien" } ] },
+  { "id": "nadie", "w": "nadie", "pos": "pronoun", "level": "A1", "en": "nobody, no one",
+    "s": [
+      { "es": "No hay nadie en la clase.", "en": "There is nobody in the classroom.", "key": "nadie" },
+      { "es": "No hay nadie en la playa.", "en": "There is nobody on the beach.", "key": "nadie" } ] },
+  { "id": "llamarse", "w": "llamarse", "pos": "verb", "level": "A1", "en": "to be called",
+    "s": [
+      { "es": "Hola, me llamo Ana.", "en": "Hi, my name is Ana.", "key": "me llamo" },
+      { "es": "Mi perro se llama Toby.", "en": "My dog is called Toby.", "key": "se llama" } ] },
+  { "id": "simpatico", "w": "simpático", "pos": "adjective", "level": "A1", "en": "nice, friendly",
+    "s": [
+      { "es": "El camarero es muy simpático.", "en": "The waiter is very friendly.", "key": "simpático" },
+      { "es": "La profesora es muy simpática.", "en": "The teacher is very nice.", "key": "simpática" } ] }
+] }
