@@ -514,25 +514,6 @@
    ]
   },
   {
-   "id": "vamos",
-   "w": "¡vamos!",
-   "pos": "interjection",
-   "level": "A1",
-   "en": "come on! let's go!",
-   "s": [
-    {
-     "es": "¡Vamos, niños, que es tarde!",
-     "en": "Come on, kids, it's late!",
-     "key": "¡Vamos"
-    },
-    {
-     "es": "¡Vamos, equipo, un gol más!",
-     "en": "Come on, team, one more goal!",
-     "key": "¡Vamos"
-    }
-   ]
-  },
-  {
    "id": "dar_una_vuelta",
    "w": "dar una vuelta",
    "pos": "phrase",

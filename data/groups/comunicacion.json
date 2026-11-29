@@ -1,0 +1,669 @@
+{
+ "words": [
+  {
+   "id": "decir",
+   "w": "decir",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to say, to tell",
+   "s": [
+    {
+     "es": "La niña dice que tiene hambre.",
+     "en": "The girl says she is hungry.",
+     "key": "dice"
+    },
+    {
+     "es": "Papá dice que va a llover.",
+     "en": "Dad says it is going to rain.",
+     "key": "dice"
+    }
+   ]
+  },
+  {
+   "id": "hablar",
+   "w": "hablar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to speak, to talk",
+   "s": [
+    {
+     "es": "Dos amigas hablan en el café.",
+     "en": "Two friends talk at the café.",
+     "key": "hablan"
+    },
+    {
+     "es": "Mi abuelo habla por teléfono.",
+     "en": "My grandfather talks on the phone.",
+     "key": "habla"
+    }
+   ]
+  },
+  {
+   "id": "preguntar",
+   "w": "preguntar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to ask",
+   "s": [
+    {
+     "es": "El turista pregunta por el museo.",
+     "en": "The tourist asks about the museum.",
+     "key": "pregunta"
+    },
+    {
+     "es": "Mi hija pregunta por qué llueve.",
+     "en": "My daughter asks why it rains.",
+     "key": "pregunta"
+    }
+   ]
+  },
+  {
+   "id": "contestar",
+   "w": "contestar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to answer, to reply",
+   "s": [
+    {
+     "es": "La niña contesta al profesor.",
+     "en": "The girl answers the teacher.",
+     "key": "contesta"
+    },
+    {
+     "es": "Mi hermana contesta el teléfono.",
+     "en": "My sister answers the phone.",
+     "key": "contesta"
+    }
+   ]
+  },
+  {
+   "id": "llamar",
+   "w": "llamar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to call; to knock (at a door)",
+   "s": [
+    {
+     "es": "Llamo a mi madre por teléfono.",
+     "en": "I call my mother on the phone.",
+     "key": "Llamo"
+    },
+    {
+     "es": "El vecino llama a la puerta.",
+     "en": "The neighbour knocks at the door.",
+     "key": "llama"
+    }
+   ]
+  },
+  {
+   "id": "explicar",
+   "w": "explicar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to explain",
+   "s": [
+    {
+     "es": "La profesora explica el mapa.",
+     "en": "The teacher explains the map.",
+     "key": "explica"
+    },
+    {
+     "es": "Mi padre me explica el juego.",
+     "en": "My father explains the game to me.",
+     "key": "explica"
+    }
+   ]
+  },
+  {
+   "id": "pensar",
+   "w": "pensar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to think",
+   "s": [
+    {
+     "es": "Pienso en mi perro.",
+     "en": "I think about my dog.",
+     "key": "Pienso"
+    },
+    {
+     "es": "El niño piensa en su cumpleaños.",
+     "en": "The boy is thinking about his birthday.",
+     "key": "piensa"
+    }
+   ]
+  },
+  {
+   "id": "creer",
+   "w": "creer",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to believe, to think (so)",
+   "s": [
+    {
+     "es": "Los niños creen en Papá Noel.",
+     "en": "The children believe in Santa Claus.",
+     "key": "creen"
+    },
+    {
+     "es": "Creo que la tienda está cerrada.",
+     "en": "I think the shop is closed.",
+     "key": "Creo"
+    }
+   ]
+  },
+  {
+   "id": "saber",
+   "w": "saber",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to know (a fact); to know how to",
+   "s": [
+    {
+     "es": "Mi hermano sabe nadar.",
+     "en": "My brother knows how to swim.",
+     "key": "sabe"
+    },
+    {
+     "es": "Mi abuela sabe cocinar paella.",
+     "en": "My grandmother knows how to cook paella.",
+     "key": "sabe"
+    }
+   ]
+  },
+  {
+   "id": "conocer",
+   "w": "conocer",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to know (a person, a place); to meet",
+   "s": [
+    {
+     "es": "Ana conoce a Luis en la fiesta.",
+     "en": "Ana meets Luis at the party.",
+     "key": "conoce"
+    },
+    {
+     "es": "Conozco esta ciudad muy bien.",
+     "en": "I know this city very well.",
+     "key": "Conozco"
+    }
+   ]
+  },
+  {
+   "id": "entender",
+   "w": "entender",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to understand",
+   "s": [
+    {
+     "es": "No entiendo las instrucciones.",
+     "en": "I don't understand the instructions.",
+     "key": "entiendo"
+    },
+    {
+     "es": "Mi perro entiende y se sienta.",
+     "en": "My dog understands and sits down.",
+     "key": "entiende"
+    }
+   ]
+  },
+  {
+   "id": "recordar",
+   "w": "recordar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to remember",
+   "s": [
+    {
+     "es": "Mi abuelo recuerda su boda.",
+     "en": "My grandfather remembers his wedding.",
+     "key": "recuerda"
+    },
+    {
+     "es": "Ella recuerda su viaje a París.",
+     "en": "She remembers her trip to Paris.",
+     "key": "recuerda"
+    }
+   ]
+  },
+  {
+   "id": "olvidar",
+   "w": "olvidar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to forget",
+   "s": [
+    {
+     "es": "Siempre olvido las llaves.",
+     "en": "I always forget my keys.",
+     "key": "olvido"
+    },
+    {
+     "es": "Hoy olvidé mi paraguas.",
+     "en": "Today I forgot my umbrella.",
+     "key": "olvidé"
+    }
+   ]
+  },
+  {
+   "id": "decidir",
+   "w": "decidir",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to decide",
+   "s": [
+    {
+     "es": "Mi hermana no puede decidir: ¿rojo o azul?",
+     "en": "My sister can't decide: red or blue?",
+     "key": "decidir"
+    },
+    {
+     "es": "Decidimos ir a la playa.",
+     "en": "We decide to go to the beach.",
+     "key": "Decidimos"
+    }
+   ]
+  },
+  {
+   "id": "ayudar",
+   "w": "ayudar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to help",
+   "s": [
+    {
+     "es": "Ayudo a mi abuela con las bolsas.",
+     "en": "I help my grandmother with the bags.",
+     "key": "Ayudo"
+    },
+    {
+     "es": "El niño ayuda a su padre en la cocina.",
+     "en": "The boy helps his father in the kitchen.",
+     "key": "ayuda"
+    }
+   ]
+  },
+  {
+   "id": "gustar",
+   "w": "gustar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to like (to be pleasing)",
+   "s": [
+    {
+     "es": "Me gusta mucho el helado.",
+     "en": "I really like ice cream.",
+     "key": "gusta"
+    },
+    {
+     "es": "A mi perro le gusta la pelota.",
+     "en": "My dog likes the ball.",
+     "key": "gusta"
+    }
+   ]
+  },
+  {
+   "id": "encantar",
+   "w": "encantar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to love (a thing or activity)",
+   "s": [
+    {
+     "es": "Me encanta bailar en las fiestas.",
+     "en": "I love dancing at parties.",
+     "key": "encanta"
+    },
+    {
+     "es": "A los niños les encanta la nieve.",
+     "en": "The children love the snow.",
+     "key": "encanta"
+    }
+   ]
+  },
+  {
+   "id": "preferir",
+   "w": "preferir",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to prefer",
+   "s": [
+    {
+     "es": "Prefiero el té, no el café.",
+     "en": "I prefer tea, not coffee.",
+     "key": "Prefiero"
+    },
+    {
+     "es": "Mi gato prefiere la caja.",
+     "en": "My cat prefers the box.",
+     "key": "prefiere"
+    }
+   ]
+  },
+  {
+   "id": "mentir",
+   "w": "mentir",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to lie (tell a lie)",
+   "s": [
+    {
+     "es": "El niño miente: dice que no comió galletas.",
+     "en": "The boy lies: he says he didn't eat cookies.",
+     "key": "miente"
+    },
+    {
+     "es": "El pescador miente sobre su pez.",
+     "en": "The fisherman lies about his fish.",
+     "key": "miente"
+    }
+   ]
+  },
+  {
+   "id": "la_idea",
+   "w": "la idea",
+   "pos": "noun",
+   "level": "A1",
+   "en": "idea",
+   "s": [
+    {
+     "es": "¡Tengo una idea genial!",
+     "en": "I have a great idea!",
+     "key": "idea"
+    },
+    {
+     "es": "Mi amigo tiene una idea: ¡un picnic!",
+     "en": "My friend has an idea: a picnic!",
+     "key": "idea"
+    }
+   ]
+  },
+  {
+   "id": "la_pregunta",
+   "w": "la pregunta",
+   "pos": "noun",
+   "level": "A1",
+   "en": "question",
+   "s": [
+    {
+     "es": "Tengo una pregunta, profesora.",
+     "en": "I have a question, teacher.",
+     "key": "pregunta"
+    },
+    {
+     "es": "La pregunta del examen es difícil.",
+     "en": "The exam question is hard.",
+     "key": "pregunta"
+    }
+   ]
+  },
+  {
+   "id": "la_respuesta",
+   "w": "la respuesta",
+   "pos": "noun",
+   "level": "A1",
+   "en": "answer",
+   "s": [
+    {
+     "es": "Escribo la respuesta en la pizarra.",
+     "en": "I write the answer on the board.",
+     "key": "respuesta"
+    },
+    {
+     "es": "¡Su respuesta es sí!",
+     "en": "Her answer is yes!",
+     "key": "respuesta"
+    }
+   ]
+  },
+  {
+   "id": "la_palabra",
+   "w": "la palabra",
+   "pos": "noun",
+   "level": "A1",
+   "en": "word",
+   "s": [
+    {
+     "es": "El bebé dice su primera palabra.",
+     "en": "The baby says his first word.",
+     "key": "palabra"
+    },
+    {
+     "es": "Busco una palabra en el diccionario.",
+     "en": "I look up a word in the dictionary.",
+     "key": "palabra"
+    }
+   ]
+  },
+  {
+   "id": "la_verdad",
+   "w": "la verdad",
+   "pos": "noun",
+   "level": "A1",
+   "en": "truth",
+   "s": [
+    {
+     "es": "El niño dice la verdad a su madre.",
+     "en": "The boy tells his mother the truth.",
+     "key": "verdad"
+    },
+    {
+     "es": "¡Es verdad! El pez es enorme.",
+     "en": "It's true! The fish is huge.",
+     "key": "verdad"
+    }
+   ]
+  },
+  {
+   "id": "la_mentira",
+   "w": "la mentira",
+   "pos": "noun",
+   "level": "A2",
+   "en": "lie",
+   "s": [
+    {
+     "es": "Cuando dice una mentira, le crece la nariz.",
+     "en": "When he tells a lie, his nose grows.",
+     "key": "mentira"
+    },
+    {
+     "es": "Mi hermano dice una mentira.",
+     "en": "My brother tells a lie.",
+     "key": "mentira"
+    }
+   ]
+  },
+  {
+   "id": "el_idioma",
+   "w": "el idioma",
+   "pos": "noun",
+   "level": "A1",
+   "en": "language",
+   "s": [
+    {
+     "es": "Mi amiga habla tres idiomas.",
+     "en": "My friend speaks three languages.",
+     "key": "idiomas"
+    },
+    {
+     "es": "Este libro está en otro idioma.",
+     "en": "This book is in another language.",
+     "key": "idioma"
+    }
+   ]
+  },
+  {
+   "id": "el_secreto",
+   "w": "el secreto",
+   "pos": "noun",
+   "level": "A2",
+   "en": "secret",
+   "s": [
+    {
+     "es": "Te cuento un secreto.",
+     "en": "I'll tell you a secret.",
+     "key": "secreto"
+    },
+    {
+     "es": "La fiesta es un secreto para papá.",
+     "en": "The party is a secret from Dad.",
+     "key": "secreto"
+    }
+   ]
+  },
+  {
+   "id": "seguro",
+   "w": "seguro",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "sure; safe",
+   "s": [
+    {
+     "es": "No estoy seguro: ¿es sal o azúcar?",
+     "en": "I'm not sure: is it salt or sugar?",
+     "key": "seguro"
+    },
+    {
+     "es": "El bebé está seguro con su madre.",
+     "en": "The baby is safe with his mother.",
+     "key": "seguro"
+    }
+   ]
+  },
+  {
+   "id": "interesante",
+   "w": "interesante",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "interesting",
+   "s": [
+    {
+     "es": "Este libro es muy interesante.",
+     "en": "This book is very interesting.",
+     "key": "interesante"
+    },
+    {
+     "es": "El museo es muy interesante.",
+     "en": "The museum is very interesting.",
+     "key": "interesante"
+    }
+   ]
+  },
+  {
+   "id": "quizas",
+   "w": "quizás",
+   "pos": "adverb",
+   "level": "A2",
+   "en": "maybe, perhaps",
+   "s": [
+    {
+     "es": "Quizás llueva esta tarde.",
+     "en": "Maybe it will rain this afternoon.",
+     "key": "Quizás"
+    },
+    {
+     "es": "Quizás el gato está debajo de la cama.",
+     "en": "Maybe the cat is under the bed.",
+     "key": "Quizás"
+    }
+   ]
+  },
+  {
+   "id": "le",
+   "w": "le",
+   "pos": "pronoun",
+   "level": "A2",
+   "en": "(to/for) him, her, you (formal) — indirect object",
+   "s": [
+    {
+     "es": "Le doy un regalo a mi madre.",
+     "en": "I give my mother a present.",
+     "key": "Le"
+    },
+    {
+     "es": "Le doy agua al perro.",
+     "en": "I give the dog water.",
+     "key": "Le"
+    }
+   ]
+  },
+  {
+   "id": "oye",
+   "w": "¡oye!",
+   "pos": "interjection",
+   "level": "A1",
+   "en": "hey! (to get someone's attention)",
+   "s": [
+    {
+     "es": "¡Oye, señora! ¡Su bolso!",
+     "en": "Hey, madam! Your bag!",
+     "key": "¡Oye"
+    },
+    {
+     "es": "¡Oye! ¿Quieres jugar conmigo?",
+     "en": "Hey! Do you want to play with me?",
+     "key": "¡Oye!"
+    }
+   ]
+  },
+  {
+   "id": "como_se_dice",
+   "w": "¿cómo se dice?",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "how do you say...?",
+   "s": [
+    {
+     "es": "¿Cómo se dice «gato» en inglés?",
+     "en": "How do you say \"gato\" in English?",
+     "key": "¿Cómo se dice"
+    },
+    {
+     "es": "¿Cómo se dice esto en español?",
+     "en": "How do you say this in Spanish?",
+     "key": "¿Cómo se dice"
+    }
+   ]
+  },
+  {
+   "id": "estar_de_acuerdo",
+   "w": "estar de acuerdo",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "to agree",
+   "s": [
+    {
+     "es": "Estoy de acuerdo contigo.",
+     "en": "I agree with you.",
+     "key": "Estoy de acuerdo"
+    },
+    {
+     "es": "Mis padres no están de acuerdo.",
+     "en": "My parents don't agree.",
+     "key": "están de acuerdo"
+    }
+   ]
+  },
+  {
+   "id": "en_voz_alta",
+   "w": "en voz alta",
+   "pos": "phrase",
+   "level": "A2",
+   "en": "out loud, aloud",
+   "s": [
+    {
+     "es": "Mamá lee un cuento en voz alta.",
+     "en": "Mum reads a story out loud.",
+     "key": "en voz alta"
+    },
+    {
+     "es": "En la biblioteca, no hables en voz alta.",
+     "en": "In the library, don't talk out loud.",
+     "key": "en voz alta"
+    }
+   ]
+  }
+ ]
+}
