@@ -47,7 +47,7 @@ def main():
     import numpy as np, soundfile as sf
     for w, n, s in clips(groups):
         for v in cfg["voices"].values():
-            key = hashlib.sha256(json.dumps([v["id"], w["w"], s["es"], A], sort_keys=True).encode()).hexdigest()[:20]
+            key = hashlib.sha256(json.dumps([v["id"], w["w"], s["es"], A, [h for _, h in MODELS.values()]], sort_keys=True).encode()).hexdigest()[:20]
             hit = cache / f"{key}.mp3"
             if not hit.exists():
                 if k is None:

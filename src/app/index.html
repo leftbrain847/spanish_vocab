@@ -100,7 +100,7 @@ function home() {
   const d = due();
   $("reviewBox").innerHTML = d.length ? `<div class="review"><span><b>Repaso</b><br><small>${d.length} sticker${d.length > 1 ? "s" : ""} to check today</small></span><button class="btn primary" id="startReview">Repasar</button></div>` : "";
   if (d.length) $("startReview").onclick = () => openFeed("review");
-  $("groups").innerHTML = DATA.groups.map((g) => { const n = g.words.filter((w) => S.got[w.id]).length;
+  $("groups").innerHTML = DATA.groups.filter((g) => g.words.length).map((g) => { const n = g.words.filter((w) => S.got[w.id]).length;
     return `<button class="gcard" data-g="${esc(g.id)}"><img src="svg/${esc(g.words[0].id)}_1.svg" alt="" loading="lazy"><div><b>${esc(g.title)}</b><small>${esc(g.en)} · ${esc(g.level)} · ${g.words.length} palabras</small><div class="meter"><i style="width:${Math.round(100 * n / g.words.length)}%"></i></div></div></button>`; }).join("");
   show("home");
 }

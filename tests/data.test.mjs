@@ -1,6 +1,7 @@
 // Every group file is valid, every sentence has its scene, and no word is taught twice.
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { readdirSync, mkdirSync } from "node:fs";
 import { loadGroups, loadScenes, readJSON, sceneId } from "../scripts/build.mjs";
 import { renderScene, renderSticker } from "../src/kit.mjs";
 
@@ -9,8 +10,23 @@ const plan = readJSON("config/groups.json").groups;
 const groups = loadGroups();
 const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/^(el|la|los|las|un|una) /, "").trim();
 
-test("every group in data/ is in the plan", () => {
-  for (const g of groups) assert.ok(plan.find((p) => p.id === g.id), g.id);
+test("the plan is well formed", () => {
+  const ids = new Set();
+  for (const p of plan) {
+    assert.match(p.id, /^[a-z0-9_]+$/, `plan id ${p.id}`);
+    assert.ok(!ids.has(p.id), `duplicate plan id ${p.id}`); ids.add(p.id);
+    assert.ok(p.title && p.en && cfg.levels.includes(p.level), `plan ${p.id}: needs title, en, level`);
+  }
+});
+
+test("every file in data/groups is a planned group with words", () => {
+  const files = readdirSync(new URL("../data/groups/", import.meta.url)).filter((f) => f.endsWith(".json"));
+  for (const f of files) {
+    const id = f.slice(0, -5);
+    assert.match(id, /^[a-z0-9_]+$/, `file name ${f}`);
+    assert.ok(plan.find((p) => p.id === id), `${f} is not in config/groups.json`);
+  }
+  for (const g of groups) assert.ok(Array.isArray(g.words) && g.words.length > 0, `${g.id}: no words`);
 });
 
 test("word entries are complete", () => {
