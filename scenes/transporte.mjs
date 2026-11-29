@@ -497,16 +497,6 @@ export default {
   }),
 
   // la parada
-  la_parada_1: (k) => ({
-    bg: k.bg.park({ trees: false }) + k.tree(220, 200, .75) + k.tree(280, 196, .6) + `<path d="M0,214 H300" stroke="${P.woodL}" stroke-width="4"/>` + [...Array(16)].map((_, i) => `<rect x="${i * 20}" y="196" width="5" height="30" fill="${P.woodL}"/>`).join(""),
-    subj: busStop(k, 60, 280, "BUS", { shelter: true, sub: "7" }) + k.person({ x: 140, y: 284, s: .85, legs: "sit", arms: ["down", "down"], hair: "bun", hc: HC.gray, skin: SK[0], top: P.lilac, bottom: P.dark, glasses: true }),
-  }),
-  la_parada_2: (k) => ({
-    bg: k.bg.street() + `<rect y="236" width="300" height="64" fill="${P.tile}"/><path d="M0,256 H300 M0,278 H300" stroke="#d9d0c2" stroke-width="2"/>` + `<ellipse cx="248" cy="232" rx="40" ry="8" fill="${P.grayL}"/><rect x="242" y="196" width="12" height="36" fill="${P.grayL}"/><path d="M248,196 q-14,-10 -24,4 M248,196 q14,-10 24,4" stroke="${P.blue2}" stroke-width="4" fill="none"/>`,
-    subj: k.R(27, 70, 6, 210, P.grayD, 2) + k.R(4, 60, 52, 26, P.gold, 4) + k.text(30, 79, "TAXI", 15, P.ink, 900) + taxi(k, 120, 286, { s: .62 }) + taxi(k, 224, 286, { s: .62 }),
-  }),
-
-  // el asiento
   el_asiento_1: (k) => ({
     bg: bgCabin(k, { kind: "train", view: "city" }),
     subj: cabinWindow(k, 14, 48, 128, 92, 8) + seat(k, 200, 280, P.red2) + k.person({ x: 200, y: 280, s: .9, legs: "sit", arms: ["point", "down"], hair: "short", hc: HC.brown, skin: SK[1], top: P.teal, bottom: P.navy }),
@@ -540,16 +530,6 @@ export default {
   }),
 
   // el mapa
-  el_mapa_1: (k) => ({
-    bg: k.bg.street() + k.tree(150, 236, .55),
-    subj: k.person({ x: 62, y: 290, s: 1, arms: ["down", "out"], hair: "short", hc: HC.black, skin: SK[2], top: P.red, bottom: P.navy }) + k.person({ x: 238, y: 290, s: 1, arms: ["out", "down"], hair: "long", hc: HC.blond, skin: SK[0], top: P.teal, bottom: P.blue }) + mapSheet(k, 108, 166, 84, 64),
-  }),
-  el_mapa_2: (k) => ({
-    bg: k.bg.classroom(),
-    subj: worldMap(k, 70, 44, 170, 100) + k.person({ x: 60, y: 284, s: .95, arms: ["down", "point"], hair: "bun", hc: HC.brown, skin: SK[1], top: P.purple, bottom: P.dark, glasses: true }) + k.L("M120,182 L176,110", P.wood, 4),
-  }),
-
-  // la gasolina
   la_gasolina_1: (k) => ({
     bg: `<rect width="300" height="300" fill="${P.sky}"/><rect y="0" width="300" height="34" fill="${P.red2}"/><rect y="34" width="300" height="8" fill="${P.white}"/><rect x="250" y="42" width="14" height="194" fill="${P.grayL}"/><rect y="236" width="300" height="64" fill="${P.grayL}"/><path d="M0,190 H300 V236 H0Z" fill="${P.grass}"/>`,
     subj: pump(k, 46, 280) + car(k, 196, 290, { c: P.blue2, s: .92 }) + hose(k, 76, 200, 116, 238),
@@ -677,16 +657,6 @@ export default {
   }),
 
   // aparcar
-  aparcar_1: (k) => ({
-    bg: bgHouseFront(k) + k.tree(280, 236, .55),
-    subj: house(k, 30, 228, 200, 120, P.wall2, { door: true }) + `` + car(k, 140, 280, { c: P.red2, s: 1, front: { skin: SK[2], hc: HC.black } }) + k.L("M262,260 Q266,214 234,208", P.gold, 6) + k.P("M226,200 l14,0 l-6,16Z", P.gold),
-  }),
-  aparcar_2: (k) => ({
-    bg: k.bg.street(),
-    subj: noParking(k, 46, 280) + car(k, 170, 290, { c: P.blue2, s: .9 }) + k.person({ x: 270, y: 290, s: .9, arms: ["point", "hip"], mood: "angry", hair: "short", hc: HC.black, skin: SK[1], top: P.navy, bottom: P.navy }) + ucap(k, 270, hy(290, .9), 22 * .9),
-  }),
-
-  // parar
   parar_1: (k) => ({
     bg: k.bg.street(),
     subj: busStop(k, 270, 284, "BUS") + bus(k, 4, 284, { c: P.blue2, s: .95, door: "open", route: "5", driver: { skin: SK[0], hc: HC.brown } }) + k.person({ x: 222, y: 292, s: .78, arms: ["down", "down"], hair: "bun", hc: HC.gray, skin: SK[1], top: P.red, bottom: P.dark }),
@@ -698,18 +668,6 @@ export default {
   }),
 
   // visitar
-  visitar_1: (k) => ({
-    bg: bgCountry(k, { trees: false }),
-    subj: castle(k, 150, 230, .85) + k.person({ x: 56, y: 292, s: .82, arms: ["down", "hold"], hair: "short", hc: HC.black, skin: SK[3], top: P.red2, bottom: P.blue, hat: "sun" }) + k.R(52, 214, 30, 20, P.ink, 4) + k.R(58, 209, 10, 6, P.ink, 2) + k.D(dring(67, 224, 6, P.grayL, 3))
-      + k.person({ x: 248, y: 292, s: .82, arms: ["point", "down"], hair: "long", hc: HC.blond, skin: SK[0], top: P.teal, bottom: P.navy }),
-  }),
-  visitar_2: (k) => ({
-    bg: bgHouseFront(k, { sun: true }) + house(k, 200, 232, 110, 90, P.cream, { roof: P.red }),
-    subj: house(k, 20, 236, 150, 120, P.wall2, { roof: P.red, open: .5 }) + k.person({ x: 95, y: 290, s: .9, arms: ["out", "out"], hair: "bun", hc: HC.white, skin: SK[0], top: P.lilac, bottom: P.dark, glasses: true, dress: true })
-      + k.person({ x: 224, y: 290, s: .95, arms: ["out", "down"], hair: "long", hc: HC.brown, skin: SK[1], top: P.teal, bottom: P.navy }) + suitcase(k, 248, 290, 40, 56, P.red2, { trolley: true }),
-  }),
-
-  // montar
   montar_1: (k) => ({
     bg: bgCountry(k) + `<path d="M0,220 H300 M0,240 H300" stroke="${P.woodL}" stroke-width="4"/>` + [...Array(8)].map((_, i) => `<rect x="${i * 40 + 10}" y="210" width="6" height="40" fill="${P.woodL}"/>`).join(""),
     subj: horse(k, 136, 286, 1.2, P.brown) + k.R(118, 166, 44, 14, P.red2, 5) + rider(k, 140, 286, 1.2 * 100, { s: .8, age: "kid", hair: "pony", hc: HC.blond, skin: SK[0], top: P.pink, bottom: P.blue, arms: ["front", "front"] }) + helmet(k, 140, hy(286 - (120 - 52 * .8), .8, true), 25 * .8, P.navy),
@@ -752,27 +710,6 @@ export default {
   }),
 
   // próximo
-  proximo_1: (k) => ({
-    bg: bgStation(k) + hangClock(k, 250, 60, 18, 10, 25),
-    subj: board(k, 30, 44, 160, [{ t: "PRÓXIMO TREN", hi: 1 }, { t: "5 min" }], { rh: 24, head: false }) + k.L("M60,0 V44 M160,0 V44", P.grayD, 3)
-      + k.person({ x: 90, y: 290, s: .9, arms: ["down", "down"], hair: "short", hc: HC.brown, skin: SK[1], top: P.red, bottom: P.navy }) + k.person({ x: 190, y: 290, s: .9, arms: ["front", "down"], hair: "long", hc: HC.black, skin: SK[3], top: P.gold, bottom: P.dark }),
-  }),
-  proximo_2: (k) => ({
-    bg: k.bg.street(),
-    subj: busStop(k, 250, 284, "BUS", { sub: "7" }) + bus(k, -30, 284, { c: P.red2, s: .95, route: "7", driver: { skin: SK[2], hc: HC.black } }),
-  }),
-
-  // despacio
-  despacio_1: (k) => ({
-    bg: bgRoad(k),
-    subj: car(k, 134, 280, { c: P.lilac, s: 1.35, front: { skin: SK[0], hair: "bald", hc: HC.gray, glasses: true, must: true } }) + snail(k, 250, 286, .9),
-  }),
-  despacio_2: (k) => ({
-    bg: k.bg.park() + snail(k, 250, 270, .8),
-    subj: k.person({ x: 140, y: 286, s: 1.05, legs: "walk", arms: ["down", "out"], hair: "bun", hc: HC.white, skin: SK[1], top: P.purple, bottom: P.dark, glasses: true }) + k.L("M206,190 V288 M206,190 q0,-12 -12,-10", P.brownD, 6),
-  }),
-
-  // a pie
   a_pie_1: (k) => ({
     bg: k.bg.street() + `<rect y="236" width="300" height="64" fill="${P.grayL}"/>`,
     subj: k.D([30, 60, 90].map((x, i) => `<ellipse cx="${x}" cy="${280 - (i % 2) * 10}" rx="9" ry="5" fill="${P.grayD}" opacity=".5"/>`).join("")) + k.person({ x: 170, y: 286, s: 1.05, legs: "walk", arms: ["down", "down"], hair: "short", hc: HC.brown, skin: SK[2], top: P.navy, bottom: P.dark }) + briefcase(k, 202, 236 + 0),
@@ -796,22 +733,4 @@ export default {
   }),
 
   // ¿a qué hora?
-  a_que_hora_1: (k) => ({
-    bg: bgStation(k, { sign: false }) + train(k, 150, 228, { len: 200, accent: P.blue2 }),
-    subj: hangClock(k, 80, 70, 30, 9, 15) + k.person({ x: 110, y: 290, s: 1, arms: ["down", "up"], hair: "long", hc: HC.red, skin: SK[0], top: P.teal, bottom: P.navy }) + qmark(k, 156, 112, 36) + suitcase(k, 30, 290, 40, 54, P.purple),
-  }),
-  a_que_hora_2: (k) => ({
-    bg: bgAirport(k),
-    subj: plane(k, 150, 90, .55, { tail: P.teal }) + k.D(`<path d="M50,110 L100,100" stroke="#fff" stroke-width="0"/>`) + k.person({ x: 150, y: 290, s: 1.02, arms: ["down", "front"], hair: "short", hc: HC.black, skin: SK[2], top: P.red, bottom: P.navy }) + k.R(184, 202, 14, 9, P.ink, 3) + qmark(k, 214, 172, 36),
-  }),
-
-  // mientras
-  mientras_1: (k) => ({
-    bg: bgCabin(k, { kind: "train", view: "country" }),
-    subj: seat(k, 150, 282, P.teal) + k.person({ x: 150, y: 282, s: .95, legs: "sit", arms: ["hold", "hold"], hair: "long", hc: HC.brown, skin: SK[1], top: P.red, bottom: P.navy }) + book(k, 150, 244, P.blue2),
-  }),
-  mientras_2: (k) => ({
-    bg: bgRoad(k),
-    subj: car(k, 150, 280, { c: P.blue2, s: 1.55, front: { skin: SK[2], hc: HC.black, mood: "happy" }, back: { skin: SK[2], hair: "kid", hc: HC.black, mood: "sleep" } }) + k.text(118, 112, "z", 16, P.ink) + k.text(130, 98, "z", 20, P.ink),
-  }),
 };

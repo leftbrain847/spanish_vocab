@@ -1,190 +1,745 @@
-{ "words": [
-  { "id": "el_coche", "w": "el coche", "pos": "noun", "level": "A1", "en": "car",
-    "s": [
-      { "es": "Mi padre lava el coche.", "en": "My father washes the car.", "key": "coche" },
-      { "es": "Hay un coche azul en la calle.", "en": "There is a blue car in the street.", "key": "coche" } ] },
-  { "id": "el_autobus", "w": "el autobús", "pos": "noun", "level": "A1", "en": "bus",
-    "s": [
-      { "es": "El autobús va lleno de gente.", "en": "The bus is full of people.", "key": "autobús" },
-      { "es": "Voy a la escuela en autobús.", "en": "I go to school by bus.", "key": "autobús" } ] },
-  { "id": "el_tren", "w": "el tren", "pos": "noun", "level": "A1", "en": "train",
-    "s": [
-      { "es": "El tren pasa por el campo.", "en": "The train goes through the countryside.", "key": "tren" },
-      { "es": "El tren entra en el túnel.", "en": "The train goes into the tunnel.", "key": "tren" } ] },
-  { "id": "el_avion", "w": "el avión", "pos": "noun", "level": "A1", "en": "plane",
-    "s": [
-      { "es": "El avión vuela sobre las nubes.", "en": "The plane flies above the clouds.", "key": "avión" },
-      { "es": "Miro los aviones desde la ventana.", "en": "I watch the planes from the window.", "key": "aviones" } ] },
-  { "id": "el_barco", "w": "el barco", "pos": "noun", "level": "A1", "en": "boat, ship",
-    "s": [
-      { "es": "El barco está en el mar.", "en": "The ship is on the sea.", "key": "barco" },
-      { "es": "Un pescador tiene un barco pequeño.", "en": "A fisherman has a small boat.", "key": "barco" } ] },
-  { "id": "la_bicicleta", "w": "la bicicleta", "pos": "noun", "level": "A1", "en": "bicycle",
-    "s": [
-      { "es": "Mi hermana va en bicicleta al parque.", "en": "My sister rides her bike to the park.", "key": "bicicleta" },
-      { "es": "La bicicleta está al lado del árbol.", "en": "The bicycle is next to the tree.", "key": "bicicleta" } ] },
-  { "id": "el_metro", "w": "el metro", "pos": "noun", "level": "A1", "en": "underground, subway",
-    "s": [
-      { "es": "Tomo el metro para ir al trabajo.", "en": "I take the subway to go to work.", "key": "metro" },
-      { "es": "La entrada del metro está en la esquina.", "en": "The subway entrance is on the corner.", "key": "metro" } ] },
-  { "id": "el_taxi", "w": "el taxi", "pos": "noun", "level": "A1", "en": "taxi",
-    "s": [
-      { "es": "Llamo un taxi en la calle.", "en": "I hail a taxi in the street.", "key": "taxi" },
-      { "es": "El taxi nos lleva al aeropuerto.", "en": "The taxi takes us to the airport.", "key": "taxi" } ] },
-  { "id": "el_aeropuerto", "w": "el aeropuerto", "pos": "noun", "level": "A1", "en": "airport",
-    "s": [
-      { "es": "El aeropuerto está lleno de gente.", "en": "The airport is full of people.", "key": "aeropuerto" },
-      { "es": "Mi madre trabaja en el aeropuerto.", "en": "My mother works at the airport.", "key": "aeropuerto" } ] },
-  { "id": "estacion_de_tren", "w": "la estación de tren", "pos": "noun", "level": "A1", "en": "train station",
-    "s": [
-      { "es": "La estación de tren está en el centro.", "en": "The train station is in the town centre.", "key": "estación de tren" },
-      { "es": "Hay mucha gente en la estación de tren.", "en": "There are lots of people at the train station.", "key": "estación de tren" } ] },
-  { "id": "el_billete", "w": "el billete", "pos": "noun", "level": "A1", "en": "ticket",
-    "s": [
-      { "es": "Compro un billete de tren.", "en": "I buy a train ticket.", "key": "billete" },
-      { "es": "El revisor mira mi billete.", "en": "The inspector checks my ticket.", "key": "billete" } ] },
-  { "id": "la_maleta", "w": "la maleta", "pos": "noun", "level": "A1", "en": "suitcase",
-    "s": [
-      { "es": "Pongo la ropa en la maleta.", "en": "I put the clothes in the suitcase.", "key": "maleta" },
-      { "es": "Esta maleta pesa mucho.", "en": "This suitcase is very heavy.", "key": "maleta" } ] },
-  { "id": "el_pasaporte", "w": "el pasaporte", "pos": "noun", "level": "A1", "en": "passport",
-    "s": [
-      { "es": "Necesito mi pasaporte para viajar.", "en": "I need my passport to travel.", "key": "pasaporte" },
-      { "es": "El policía mira el pasaporte.", "en": "The police officer looks at the passport.", "key": "pasaporte" } ] },
-  { "id": "el_viaje", "w": "el viaje", "pos": "noun", "level": "A1", "en": "trip, journey",
-    "s": [
-      { "es": "El viaje en coche es muy largo.", "en": "The car trip is very long.", "key": "viaje" },
-      { "es": "Hacemos un viaje en barco.", "en": "We are taking a boat trip.", "key": "viaje" } ] },
-  { "id": "las_vacaciones", "w": "las vacaciones", "pos": "noun", "level": "A1", "en": "holidays, vacation",
-    "s": [
-      { "es": "En vacaciones vamos a la playa.", "en": "On holiday we go to the beach.", "key": "vacaciones" },
-      { "es": "En vacaciones dormimos en una tienda.", "en": "On holiday we sleep in a tent.", "key": "vacaciones" } ] },
-  { "id": "la_moto", "w": "la moto", "pos": "noun", "level": "A1", "en": "motorbike",
-    "s": [
-      { "es": "Mi hermano tiene una moto nueva.", "en": "My brother has a new motorbike.", "key": "moto" },
-      { "es": "Hay cuatro motos en la calle.", "en": "There are four motorbikes in the street.", "key": "motos" } ] },
-  { "id": "el_camion", "w": "el camión", "pos": "noun", "level": "A2", "en": "truck, lorry",
-    "s": [
-      { "es": "El camión lleva mucha fruta.", "en": "The truck carries a lot of fruit.", "key": "camión" },
-      { "es": "El camión es más grande que el coche.", "en": "The truck is bigger than the car.", "key": "camión" } ] },
-  { "id": "la_carretera", "w": "la carretera", "pos": "noun", "level": "A2", "en": "road, highway",
-    "s": [
-      { "es": "La carretera pasa por las montañas.", "en": "The road goes through the mountains.", "key": "carretera" },
-      { "es": "La carretera está mojada por la lluvia.", "en": "The road is wet from the rain.", "key": "carretera" } ] },
-  { "id": "la_parada", "w": "la parada", "pos": "noun", "level": "A1", "en": "stop (bus, taxi)",
-    "s": [
-      { "es": "La parada está delante del parque.", "en": "The bus stop is in front of the park.", "key": "parada" },
-      { "es": "La parada de taxis está en la plaza.", "en": "The taxi rank is in the square.", "key": "parada" } ] },
-  { "id": "el_asiento", "w": "el asiento", "pos": "noun", "level": "A2", "en": "seat",
-    "s": [
-      { "es": "Mi asiento está al lado de la ventana.", "en": "My seat is next to the window.", "key": "asiento" },
-      { "es": "Hay un asiento vacío en el autobús.", "en": "There is an empty seat on the bus.", "key": "asiento" } ] },
-  { "id": "el_conductor", "w": "el conductor", "pos": "noun", "level": "A2", "en": "driver",
-    "s": [
-      { "es": "El conductor saluda a los niños.", "en": "The driver waves to the children.", "key": "conductor" },
-      { "es": "El conductor del taxi tiene bigote.", "en": "The taxi driver has a moustache.", "key": "conductor" } ] },
-  { "id": "el_pasajero", "w": "el pasajero", "pos": "noun", "level": "A2", "en": "passenger",
-    "s": [
-      { "es": "Los pasajeros suben al avión.", "en": "The passengers get on the plane.", "key": "pasajeros" },
-      { "es": "Hay tres pasajeros en el autobús.", "en": "There are three passengers on the bus.", "key": "pasajeros" } ] },
-  { "id": "el_mapa", "w": "el mapa", "pos": "noun", "level": "A1", "en": "map",
-    "s": [
-      { "es": "Miramos el mapa de la ciudad.", "en": "We look at the city map.", "key": "mapa" },
-      { "es": "El mapa del mundo está en la pared.", "en": "The world map is on the wall.", "key": "mapa" } ] },
-  { "id": "la_gasolina", "w": "la gasolina", "pos": "noun", "level": "A2", "en": "petrol, gas",
-    "s": [
-      { "es": "Pongo gasolina en el coche.", "en": "I put petrol in the car.", "key": "gasolina" },
-      { "es": "¡La gasolina está muy cara!", "en": "Petrol is very expensive!", "key": "gasolina" } ] },
-  { "id": "el_vuelo", "w": "el vuelo", "pos": "noun", "level": "A2", "en": "flight",
-    "s": [
-      { "es": "Busco mi vuelo en la pantalla.", "en": "I look for my flight on the screen.", "key": "vuelo" },
-      { "es": "Es un vuelo muy largo.", "en": "It is a very long flight.", "key": "vuelo" } ] },
-  { "id": "la_rueda", "w": "la rueda", "pos": "noun", "level": "A2", "en": "wheel, tyre",
-    "s": [
-      { "es": "La bicicleta tiene dos ruedas.", "en": "The bicycle has two wheels.", "key": "ruedas" },
-      { "es": "Cambio la rueda del coche.", "en": "I change the car's tyre.", "key": "rueda" } ] },
-  { "id": "la_mochila", "w": "la mochila", "pos": "noun", "level": "A1", "en": "backpack",
-    "s": [
-      { "es": "Llevo la mochila en la espalda.", "en": "I carry the backpack on my back.", "key": "mochila" },
-      { "es": "Pongo el mapa en la mochila.", "en": "I put the map in the backpack.", "key": "mochila" } ] },
-  { "id": "el_puerto", "w": "el puerto", "pos": "noun", "level": "A2", "en": "port, harbour",
-    "s": [
-      { "es": "El barco llega al puerto.", "en": "The ship arrives at the port.", "key": "puerto" },
-      { "es": "Mi abuelo trabaja en el puerto.", "en": "My grandfather works at the port.", "key": "puerto" } ] },
-  { "id": "conducir", "w": "conducir", "pos": "verb", "level": "A2", "en": "to drive",
-    "s": [
-      { "es": "Mi madre conduce el coche.", "en": "My mother drives the car.", "key": "conduce" },
-      { "es": "Ella conduce el autobús.", "en": "She drives the bus.", "key": "conduce" } ] },
-  { "id": "viajar", "w": "viajar", "pos": "verb", "level": "A1", "en": "to travel",
-    "s": [
-      { "es": "Me gusta viajar en avión.", "en": "I like travelling by plane.", "key": "viajar" },
-      { "es": "Ellos viajan con mochila.", "en": "They travel with backpacks.", "key": "viajan" } ] },
-  { "id": "llegar", "w": "llegar", "pos": "verb", "level": "A1", "en": "to arrive",
-    "s": [
-      { "es": "El tren llega a la estación.", "en": "The train arrives at the station.", "key": "llega" },
-      { "es": "Llego a casa muy tarde.", "en": "I get home very late.", "key": "Llego" } ] },
-  { "id": "salir", "w": "salir", "pos": "verb", "level": "A1", "en": "to leave, to go out",
-    "s": [
-      { "es": "Salimos de casa a las ocho.", "en": "We leave home at eight.", "key": "Salimos" },
-      { "es": "El tren sale a las nueve.", "en": "The train leaves at nine.", "key": "sale" } ] },
-  { "id": "perder", "w": "perder", "pos": "verb", "level": "A2", "en": "to miss, to lose",
-    "s": [
-      { "es": "¡Pierdo el autobús otra vez!", "en": "I'm missing the bus again!", "key": "Pierdo" },
-      { "es": "He perdido mi billete.", "en": "I have lost my ticket.", "key": "perdido" } ] },
-  { "id": "esperar", "w": "esperar", "pos": "verb", "level": "A1", "en": "to wait (for)",
-    "s": [
-      { "es": "Espero a mi amiga en la estación.", "en": "I wait for my friend at the station.", "key": "Espero" },
-      { "es": "Esperamos el avión en el aeropuerto.", "en": "We wait for the plane at the airport.", "key": "Esperamos" } ] },
-  { "id": "aparcar", "w": "aparcar", "pos": "verb", "level": "A2", "en": "to park",
-    "s": [
-      { "es": "Aparco el coche delante de casa.", "en": "I park the car in front of the house.", "key": "Aparco" },
-      { "es": "No se puede aparcar aquí.", "en": "You can't park here.", "key": "aparcar" } ] },
-  { "id": "parar", "w": "parar", "pos": "verb", "level": "A2", "en": "to stop",
-    "s": [
-      { "es": "El autobús para en la parada.", "en": "The bus stops at the bus stop.", "key": "para" },
-      { "es": "El policía para los coches.", "en": "The police officer stops the cars.", "key": "para" } ] },
-  { "id": "visitar", "w": "visitar", "pos": "verb", "level": "A1", "en": "to visit",
-    "s": [
-      { "es": "Visitamos el castillo en verano.", "en": "We visit the castle in summer.", "key": "Visitamos" },
-      { "es": "Visito a mi abuela en el pueblo.", "en": "I visit my grandmother in the village.", "key": "Visito" } ] },
-  { "id": "montar", "w": "montar", "pos": "verb", "level": "A2", "en": "to ride",
-    "s": [
-      { "es": "La niña monta a caballo.", "en": "The girl rides a horse.", "key": "monta" },
-      { "es": "Monto en patinete por la calle.", "en": "I ride a scooter down the street.", "key": "Monto" } ] },
-  { "id": "rapido", "w": "rápido", "pos": "adjective", "level": "A1", "en": "fast",
-    "s": [
-      { "es": "El avión es más rápido que el barco.", "en": "The plane is faster than the boat.", "key": "rápido" },
-      { "es": "Esta moto es muy rápida.", "en": "This motorbike is very fast.", "key": "rápida" } ] },
-  { "id": "lento", "w": "lento", "pos": "adjective", "level": "A1", "en": "slow",
-    "s": [
-      { "es": "El tráfico es muy lento hoy.", "en": "The traffic is very slow today.", "key": "lento" },
-      { "es": "La tortuga es lenta.", "en": "The tortoise is slow.", "key": "lenta" } ] },
-  { "id": "libre", "w": "libre", "pos": "adjective", "level": "A2", "en": "free, available",
-    "s": [
-      { "es": "Este taxi está libre.", "en": "This taxi is free.", "key": "libre" },
-      { "es": "¿Está libre esta silla?", "en": "Is this chair free?", "key": "libre" } ] },
-  { "id": "proximo", "w": "próximo", "pos": "adjective", "level": "A2", "en": "next",
-    "s": [
-      { "es": "El próximo tren llega en cinco minutos.", "en": "The next train arrives in five minutes.", "key": "próximo" },
-      { "es": "El próximo autobús es el número siete.", "en": "The next bus is number seven.", "key": "próximo" } ] },
-  { "id": "despacio", "w": "despacio", "pos": "adverb", "level": "A2", "en": "slowly",
-    "s": [
-      { "es": "El abuelo conduce despacio.", "en": "Grandpa drives slowly.", "key": "despacio" },
-      { "es": "La abuela camina despacio con su bastón.", "en": "Grandma walks slowly with her cane.", "key": "despacio" } ] },
-  { "id": "a_pie", "w": "a pie", "pos": "phrase", "level": "A1", "en": "on foot",
-    "s": [
-      { "es": "Voy al trabajo a pie.", "en": "I go to work on foot.", "key": "a pie" },
-      { "es": "Los niños van a la escuela a pie.", "en": "The children walk to school.", "key": "a pie" } ] },
-  { "id": "buen_viaje", "w": "¡buen viaje!", "pos": "interjection", "level": "A1", "en": "have a good trip!",
-    "s": [
-      { "es": "¡Buen viaje, abuela!", "en": "Have a good trip, Grandma!", "key": "Buen viaje" },
-      { "es": "Mis amigos me dicen: ¡buen viaje!", "en": "My friends tell me: have a good trip!", "key": "buen viaje" } ] },
-  { "id": "a_que_hora", "w": "¿a qué hora?", "pos": "question", "level": "A1", "en": "(at) what time?",
-    "s": [
-      { "es": "¿A qué hora sale el tren?", "en": "What time does the train leave?", "key": "A qué hora" },
-      { "es": "¿A qué hora llega el avión?", "en": "What time does the plane land?", "key": "A qué hora" } ] },
-  { "id": "mientras", "w": "mientras", "pos": "conjunction", "level": "A2", "en": "while",
-    "s": [
-      { "es": "Leo mientras viajo en tren.", "en": "I read while I travel by train.", "key": "mientras" },
-      { "es": "Mi hijo duerme mientras conduzco.", "en": "My son sleeps while I drive.", "key": "mientras" } ] }
-] }
+{
+ "words": [
+  {
+   "id": "el_coche",
+   "w": "el coche",
+   "pos": "noun",
+   "level": "A1",
+   "en": "car",
+   "s": [
+    {
+     "es": "Mi padre lava el coche.",
+     "en": "My father washes the car.",
+     "key": "coche"
+    },
+    {
+     "es": "Hay un coche azul en la calle.",
+     "en": "There is a blue car in the street.",
+     "key": "coche"
+    }
+   ]
+  },
+  {
+   "id": "el_autobus",
+   "w": "el autobús",
+   "pos": "noun",
+   "level": "A1",
+   "en": "bus",
+   "s": [
+    {
+     "es": "El autobús va lleno de gente.",
+     "en": "The bus is full of people.",
+     "key": "autobús"
+    },
+    {
+     "es": "Voy a la escuela en autobús.",
+     "en": "I go to school by bus.",
+     "key": "autobús"
+    }
+   ]
+  },
+  {
+   "id": "el_tren",
+   "w": "el tren",
+   "pos": "noun",
+   "level": "A1",
+   "en": "train",
+   "s": [
+    {
+     "es": "El tren pasa por el campo.",
+     "en": "The train goes through the countryside.",
+     "key": "tren"
+    },
+    {
+     "es": "El tren entra en el túnel.",
+     "en": "The train goes into the tunnel.",
+     "key": "tren"
+    }
+   ]
+  },
+  {
+   "id": "el_avion",
+   "w": "el avión",
+   "pos": "noun",
+   "level": "A1",
+   "en": "plane",
+   "s": [
+    {
+     "es": "El avión vuela sobre las nubes.",
+     "en": "The plane flies above the clouds.",
+     "key": "avión"
+    },
+    {
+     "es": "Miro los aviones desde la ventana.",
+     "en": "I watch the planes from the window.",
+     "key": "aviones"
+    }
+   ]
+  },
+  {
+   "id": "el_barco",
+   "w": "el barco",
+   "pos": "noun",
+   "level": "A1",
+   "en": "boat, ship",
+   "s": [
+    {
+     "es": "El barco está en el mar.",
+     "en": "The ship is on the sea.",
+     "key": "barco"
+    },
+    {
+     "es": "Un pescador tiene un barco pequeño.",
+     "en": "A fisherman has a small boat.",
+     "key": "barco"
+    }
+   ]
+  },
+  {
+   "id": "la_bicicleta",
+   "w": "la bicicleta",
+   "pos": "noun",
+   "level": "A1",
+   "en": "bicycle",
+   "s": [
+    {
+     "es": "Mi hermana va en bicicleta al parque.",
+     "en": "My sister rides her bike to the park.",
+     "key": "bicicleta"
+    },
+    {
+     "es": "La bicicleta está al lado del árbol.",
+     "en": "The bicycle is next to the tree.",
+     "key": "bicicleta"
+    }
+   ]
+  },
+  {
+   "id": "el_metro",
+   "w": "el metro",
+   "pos": "noun",
+   "level": "A1",
+   "en": "underground, subway",
+   "s": [
+    {
+     "es": "Tomo el metro para ir al trabajo.",
+     "en": "I take the subway to go to work.",
+     "key": "metro"
+    },
+    {
+     "es": "La entrada del metro está en la esquina.",
+     "en": "The subway entrance is on the corner.",
+     "key": "metro"
+    }
+   ]
+  },
+  {
+   "id": "el_taxi",
+   "w": "el taxi",
+   "pos": "noun",
+   "level": "A1",
+   "en": "taxi",
+   "s": [
+    {
+     "es": "Llamo un taxi en la calle.",
+     "en": "I hail a taxi in the street.",
+     "key": "taxi"
+    },
+    {
+     "es": "El taxi nos lleva al aeropuerto.",
+     "en": "The taxi takes us to the airport.",
+     "key": "taxi"
+    }
+   ]
+  },
+  {
+   "id": "el_aeropuerto",
+   "w": "el aeropuerto",
+   "pos": "noun",
+   "level": "A1",
+   "en": "airport",
+   "s": [
+    {
+     "es": "El aeropuerto está lleno de gente.",
+     "en": "The airport is full of people.",
+     "key": "aeropuerto"
+    },
+    {
+     "es": "Mi madre trabaja en el aeropuerto.",
+     "en": "My mother works at the airport.",
+     "key": "aeropuerto"
+    }
+   ]
+  },
+  {
+   "id": "estacion_de_tren",
+   "w": "la estación de tren",
+   "pos": "noun",
+   "level": "A1",
+   "en": "train station",
+   "s": [
+    {
+     "es": "La estación de tren está en el centro.",
+     "en": "The train station is in the town centre.",
+     "key": "estación de tren"
+    },
+    {
+     "es": "Hay mucha gente en la estación de tren.",
+     "en": "There are lots of people at the train station.",
+     "key": "estación de tren"
+    }
+   ]
+  },
+  {
+   "id": "el_billete",
+   "w": "el billete",
+   "pos": "noun",
+   "level": "A1",
+   "en": "ticket",
+   "s": [
+    {
+     "es": "Compro un billete de tren.",
+     "en": "I buy a train ticket.",
+     "key": "billete"
+    },
+    {
+     "es": "El revisor mira mi billete.",
+     "en": "The inspector checks my ticket.",
+     "key": "billete"
+    }
+   ]
+  },
+  {
+   "id": "la_maleta",
+   "w": "la maleta",
+   "pos": "noun",
+   "level": "A1",
+   "en": "suitcase",
+   "s": [
+    {
+     "es": "Pongo la ropa en la maleta.",
+     "en": "I put the clothes in the suitcase.",
+     "key": "maleta"
+    },
+    {
+     "es": "Esta maleta pesa mucho.",
+     "en": "This suitcase is very heavy.",
+     "key": "maleta"
+    }
+   ]
+  },
+  {
+   "id": "el_pasaporte",
+   "w": "el pasaporte",
+   "pos": "noun",
+   "level": "A1",
+   "en": "passport",
+   "s": [
+    {
+     "es": "Necesito mi pasaporte para viajar.",
+     "en": "I need my passport to travel.",
+     "key": "pasaporte"
+    },
+    {
+     "es": "El policía mira el pasaporte.",
+     "en": "The police officer looks at the passport.",
+     "key": "pasaporte"
+    }
+   ]
+  },
+  {
+   "id": "el_viaje",
+   "w": "el viaje",
+   "pos": "noun",
+   "level": "A1",
+   "en": "trip, journey",
+   "s": [
+    {
+     "es": "El viaje en coche es muy largo.",
+     "en": "The car trip is very long.",
+     "key": "viaje"
+    },
+    {
+     "es": "Hacemos un viaje en barco.",
+     "en": "We are taking a boat trip.",
+     "key": "viaje"
+    }
+   ]
+  },
+  {
+   "id": "las_vacaciones",
+   "w": "las vacaciones",
+   "pos": "noun",
+   "level": "A1",
+   "en": "holidays, vacation",
+   "s": [
+    {
+     "es": "En vacaciones vamos a la playa.",
+     "en": "On holiday we go to the beach.",
+     "key": "vacaciones"
+    },
+    {
+     "es": "En vacaciones dormimos en una tienda.",
+     "en": "On holiday we sleep in a tent.",
+     "key": "vacaciones"
+    }
+   ]
+  },
+  {
+   "id": "la_moto",
+   "w": "la moto",
+   "pos": "noun",
+   "level": "A1",
+   "en": "motorbike",
+   "s": [
+    {
+     "es": "Mi hermano tiene una moto nueva.",
+     "en": "My brother has a new motorbike.",
+     "key": "moto"
+    },
+    {
+     "es": "Hay cuatro motos en la calle.",
+     "en": "There are four motorbikes in the street.",
+     "key": "motos"
+    }
+   ]
+  },
+  {
+   "id": "el_camion",
+   "w": "el camión",
+   "pos": "noun",
+   "level": "A2",
+   "en": "truck, lorry",
+   "s": [
+    {
+     "es": "El camión lleva mucha fruta.",
+     "en": "The truck carries a lot of fruit.",
+     "key": "camión"
+    },
+    {
+     "es": "El camión es más grande que el coche.",
+     "en": "The truck is bigger than the car.",
+     "key": "camión"
+    }
+   ]
+  },
+  {
+   "id": "la_carretera",
+   "w": "la carretera",
+   "pos": "noun",
+   "level": "A2",
+   "en": "road, highway",
+   "s": [
+    {
+     "es": "La carretera pasa por las montañas.",
+     "en": "The road goes through the mountains.",
+     "key": "carretera"
+    },
+    {
+     "es": "La carretera está mojada por la lluvia.",
+     "en": "The road is wet from the rain.",
+     "key": "carretera"
+    }
+   ]
+  },
+  {
+   "id": "el_asiento",
+   "w": "el asiento",
+   "pos": "noun",
+   "level": "A2",
+   "en": "seat",
+   "s": [
+    {
+     "es": "Mi asiento está al lado de la ventana.",
+     "en": "My seat is next to the window.",
+     "key": "asiento"
+    },
+    {
+     "es": "Hay un asiento vacío en el autobús.",
+     "en": "There is an empty seat on the bus.",
+     "key": "asiento"
+    }
+   ]
+  },
+  {
+   "id": "el_conductor",
+   "w": "el conductor",
+   "pos": "noun",
+   "level": "A2",
+   "en": "driver",
+   "s": [
+    {
+     "es": "El conductor saluda a los niños.",
+     "en": "The driver waves to the children.",
+     "key": "conductor"
+    },
+    {
+     "es": "El conductor del taxi tiene bigote.",
+     "en": "The taxi driver has a moustache.",
+     "key": "conductor"
+    }
+   ]
+  },
+  {
+   "id": "el_pasajero",
+   "w": "el pasajero",
+   "pos": "noun",
+   "level": "A2",
+   "en": "passenger",
+   "s": [
+    {
+     "es": "Los pasajeros suben al avión.",
+     "en": "The passengers get on the plane.",
+     "key": "pasajeros"
+    },
+    {
+     "es": "Hay tres pasajeros en el autobús.",
+     "en": "There are three passengers on the bus.",
+     "key": "pasajeros"
+    }
+   ]
+  },
+  {
+   "id": "la_gasolina",
+   "w": "la gasolina",
+   "pos": "noun",
+   "level": "A2",
+   "en": "petrol, gas",
+   "s": [
+    {
+     "es": "Pongo gasolina en el coche.",
+     "en": "I put petrol in the car.",
+     "key": "gasolina"
+    },
+    {
+     "es": "¡La gasolina está muy cara!",
+     "en": "Petrol is very expensive!",
+     "key": "gasolina"
+    }
+   ]
+  },
+  {
+   "id": "el_vuelo",
+   "w": "el vuelo",
+   "pos": "noun",
+   "level": "A2",
+   "en": "flight",
+   "s": [
+    {
+     "es": "Busco mi vuelo en la pantalla.",
+     "en": "I look for my flight on the screen.",
+     "key": "vuelo"
+    },
+    {
+     "es": "Es un vuelo muy largo.",
+     "en": "It is a very long flight.",
+     "key": "vuelo"
+    }
+   ]
+  },
+  {
+   "id": "la_rueda",
+   "w": "la rueda",
+   "pos": "noun",
+   "level": "A2",
+   "en": "wheel, tyre",
+   "s": [
+    {
+     "es": "La bicicleta tiene dos ruedas.",
+     "en": "The bicycle has two wheels.",
+     "key": "ruedas"
+    },
+    {
+     "es": "Cambio la rueda del coche.",
+     "en": "I change the car's tyre.",
+     "key": "rueda"
+    }
+   ]
+  },
+  {
+   "id": "la_mochila",
+   "w": "la mochila",
+   "pos": "noun",
+   "level": "A1",
+   "en": "backpack",
+   "s": [
+    {
+     "es": "Llevo la mochila en la espalda.",
+     "en": "I carry the backpack on my back.",
+     "key": "mochila"
+    },
+    {
+     "es": "Pongo el mapa en la mochila.",
+     "en": "I put the map in the backpack.",
+     "key": "mochila"
+    }
+   ]
+  },
+  {
+   "id": "el_puerto",
+   "w": "el puerto",
+   "pos": "noun",
+   "level": "A2",
+   "en": "port, harbour",
+   "s": [
+    {
+     "es": "El barco llega al puerto.",
+     "en": "The ship arrives at the port.",
+     "key": "puerto"
+    },
+    {
+     "es": "Mi abuelo trabaja en el puerto.",
+     "en": "My grandfather works at the port.",
+     "key": "puerto"
+    }
+   ]
+  },
+  {
+   "id": "conducir",
+   "w": "conducir",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to drive",
+   "s": [
+    {
+     "es": "Mi madre conduce el coche.",
+     "en": "My mother drives the car.",
+     "key": "conduce"
+    },
+    {
+     "es": "Ella conduce el autobús.",
+     "en": "She drives the bus.",
+     "key": "conduce"
+    }
+   ]
+  },
+  {
+   "id": "viajar",
+   "w": "viajar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to travel",
+   "s": [
+    {
+     "es": "Me gusta viajar en avión.",
+     "en": "I like travelling by plane.",
+     "key": "viajar"
+    },
+    {
+     "es": "Ellos viajan con mochila.",
+     "en": "They travel with backpacks.",
+     "key": "viajan"
+    }
+   ]
+  },
+  {
+   "id": "llegar",
+   "w": "llegar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to arrive",
+   "s": [
+    {
+     "es": "El tren llega a la estación.",
+     "en": "The train arrives at the station.",
+     "key": "llega"
+    },
+    {
+     "es": "Llego a casa muy tarde.",
+     "en": "I get home very late.",
+     "key": "Llego"
+    }
+   ]
+  },
+  {
+   "id": "salir",
+   "w": "salir",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to leave, to go out",
+   "s": [
+    {
+     "es": "Salimos de casa a las ocho.",
+     "en": "We leave home at eight.",
+     "key": "Salimos"
+    },
+    {
+     "es": "El tren sale a las nueve.",
+     "en": "The train leaves at nine.",
+     "key": "sale"
+    }
+   ]
+  },
+  {
+   "id": "perder",
+   "w": "perder",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to miss, to lose",
+   "s": [
+    {
+     "es": "¡Pierdo el autobús otra vez!",
+     "en": "I'm missing the bus again!",
+     "key": "Pierdo"
+    },
+    {
+     "es": "He perdido mi billete.",
+     "en": "I have lost my ticket.",
+     "key": "perdido"
+    }
+   ]
+  },
+  {
+   "id": "esperar",
+   "w": "esperar",
+   "pos": "verb",
+   "level": "A1",
+   "en": "to wait (for)",
+   "s": [
+    {
+     "es": "Espero a mi amiga en la estación.",
+     "en": "I wait for my friend at the station.",
+     "key": "Espero"
+    },
+    {
+     "es": "Esperamos el avión en el aeropuerto.",
+     "en": "We wait for the plane at the airport.",
+     "key": "Esperamos"
+    }
+   ]
+  },
+  {
+   "id": "parar",
+   "w": "parar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to stop",
+   "s": [
+    {
+     "es": "El autobús para en la parada.",
+     "en": "The bus stops at the bus stop.",
+     "key": "para"
+    },
+    {
+     "es": "El policía para los coches.",
+     "en": "The police officer stops the cars.",
+     "key": "para"
+    }
+   ]
+  },
+  {
+   "id": "montar",
+   "w": "montar",
+   "pos": "verb",
+   "level": "A2",
+   "en": "to ride",
+   "s": [
+    {
+     "es": "La niña monta a caballo.",
+     "en": "The girl rides a horse.",
+     "key": "monta"
+    },
+    {
+     "es": "Monto en patinete por la calle.",
+     "en": "I ride a scooter down the street.",
+     "key": "Monto"
+    }
+   ]
+  },
+  {
+   "id": "rapido",
+   "w": "rápido",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "fast",
+   "s": [
+    {
+     "es": "El avión es más rápido que el barco.",
+     "en": "The plane is faster than the boat.",
+     "key": "rápido"
+    },
+    {
+     "es": "Esta moto es muy rápida.",
+     "en": "This motorbike is very fast.",
+     "key": "rápida"
+    }
+   ]
+  },
+  {
+   "id": "lento",
+   "w": "lento",
+   "pos": "adjective",
+   "level": "A1",
+   "en": "slow",
+   "s": [
+    {
+     "es": "El tráfico es muy lento hoy.",
+     "en": "The traffic is very slow today.",
+     "key": "lento"
+    },
+    {
+     "es": "La tortuga es lenta.",
+     "en": "The tortoise is slow.",
+     "key": "lenta"
+    }
+   ]
+  },
+  {
+   "id": "libre",
+   "w": "libre",
+   "pos": "adjective",
+   "level": "A2",
+   "en": "free, available",
+   "s": [
+    {
+     "es": "Este taxi está libre.",
+     "en": "This taxi is free.",
+     "key": "libre"
+    },
+    {
+     "es": "¿Está libre esta silla?",
+     "en": "Is this chair free?",
+     "key": "libre"
+    }
+   ]
+  },
+  {
+   "id": "a_pie",
+   "w": "a pie",
+   "pos": "phrase",
+   "level": "A1",
+   "en": "on foot",
+   "s": [
+    {
+     "es": "Voy al trabajo a pie.",
+     "en": "I go to work on foot.",
+     "key": "a pie"
+    },
+    {
+     "es": "Los niños van a la escuela a pie.",
+     "en": "The children walk to school.",
+     "key": "a pie"
+    }
+   ]
+  },
+  {
+   "id": "buen_viaje",
+   "w": "¡buen viaje!",
+   "pos": "interjection",
+   "level": "A1",
+   "en": "have a good trip!",
+   "s": [
+    {
+     "es": "¡Buen viaje, abuela!",
+     "en": "Have a good trip, Grandma!",
+     "key": "Buen viaje"
+    },
+    {
+     "es": "Mis amigos me dicen: ¡buen viaje!",
+     "en": "My friends tell me: have a good trip!",
+     "key": "buen viaje"
+    }
+   ]
+  }
+ ]
+}
