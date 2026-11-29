@@ -1,0 +1,202 @@
+{ "words": [
+  { "id": "casa", "w": "la casa", "pos": "noun", "level": "A1", "en": "house, home",
+    "s": [
+      { "es": "La casa es grande y amarilla.", "en": "The house is big and yellow.", "key": "casa" },
+      { "es": "Mi abuela tiene una casa en el campo.", "en": "My grandmother has a house in the country.", "key": "casa" } ] },
+  { "id": "piso", "w": "el piso", "pos": "noun", "level": "A1", "en": "flat, apartment; floor (storey)",
+    "s": [
+      { "es": "Mi piso está en un edificio alto.", "en": "My flat is in a tall building.", "key": "piso" },
+      { "es": "El piso tiene una cocina y un salón.", "en": "The flat has a kitchen and a living room.", "key": "piso" } ] },
+  { "id": "habitacion", "w": "la habitación", "pos": "noun", "level": "A1", "en": "room, bedroom",
+    "s": [
+      { "es": "Mi habitación tiene una cama y una mesa.", "en": "My room has a bed and a table.", "key": "habitación" },
+      { "es": "La habitación de Ana es rosa.", "en": "Ana's room is pink.", "key": "habitación" } ] },
+  { "id": "cocina", "w": "la cocina", "pos": "noun", "level": "A1", "en": "kitchen",
+    "s": [
+      { "es": "Papá prepara la cena en la cocina.", "en": "Dad makes dinner in the kitchen.", "key": "cocina" },
+      { "es": "Tomamos café en la cocina.", "en": "We have coffee in the kitchen.", "key": "cocina" } ] },
+  { "id": "bano", "w": "el baño", "pos": "noun", "level": "A1", "en": "bathroom",
+    "s": [
+      { "es": "El baño tiene una bañera blanca.", "en": "The bathroom has a white bathtub.", "key": "baño" },
+      { "es": "El niño se lava las manos en el baño.", "en": "The boy washes his hands in the bathroom.", "key": "baño" } ] },
+  { "id": "salon", "w": "el salón", "pos": "noun", "level": "A1", "en": "living room",
+    "s": [
+      { "es": "Vemos la tele en el salón.", "en": "We watch TV in the living room.", "key": "salón" },
+      { "es": "Hacemos una fiesta en el salón.", "en": "We are having a party in the living room.", "key": "salón" } ] },
+  { "id": "puerta", "w": "la puerta", "pos": "noun", "level": "A1", "en": "door",
+    "s": [
+      { "es": "La puerta de la casa es roja.", "en": "The door of the house is red.", "key": "puerta" },
+      { "es": "Mi amiga llama a la puerta.", "en": "My friend knocks on the door.", "key": "puerta" } ] },
+  { "id": "ventana", "w": "la ventana", "pos": "noun", "level": "A1", "en": "window",
+    "s": [
+      { "es": "El gato mira por la ventana.", "en": "The cat looks out of the window.", "key": "ventana" },
+      { "es": "Hay flores en la ventana.", "en": "There are flowers in the window.", "key": "ventana" } ] },
+  { "id": "mesa", "w": "la mesa", "pos": "noun", "level": "A1", "en": "table",
+    "s": [
+      { "es": "La comida está en la mesa.", "en": "The food is on the table.", "key": "mesa" },
+      { "es": "El niño hace los deberes en la mesa.", "en": "The boy does his homework at the table.", "key": "mesa" } ] },
+  { "id": "silla", "w": "la silla", "pos": "noun", "level": "A1", "en": "chair",
+    "s": [
+      { "es": "La abuela se sienta en la silla.", "en": "Grandma sits on the chair.", "key": "silla" },
+      { "es": "Hay cuatro sillas en la cocina.", "en": "There are four chairs in the kitchen.", "key": "sillas" } ] },
+  { "id": "cama", "w": "la cama", "pos": "noun", "level": "A1", "en": "bed",
+    "s": [
+      { "es": "Hago la cama por la mañana.", "en": "I make the bed in the morning.", "key": "cama" },
+      { "es": "El gato está en la cama.", "en": "The cat is on the bed.", "key": "cama" } ] },
+  { "id": "sofa", "w": "el sofá", "pos": "noun", "level": "A1", "en": "sofa, couch",
+    "s": [
+      { "es": "Leo un libro en el sofá.", "en": "I read a book on the sofa.", "key": "sofá" },
+      { "es": "Compramos un sofá nuevo en la tienda.", "en": "We buy a new sofa at the store.", "key": "sofá" } ] },
+  { "id": "lampara", "w": "la lámpara", "pos": "noun", "level": "A1", "en": "lamp",
+    "s": [
+      { "es": "La lámpara está al lado del sofá.", "en": "The lamp is next to the sofa.", "key": "lámpara" },
+      { "es": "Hay una lámpara pequeña en la mesa.", "en": "There is a small lamp on the table.", "key": "lámpara" } ] },
+  { "id": "llave", "w": "la llave", "pos": "noun", "level": "A1", "en": "key",
+    "s": [
+      { "es": "Abro la puerta con la llave.", "en": "I open the door with the key.", "key": "llave" },
+      { "es": "Dejo las llaves en la mesa.", "en": "I leave the keys on the table.", "key": "llaves" } ] },
+  { "id": "escalera", "w": "la escalera", "pos": "noun", "level": "A1", "en": "stairs, staircase",
+    "s": [
+      { "es": "El niño sube la escalera.", "en": "The boy goes up the stairs.", "key": "escalera" },
+      { "es": "Mi abuelo baja la escalera despacio.", "en": "My grandfather goes down the stairs slowly.", "key": "escalera" } ] },
+  { "id": "jardin", "w": "el jardín", "pos": "noun", "level": "A1", "en": "garden, yard",
+    "s": [
+      { "es": "Hay muchas flores en el jardín.", "en": "There are lots of flowers in the garden.", "key": "jardín" },
+      { "es": "Los niños juegan en el jardín.", "en": "The children play in the garden.", "key": "jardín" } ] },
+  { "id": "pared", "w": "la pared", "pos": "noun", "level": "A1", "en": "wall",
+    "s": [
+      { "es": "Pinto la pared de azul.", "en": "I paint the wall blue.", "key": "pared" },
+      { "es": "El reloj está en la pared.", "en": "The clock is on the wall.", "key": "pared" } ] },
+  { "id": "suelo", "w": "el suelo", "pos": "noun", "level": "A1", "en": "floor, ground",
+    "s": [
+      { "es": "Los juguetes están en el suelo.", "en": "The toys are on the floor.", "key": "suelo" },
+      { "es": "Hay agua en el suelo del baño.", "en": "There is water on the bathroom floor.", "key": "suelo" } ] },
+  { "id": "techo", "w": "el techo", "pos": "noun", "level": "A2", "en": "ceiling; roof",
+    "s": [
+      { "es": "La lámpara cuelga del techo.", "en": "The lamp hangs from the ceiling.", "key": "techo" },
+      { "es": "Hay una araña en el techo.", "en": "There is a spider on the ceiling.", "key": "techo" } ] },
+  { "id": "armario", "w": "el armario", "pos": "noun", "level": "A1", "en": "wardrobe, cupboard",
+    "s": [
+      { "es": "Mi ropa está en el armario.", "en": "My clothes are in the wardrobe.", "key": "armario" },
+      { "es": "Los platos están en el armario de la cocina.", "en": "The plates are in the kitchen cupboard.", "key": "armario" } ] },
+  { "id": "estanteria", "w": "la estantería", "pos": "noun", "level": "A2", "en": "shelves, bookcase",
+    "s": [
+      { "es": "Hay muchos libros en la estantería.", "en": "There are lots of books on the bookcase.", "key": "estantería" },
+      { "es": "Pongo una planta en la estantería.", "en": "I put a plant on the shelf.", "key": "estantería" } ] },
+  { "id": "nevera", "w": "la nevera", "pos": "noun", "level": "A1", "en": "fridge",
+    "s": [
+      { "es": "La leche está en la nevera.", "en": "The milk is in the fridge.", "key": "nevera" },
+      { "es": "¡Oh, no! La nevera está vacía.", "en": "Oh no! The fridge is empty.", "key": "nevera" } ] },
+  { "id": "horno", "w": "el horno", "pos": "noun", "level": "A2", "en": "oven",
+    "s": [
+      { "es": "El pan está en el horno.", "en": "The bread is in the oven.", "key": "horno" },
+      { "es": "Mamá saca la pizza del horno.", "en": "Mum takes the pizza out of the oven.", "key": "horno" } ] },
+  { "id": "ducha", "w": "la ducha", "pos": "noun", "level": "A1", "en": "shower",
+    "s": [
+      { "es": "Mi hermano canta en la ducha.", "en": "My brother sings in the shower.", "key": "ducha" },
+      { "es": "La ducha no funciona hoy.", "en": "The shower isn't working today.", "key": "ducha" } ] },
+  { "id": "espejo", "w": "el espejo", "pos": "noun", "level": "A1", "en": "mirror",
+    "s": [
+      { "es": "La niña se mira en el espejo.", "en": "The girl looks at herself in the mirror.", "key": "espejo" },
+      { "es": "Hay un espejo encima del lavabo.", "en": "There is a mirror above the sink.", "key": "espejo" } ] },
+  { "id": "alfombra", "w": "la alfombra", "pos": "noun", "level": "A2", "en": "rug, carpet",
+    "s": [
+      { "es": "El perro está en la alfombra.", "en": "The dog is on the rug.", "key": "alfombra" },
+      { "es": "Limpio la alfombra con la aspiradora.", "en": "I clean the rug with the vacuum cleaner.", "key": "alfombra" } ] },
+  { "id": "cortina", "w": "la cortina", "pos": "noun", "level": "A2", "en": "curtain",
+    "s": [
+      { "es": "Cierro las cortinas por la noche.", "en": "I close the curtains at night.", "key": "cortinas" },
+      { "es": "La cortina de la ducha tiene peces.", "en": "The shower curtain has fish on it.", "key": "cortina" } ] },
+  { "id": "almohada", "w": "la almohada", "pos": "noun", "level": "A2", "en": "pillow",
+    "s": [
+      { "es": "Pongo la almohada en la cama.", "en": "I put the pillow on the bed.", "key": "almohada" },
+      { "es": "Los niños juegan con las almohadas.", "en": "The children play with the pillows.", "key": "almohadas" } ] },
+  { "id": "manta", "w": "la manta", "pos": "noun", "level": "A2", "en": "blanket",
+    "s": [
+      { "es": "Tengo frío. Necesito una manta.", "en": "I'm cold. I need a blanket.", "key": "manta" },
+      { "es": "Comemos sobre una manta en el parque.", "en": "We eat on a blanket in the park.", "key": "manta" } ] },
+  { "id": "balcon", "w": "el balcón", "pos": "noun", "level": "A2", "en": "balcony",
+    "s": [
+      { "es": "Hay plantas en el balcón.", "en": "There are plants on the balcony.", "key": "balcón" },
+      { "es": "Tomamos café en el balcón.", "en": "We have coffee on the balcony.", "key": "balcón" } ] },
+  { "id": "basura", "w": "la basura", "pos": "noun", "level": "A1", "en": "rubbish, trash",
+    "s": [
+      { "es": "Saco la basura por la noche.", "en": "I take the rubbish out at night.", "key": "basura" },
+      { "es": "Tiro el papel a la basura.", "en": "I throw the paper in the bin.", "key": "basura" } ] },
+  { "id": "toalla", "w": "la toalla", "pos": "noun", "level": "A1", "en": "towel",
+    "s": [
+      { "es": "La toalla azul está en el baño.", "en": "The blue towel is in the bathroom.", "key": "toalla" },
+      { "es": "Llevo una toalla a la playa.", "en": "I take a towel to the beach.", "key": "toalla" } ] },
+  { "id": "limpiar", "w": "limpiar", "pos": "verb", "level": "A1", "en": "to clean",
+    "s": [
+      { "es": "Mamá limpia la ventana.", "en": "Mum cleans the window.", "key": "limpia" },
+      { "es": "Limpio la mesa después de comer.", "en": "I clean the table after eating.", "key": "Limpio" } ] },
+  { "id": "abrir", "w": "abrir", "pos": "verb", "level": "A1", "en": "to open",
+    "s": [
+      { "es": "Abro la ventana por la mañana.", "en": "I open the window in the morning.", "key": "Abro" },
+      { "es": "La niña abre la puerta.", "en": "The girl opens the door.", "key": "abre" } ] },
+  { "id": "cerrar", "w": "cerrar", "pos": "verb", "level": "A1", "en": "to close, to shut",
+    "s": [
+      { "es": "Cierra la puerta, por favor.", "en": "Close the door, please.", "key": "Cierra" },
+      { "es": "Cierro la ventana porque llueve.", "en": "I close the window because it's raining.", "key": "Cierro" } ] },
+  { "id": "vivir", "w": "vivir", "pos": "verb", "level": "A1", "en": "to live",
+    "s": [
+      { "es": "Vivo en una casa con jardín.", "en": "I live in a house with a garden.", "key": "Vivo" },
+      { "es": "Mi amigo vive en la ciudad.", "en": "My friend lives in the city.", "key": "vive" } ] },
+  { "id": "dormir", "w": "dormir", "pos": "verb", "level": "A1", "en": "to sleep",
+    "s": [
+      { "es": "El niño duerme en su cama.", "en": "The boy sleeps in his bed.", "key": "duerme" },
+      { "es": "El perro duerme en el sofá.", "en": "The dog sleeps on the sofa.", "key": "duerme" } ] },
+  { "id": "barrer", "w": "barrer", "pos": "verb", "level": "A2", "en": "to sweep",
+    "s": [
+      { "es": "Barro la cocina todos los días.", "en": "I sweep the kitchen every day.", "key": "Barro" },
+      { "es": "El abuelo barre las hojas del jardín.", "en": "Grandpa sweeps the leaves in the garden.", "key": "barre" } ] },
+  { "id": "ordenar", "w": "ordenar", "pos": "verb", "level": "A2", "en": "to tidy, to put in order",
+    "s": [
+      { "es": "Ordeno mis juguetes en la caja.", "en": "I tidy my toys into the box.", "key": "Ordeno" },
+      { "es": "Papá ordena los libros por colores.", "en": "Dad arranges the books by colour.", "key": "ordena" } ] },
+  { "id": "encender", "w": "encender", "pos": "verb", "level": "A2", "en": "to switch on, to light",
+    "s": [
+      { "es": "Enciendo la luz de la cocina.", "en": "I switch on the kitchen light.", "key": "Enciendo" },
+      { "es": "Papá enciende la tele.", "en": "Dad turns on the TV.", "key": "enciende" } ] },
+  { "id": "apagar", "w": "apagar", "pos": "verb", "level": "A2", "en": "to switch off, to put out",
+    "s": [
+      { "es": "Apago la luz antes de dormir.", "en": "I switch off the light before sleeping.", "key": "Apago" },
+      { "es": "La niña apaga las velas del pastel.", "en": "The girl blows out the candles on the cake.", "key": "apaga" } ] },
+  { "id": "alquilar", "w": "alquilar", "pos": "verb", "level": "A2", "en": "to rent",
+    "s": [
+      { "es": "Alquilamos un piso en el centro.", "en": "We rent a flat in the centre.", "key": "Alquilamos" },
+      { "es": "En verano alquilan una casa en la playa.", "en": "In summer they rent a house at the beach.", "key": "alquilan" } ] },
+  { "id": "mudarse", "w": "mudarse", "pos": "verb", "level": "A2", "en": "to move (house)",
+    "s": [
+      { "es": "Nos mudamos a una casa nueva.", "en": "We are moving to a new house.", "key": "mudamos" },
+      { "es": "Mis vecinos se mudan hoy.", "en": "My neighbours are moving out today.", "key": "mudan" } ] },
+  { "id": "fregar", "w": "fregar", "pos": "verb", "level": "A2", "en": "to wash (dishes), to mop",
+    "s": [
+      { "es": "Friego los platos después de cenar.", "en": "I wash the dishes after dinner.", "key": "Friego" },
+      { "es": "Mi padre friega el suelo.", "en": "My father mops the floor.", "key": "friega" } ] },
+  { "id": "comodo", "w": "cómodo", "pos": "adjective", "level": "A1", "en": "comfortable",
+    "s": [
+      { "es": "Este sofá es muy cómodo.", "en": "This sofa is very comfortable.", "key": "cómodo" },
+      { "es": "Mis zapatillas de casa son cómodas.", "en": "My slippers are comfortable.", "key": "cómodas" } ] },
+  { "id": "oscuro", "w": "oscuro", "pos": "adjective", "level": "A1", "en": "dark",
+    "s": [
+      { "es": "La habitación está muy oscura.", "en": "The room is very dark.", "key": "oscura" },
+      { "es": "Por la noche, la calle está oscura.", "en": "At night, the street is dark.", "key": "oscura" } ] },
+  { "id": "ordenado", "w": "ordenado", "pos": "adjective", "level": "A2", "en": "tidy, neat",
+    "s": [
+      { "es": "Mi habitación está ordenada.", "en": "My room is tidy.", "key": "ordenada" },
+      { "es": "La cocina de Luis siempre está ordenada.", "en": "Luis's kitchen is always tidy.", "key": "ordenada" } ] },
+  { "id": "desordenado", "w": "desordenado", "pos": "adjective", "level": "A2", "en": "messy, untidy",
+    "s": [
+      { "es": "La habitación de mi hermano está desordenada.", "en": "My brother's room is messy.", "key": "desordenada" },
+      { "es": "Mi mesa de trabajo está muy desordenada.", "en": "My desk is very messy.", "key": "desordenada" } ] },
+  { "id": "en_casa", "w": "en casa", "pos": "phrase", "level": "A1", "en": "at home",
+    "s": [
+      { "es": "Hoy llueve y me quedo en casa.", "en": "It's raining today and I'm staying at home.", "key": "en casa" },
+      { "es": "Mi padre trabaja en casa.", "en": "My father works at home.", "key": "en casa" } ] },
+  { "id": "adelante", "w": "¡adelante!", "pos": "interjection", "level": "A1", "en": "come in!, go ahead!",
+    "s": [
+      { "es": "¡Adelante! La puerta está abierta.", "en": "Come in! The door is open.", "key": "¡Adelante!" },
+      { "es": "¡Adelante, señor López! Siéntese, por favor.", "en": "Come in, Mr López! Please sit down.", "key": "¡Adelante" } ] }
+] }
